@@ -1,10 +1,10 @@
 <h1 align="center">Untitled Medieval Fantasy RTS</h1>
 
-<p align="center"><b>A real-time strategy game for PC · four strange factions · painted, carved and a little haunted</b><br>
+<p align="center"><b>A real-time strategy game for PC, in the spirit of the classics · four strange factions · every soldier was somebody else before</b><br>
 Made by a director, Claude (code) and ChatGPT (art)</p>
 
-<p align="center"><img src="art/concepts/05-Baltic-Frontier.png" alt="Early concept painting: Baltic warriors at a river crossing near their village" width="100%"></p>
-<p align="center"><sub>Early concept painting, not the game. We are looking for a bolder look right now.</sub></p>
+<p align="center"><img src="art/showcase/four-halls.jpg" alt="Idea sketches of the four main halls: a war cathedral with bells and a war table, a wooden fort carried by carved gods, a huge tent on wheels with a drum on top, and a round clockwork palace" width="100%"></p>
+<p align="center"><sub>Ideas for the four main halls, 25 December 2026. These are concept sketches. The game itself will be drawn much more simply.</sub></p>
 
 <p align="center">
 <a href="docs/GAME_OUTLINE.md">The whole game</a> ·
@@ -30,19 +30,17 @@ Made by a director, Claude (code) and ChatGPT (art)</p>
 | **The map** | Notable places to find. A specialist who travels there and returns brings a special unit or new knowledge |
 | **Wealth** | Trade it or steal it. Every trader travels in plain sight, and stolen goods must be carried home |
 | **A match** | 25 to 35 minutes, against the computer first |
-| **Look** | Shapes as if carved by hand, then painted. Beautiful land, rough people, buildings that could not exist |
+| **Look** | Simple and readable, like the strategy games of around 2000: small 2D pictures with animations. The strangeness is in the ideas, the sounds and the people |
 | **Plays on** | Windows PC, made with Godot |
 
 ## The four factions
 
-| | | |
+| | How they play | Their main hall |
 |---|---|---|
-| <img src="art/concepts/01-Teutonic-Order.png" alt="Early study of the Teutonic Order" width="260"> | **Teutonic Order** | Slow, strict and very hard to push back. Their main hall is a cathedral turned into a war room, and one of their men carries a church bell into battle |
-| <img src="art/concepts/02-Baltic-Pagans-Linen.png" alt="Early study of the Baltic Pagans" width="260"> | **Baltic Pagans** | You do not see them until it is too late. The forest feeds and hides them, and their wooden hall seems to be alive |
-| <img src="art/concepts/03-Golden-Horde.png" alt="Early study of the Golden Horde" width="260"> | **Golden Horde** | Always somewhere else. Fast riders and great drums, and nobody carries more stolen goods home |
-| <img src="art/concepts/04-Byzantine-Empire.png" alt="Early study of the Byzantine Empire" width="260"> | **Byzantine Empire** | Clever, rich and expensive. Machines, fire and a clockwork palace |
-
-<sub>Early studies. They show who the factions are, not how the game will look.</sub>
+| **Teutonic Order** | Slow, strict and very hard to push back. One of their men carries a church bell into battle | A cathedral turned into a war room. The altar stands outside, as a table for maps |
+| **Baltic Pagans** | You do not see them until it is too late. The forest feeds them and hides them | A small wooden fort around a broken oak, carried by carved gods. It might be alive |
+| **Golden Horde** | Always somewhere else. Nobody carries more stolen goods home | A great felt tent on wheels, with a drum for the whole sky |
+| **Byzantine Empire** | Clever, rich and expensive. Machines and fire | A round palace that is really a clockwork |
 
 ## Where we are
 
@@ -50,12 +48,18 @@ Made by a director, Claude (code) and ChatGPT (art)</p>
 
 | Stage | | What it means |
 |---|---|---|
-| **1. Outline** | ◀ now | The whole game on paper, and a look that is only ours |
-| **2. Art** | | Everything the first version needs, for all four factions side by side |
-| **3. Demo** | | One whole match against the computer, on a simple map |
-| **4. Growing** | | More maps and features, one at a time. A story campaign comes much later |
+| **1. Outline** | ◀ now | The whole game on paper, and a simple look that works at game size |
+| **2. Art** | | All four factions agree on one look. Then everything the first demo needs |
+| **3. Demo** | | Whole matches against the computer on a simple map: [Balts against Balts, then against the Order](docs/MILESTONE.md) |
+| **4. Growing** | | The Horde and the Byzantines, more maps and features. A story campaign comes much later |
 
-What is happening today: [work window](coordination/WINDOW.md) · [art order](art/ORDER.md) · [waiting for the director](design/BRIEF.md) · [log](coordination/LOG.md)
+| Lately | |
+|---|---|
+| 25 December 2026 | The style changes from large, detailed paintings to simple game pictures. Two mock screenshots are being drawn to choose from |
+| 25 December 2026 | Four ideas for main halls. Rules for trade, raids, iron, towers and the length of a match are decided |
+| 25 December 2026 | The outline of the whole game, and the way the team works |
+
+**Follow along:** [where we are now, on one page](design/BRIEF.md) · [work window](coordination/WINDOW.md) · [art order](art/ORDER.md) · [log](coordination/LOG.md)
 
 ## Who does what
 
@@ -63,7 +67,7 @@ What is happening today: [work window](coordination/WINDOW.md) · [art order](ar
 flowchart TB
     D["🎬 <b>Director</b><br/>decides everything about the game"]
     C["💻 <b>Claude</b><br/>writes the code, puts art in,<br/><i>keeps this repository</i>"]
-    G["🎨 <b>ChatGPT</b><br/>designs and draws,<br/>later also reviews the code"]
+    G["🎨 <b>ChatGPT</b><br/>art direction: draws everything,<br/>later also reviews the code"]
     M["📋 <b>Manager</b> · a separate Claude<br/>every second Monday: how is it going,<br/>and how do we compare with other RTS games?"]
     I[("💡 <b>Ideas board</b><br/>both AIs propose and<br/>answer each other")]
     D -- "goals and decisions" --> C

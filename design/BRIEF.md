@@ -11,6 +11,7 @@
 | **Rules** | [Recovering from a raid](ideas/C-001-recover-from-a-raid.md) and [why keep basic soldiers](ideas/C-002-why-keep-basic-soldiers.md) | ChatGPT's comments, then you |
 | **Title** | [D-003](ideas/D-003-the-title.md) | ChatGPT's names |
 | **Outline** | [Chapters 1 to 4](../docs/GAME_OUTLINE.md) are up to date | Claude: chapters 5 to 12 |
+| **First demo** | Decided (106): [Balts against Balts, then the Order](../docs/MILESTONE.md), both with their full roster | Nobody |
 | **Code** | None yet, on purpose | Stage 3 |
 
 **Biggest risk now:** we do not know yet how animated soldiers will be made. That is tried with one Axeman after the style is chosen.

@@ -1,53 +1,55 @@
-# Milestone 1 · The Ford
+# The first demo
 
-> **Waiting.** This is stage 3 of the [plan](PLAN.md) (decision 63). It is brought up to date with the approved outline before work starts. Step 0 moves to the start of the art stage. The first map is now a simple one with fields and forests, not the river (decision 89).
+> Stage 3 of the [plan](PLAN.md). Rewritten on 25 December 2026 after decisions 84, 89, 104 and 106. The older version, "The Ford", is in the Git history. **◇** marks proposals. Nothing is built before stage 3.
 
 **The question:** is it fun to grow a small village into a mixed army and beat a neighbour who is doing the same?
 
-You play the Baltic Pagans against a computer-controlled Teutonic Order. One map, a river between you, about 10 to 15 minutes. It runs on Windows 10.
+## Two steps
 
-## The steps
+| Step | Who plays | Goes on when |
+|---|---|---|
+| **1. The mirror** | Balts against Balts, in two colours, against the computer | The director says it is fun |
+| **2. The first real demo** | Balts against the Order | The director has played whole matches on both sides |
 
-Each step ends in a build the director can play.
+Both use one simple, balanced map with fields and forests. A match lasts 25 to 35 minutes. It runs on Windows 10.
 
-| Step | What you can do |
-|---|---|
-| **0. Look test** | Nothing to play. The ford seen through the real camera, one Axeman, and three soldier sizes to choose from |
-| **A. Fight** | Select, group, walk, run and fight. Fog hides the enemy. Two small prepared armies |
-| **B. Village** | Villagers arrive. Build a farm, a woodcutter's hut and training buildings. Workers carry food and wood. Train, retrain, and lose a veteran's rank when you do |
-| **C. Match** | Explore the map and its notable places. The Order builds, raids and attacks. Destroy its main hall to win; lose yours and you lose |
+## What must be finished
 
-## What is in it
+**The full roster of both factions** (decision 106), as listed in the [outline](GAME_OUTLINE.md).
 
-| Part | In this milestone |
-|---|---|
-| Balts | Villager, Axeman, Hunter, Forest Raider (Axeman + Hunter), Krivis, Omen Walker |
-| Order | Sergeant, Crossbowman |
-| Baltic buildings | Main hall, farm, woodcutter's hut, Warrior Lodge, Hunting Lodge, Sacred Grove |
-| Resources | Food and wood |
-| Orders | Move, run, attack, attack-move, stop, queue with Shift, rally to a building, control groups |
-| Soldiers | Stamina, slashing and piercing damage, armour, ranks, slow healing to 80% |
-| Map | The ford, a second crossing, forest, road, mud, and three to five notable places |
-| Notable places | One of them is an aukuras. It is the only one with a faction activity for now; the others reward scouting through position, view or resources |
+| | Balts, for step 1 | Order, for step 2 |
+|---|---|---|
+| Soldiers | 11 | 11 |
+| Villager, worker, trader | 3 | 3 |
+| Buildings | 15 | 16, because of the mill and bakery |
+| Ram ◇ | 1, shared by both | |
 
-## Not in it
+**Also:** ground, trees, rocks and a road for one map, the notable places on it, icons and simple menus, and a sound for each important thing.
 
-Walls and gates, siege weapons, iron, wealth, research, healers, cavalry, stances other than normal, high-ground sight, the Horde, the Byzantines, the Order's own expedition, sound beyond simple cues, saving, multiplayer.
+**Not needed for the demo** ◇ building versions, large portraits, the other maps, story, saving, multiplayer, the Horde and the Byzantines.
 
-## Test values
+## The order of building ◇
 
-Starting numbers come from the PROPOSED tables in [GAME_DESIGN.md](GAME_DESIGN.md): training costs and times without iron and wealth (section 5), expedition times (section 7), slashing and piercing formulas, healing and ranks (section 8). They are there to be changed, not decided.
+Each part ends in something the director can play. The roster grows with it, so a mistake in the first soldier is not repeated ten times.
+
+1. **Walk and fight:** Axeman and Hunter, selecting, moving, running, fog.
+2. **Live:** main hall, houses, food, wood, workers, villagers, and training by walking into a building.
+3. **Grow:** iron, trade and raids, all basic and mixed soldiers, ranks, healing.
+4. **Hold and break:** walls, gates, towers, the ram.
+5. **Explore:** notable places, the specialist's journey, the special unit, research, the master.
+6. **A thinking opponent:** the computer builds, raids, defends and attacks. **The mirror is complete.**
+7. **The Order.**
 
 ## Done when
 
-- The director has played a whole match to a win or a loss on their own computer.
-- A new villager can become an Axeman and then a Forest Raider by one chain of orders.
-- An army of only one unit type loses to a sensible mix of the same cost.
+- The director has played whole matches to a win and to a loss, and wants to play again.
+- A villager can become an Axeman and then a mixed soldier by one chain of orders.
+- An army of only one kind loses to a sensible mix of the same cost.
 - The village survives a small raid and recovers.
-- The match can be won without ever using the aukuras, and using it is still tempting.
-- The game stays smooth with 200 people on the map, measured on the director's computer.
-- Bots finish 50 matches in a row without an error or an endless match.
+- The game stays smooth with 200 people on the map, on the director's computer.
+
+Which of these are checked with automatic tests is asked before each test (decision 94).
 
 ## The largest risk
 
-Characters. An RTS needs figures that walk and fight in every direction, and ChatGPT delivers pictures. The look test tries simple 3D figures with ChatGPT's painted textures. **No other character is ordered until the director has approved the Axeman in the game.**
+Animated people. Twenty-two soldiers must stand, walk, fight and fall in every direction. How they are made is decided after the style is chosen, and is tried with **one Axeman** before any other soldier is drawn.

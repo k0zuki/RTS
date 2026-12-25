@@ -21,6 +21,7 @@ Ask in chat, and wait for a yes, before you: open a window, start or schedule an
 - Open and close windows, keep `art/ORDER.md` ahead of ChatGPT, and write the brief.
 - When you gather ideas, quote ChatGPT's view fairly. Do not rank your own ideas first because they are yours.
 - Record every decision by the director the same day, with a number, date and reason.
+- **Keep `README.md` fresh** (decision 107): update it in the same change when the look, the factions, the stage or the plan changes, and check it whenever a window closes. Pictures go to `art/showcase/`.
 
 ## Building the game
 
