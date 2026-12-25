@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="310" viewBox="0 0 340 310" color="black" font-family="sans-serif">
+<rect x="5" y="5" width="330" height="300" rx="9" fill="#8c9b6c" fill-opacity=".6"/>
+<path d="M170 5C120 70 245 95 183 155S120 250 172 305" stroke="#688fa5" stroke-width="22" fill="none"/>
+<path d="M170 5C120 70 245 95 183 155S120 250 172 305" stroke="#9bb6bd" stroke-width="12" fill="none" opacity=".65"/>
+<path d="M60 66Q85 140 164 151T278 243M56 245Q104 210 164 151T279 65" stroke="#d4c29a" stroke-width="8" fill="none" opacity=".8"/>
+<g transform="translate(30 113)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(46 126)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(28 139)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(61 114)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(53 143)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(270 110)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(292 122)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(311 111)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(282 141)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(311 143)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(100 22)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(115 35)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(96 49)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(230 265)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(245 280)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(221 290)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(102 274)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<g transform="translate(82 286)">
+  <circle r="12" fill="#486a46" opacity=".85"/>
+  <circle cx="-3" cy="-4" r="8" fill="#638454"/>
+</g>
+<circle cx="60" cy="57" r="29" fill="#d9c9a0" fill-opacity=".75" stroke="#f4e4c2" stroke-dasharray="4 3"/>
+<rect x="49" y="48" width="22" height="18" rx="3" fill="#a17c53" stroke="#6b5843"/>
+<path d="M46 49L60 37L74 49Z" fill="#80554b"/>
+<text x="60" y="78" text-anchor="middle" font-size="10" font-weight="bold" fill="#3d3b30">P1</text>
+<circle cx="280" cy="253" r="29" fill="#d9c9a0" fill-opacity=".75" stroke="#f4e4c2" stroke-dasharray="4 3"/>
+<rect x="269" y="244" width="22" height="18" rx="3" fill="#a17c53" stroke="#6b5843"/>
+<path d="M266 245L280 233L294 245Z" fill="#80554b"/>
+<text x="280" y="274" text-anchor="middle" font-size="10" font-weight="bold" fill="#3d3b30">P2</text>
+<circle cx="105" cy="112" r="11" fill="#b38a58" stroke="#f0e5c9" stroke-width="1.5"/>
+<text x="105" y="116" font-size="13" text-anchor="middle" fill="#fff">♞</text>
+<circle cx="250" cy="188" r="11" fill="#b38a58" stroke="#f0e5c9" stroke-width="1.5"/>
+<text x="250" y="192" font-size="13" text-anchor="middle" fill="#fff">♞</text>
+<circle cx="64" cy="196" r="11" fill="#a45d43" stroke="#f0e5c9" stroke-width="1.5"/>
+<text x="64" y="200" font-size="13" text-anchor="middle" fill="#fff">♨</text>
+<circle cx="280" cy="45" r="11" fill="#a45d43" stroke="#f0e5c9" stroke-width="1.5"/>
+<text x="280" y="49" font-size="13" text-anchor="middle" fill="#fff">♨</text>
+<circle cx="247" cy="83" r="11" fill="#b9b6a4" stroke="#f0e5c9" stroke-width="1.5"/>
+<text x="247" y="87" font-size="13" text-anchor="middle" fill="#fff">✚</text>
+<circle cx="102" cy="231" r="11" fill="#b9b6a4" stroke="#f0e5c9" stroke-width="1.5"/>
+<text x="102" y="235" font-size="13" text-anchor="middle" fill="#fff">✚</text>
+<circle cx="245" cy="155" r="11" fill="#9684a9" stroke="#f0e5c9" stroke-width="1.5"/>
+<text x="245" y="159" font-size="13" text-anchor="middle" fill="#fff">▥</text>
+<circle cx="110" cy="166" r="11" fill="#9684a9" stroke="#f0e5c9" stroke-width="1.5"/>
+<text x="110" y="170" font-size="13" text-anchor="middle" fill="#fff">▥</text>
+<circle cx="35" cy="269" r="11" fill="#7c8287" stroke="#f0e5c9" stroke-width="1.5"/>
+<text x="35" y="273" font-size="13" text-anchor="middle" fill="#fff">◆</text>
+<circle cx="307" cy="29" r="11" fill="#7c8287" stroke="#f0e5c9" stroke-width="1.5"/>
+<text x="307" y="33" font-size="13" text-anchor="middle" fill="#fff">◆</text>
+<circle cx="166" cy="150" r="11" fill="#b18b5c" stroke="#f0e5c9" stroke-width="1.5"/>
+<text x="166" y="154" font-size="13" text-anchor="middle" fill="#fff">═</text>
+</svg>

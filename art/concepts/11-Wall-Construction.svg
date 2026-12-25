@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="190" viewBox="0 0 340 190" color="black" font-family="sans-serif">
+<rect x="5" y="5" width="330" height="180" rx="8" fill="#80936b" fill-opacity=".24"/>
+<path d="M20 5V185" stroke="#80936b" opacity=".14"/>
+<path d="M50 5V185" stroke="#80936b" opacity=".14"/>
+<path d="M80 5V185" stroke="#80936b" opacity=".14"/>
+<path d="M110 5V185" stroke="#80936b" opacity=".14"/>
+<path d="M140 5V185" stroke="#80936b" opacity=".14"/>
+<path d="M170 5V185" stroke="#80936b" opacity=".14"/>
+<path d="M200 5V185" stroke="#80936b" opacity=".14"/>
+<path d="M230 5V185" stroke="#80936b" opacity=".14"/>
+<path d="M260 5V185" stroke="#80936b" opacity=".14"/>
+<path d="M290 5V185" stroke="#80936b" opacity=".14"/>
+<path d="M320 5V185" stroke="#80936b" opacity=".14"/>
+<path d="M5 20H335" stroke="#80936b" opacity=".14"/>
+<path d="M5 50H335" stroke="#80936b" opacity=".14"/>
+<path d="M5 80H335" stroke="#80936b" opacity=".14"/>
+<path d="M5 110H335" stroke="#80936b" opacity=".14"/>
+<path d="M5 140H335" stroke="#80936b" opacity=".14"/>
+<path d="M5 170H335" stroke="#80936b" opacity=".14"/>
+<path d="M50 145V48H170" stroke="#67584b" stroke-width="17" stroke-linejoin="round" fill="none"/>
+<path d="M50 145V48H170" stroke="#b3a08a" stroke-width="10" stroke-linejoin="round" fill="none"/>
+<rect x="55" y="39" width="10" height="8" fill="#67584b"/>
+<rect x="75" y="39" width="10" height="8" fill="#67584b"/>
+<rect x="95" y="39" width="10" height="8" fill="#67584b"/>
+<rect x="115" y="39" width="10" height="8" fill="#67584b"/>
+<rect x="135" y="39" width="10" height="8" fill="#67584b"/>
+<rect x="155" y="39" width="10" height="8" fill="#67584b"/>
+<path d="M170 48H290V145" stroke="#b9a98b" stroke-width="14" stroke-dasharray="9 5" stroke-linejoin="round" fill="none" opacity=".65"/>
+<g transform="translate(185 65)">
+  <ellipse rx="6" ry="3" fill="#333" opacity=".25"/>
+  <rect x="-3" y="-10" width="6" height="10" rx="2" fill="#a16b46"/>
+  <circle cy="-13" r="3.5" fill="#cfa77f"/>
+  <path d="M4 -2L9 -13" stroke="#54453a" stroke-width="2"/>
+</g>
+<g transform="translate(210 70)">
+  <ellipse rx="6" ry="3" fill="#333" opacity=".25"/>
+  <rect x="-3" y="-10" width="6" height="10" rx="2" fill="#a16b46"/>
+  <circle cy="-13" r="3.5" fill="#cfa77f"/>
+  <path d="M4 -2L9 -13" stroke="#54453a" stroke-width="2"/>
+</g>
+<g transform="translate(238 62)">
+  <ellipse rx="6" ry="3" fill="#333" opacity=".25"/>
+  <rect x="-3" y="-10" width="6" height="10" rx="2" fill="#a16b46"/>
+  <circle cy="-13" r="3.5" fill="#cfa77f"/>
+  <path d="M4 -2L9 -13" stroke="#54453a" stroke-width="2"/>
+</g>
+<rect x="39" y="134" width="22" height="22" fill="#a6947d" stroke="#67584b" stroke-width="2"/>
+<rect x="39" y="37" width="22" height="22" fill="#a6947d" stroke="#67584b" stroke-width="2"/>
+<text x="109" y="24" font-size="11" fill="currentColor" text-anchor="middle">Completed wall</text>
+<text x="246" y="24" font-size="11" fill="currentColor" text-anchor="middle">Planned wall</text>
+<text x="213" y="98" font-size="10" fill="currentColor" text-anchor="middle">Construction crew</text>
+<path d="M180 104H247" stroke="currentColor" opacity=".3"/>
+<rect x="104" y="119" width="110" height="12" rx="4" fill="#8d8d8d" fill-opacity=".25"/>
+<rect x="104" y="119" width="69" height="12" rx="4" fill="#78965c"/>
+<text x="159" y="145" font-size="10" fill="currentColor" text-anchor="middle">Construction progress</text>
+</svg>

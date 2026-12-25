@@ -1,0 +1,92 @@
+# Approved design decisions
+
+This register records the scope of each approval. The last explicit revision takes precedence. An approval of a direction leaves its examples, numbers and implementation open unless separately accepted. The last column gives the reason discussed at the time, or identifies where the preference came from when no reason was stated. An approved deferral means the feature stays outside the present scope. It does not commit the game to adding it later.
+
+## Setting and scale
+
+| Status | Decision | Reason or basis in the discussion |
+| --- | --- | --- |
+| APPROVED | Develop an individually controlled real-time strategy game inspired by Battle Realms, Stronghold and Stronghold Crusader, Red Alert 2 and 3, with Dawn of War as a possible additional influence. | The original brief named these references. The later choices favor physical training, visible settlements and direct control of small forces. |
+| APPROVED | Set the game in an exaggerated fantasy version of Europe around the 13th century. | The requested period and fantasy treatment allow recognizable orders, peoples and military traditions alongside exaggerated folklore and inventions. |
+| APPROVED | Use the Teutonic Order, Baltic Pagans, Golden Horde and Byzantine Empire as the four core factions. | The Byzantine proposal was selected from the alternatives to the Ottomans. It gives engineering and scholarship a place alongside the Order, the Balts and the Horde. |
+| APPROVED | Keep other civilizations outside this initial group. Retain the Cumans as a particularly interesting visual possibility. | The roster was explicitly limited to the four above. Cuman visual appeal was singled out. |
+| APPROVED | Keep the pace moderate. | The moderate Battle Realms option was accepted. Exact match length is undecided. |
+| APPROVED | Cap military population at 50 units per player. Treat civilians separately. | Small armies make mixed training paths manageable. Counting the settlement workforce against the same cap would use much of the available army. |
+| APPROVED | Keep the atmosphere and degree of humor open. | Tone was explicitly put on hold while systems and faction identities were worked out. Grit in the artwork settles only the visual treatment. |
+
+## Settlement and production
+
+| Status | Decision | Reason or basis in the discussion |
+| --- | --- | --- |
+| APPROVED | Combine naturally arriving villagers and physical training with a Stronghold-inspired production economy. | The accepted mix connects a living settlement to the military without requiring control of every delivery. |
+| APPROVED | Use food, wood, iron and wealth as the main spending resources. Let workers handle intermediate goods. | The four-resource economy was accepted alongside the proposed separation of workers and villagers. Visible chains can operate without a separate player-managed stock for every intermediate product. |
+| APPROVED | Give production buildings their own automatic, visually distinguishable workers. Let those workers physically work and transport goods. | Buildings should support their own activity while the player concentrates on construction and recruitment. The physical workers also make interference with production possible. |
+| APPROVED | Keep a separate population of controllable villagers. They arrive naturally and can build, repair and enter training. | The player chooses how to use the next villager. This preserves construction and recruitment decisions after routine work is automated. |
+| APPROVED | Allow free placement of normal buildings on suitable terrain. | The requested building reference was Battle Realms. Rotation remains undecided. |
+| APPROVED | Let players draw a run of walls with Stronghold-style placement. Villagers must physically construct the planned sections. | The player can mark a perimeter in one action while actual defenses require labor and time. |
+| APPROVED | Use organic faction development and a compact research pathway. | The requested approach was a simple Civilization-like tree that fits gradual development through the settlement. |
+| APPROVED | Skip separate equipment manufacturing and inventory for now. | The later equipment decision explicitly removed the earlier idea of manufacturing gear. Recruitment retains its recruit, material and time costs. |
+
+## Military development
+
+| Status | Decision | Reason or basis in the discussion |
+| --- | --- | --- |
+| APPROVED | Use a compact training framework with five intended starting disciplines covering melee, ranged, healer, faction specialist and a distinct mounted or alternative role. | The initial request was for four or five roles. The five-discipline framework was accepted to give the factions different ways to fill the last role. Its exact Baltic occupant is undecided. |
+| APPROVED | Allow up to two additional compatible training stages after a unit’s first discipline. The ordinary sequence ends at Tier III. | This limits complexity while allowing basic, hybrid and master units. Only selected combinations need to exist. |
+| APPROVED | Train existing recruits physically at buildings. Each step commits the recruit, material resources and time. | The player must give up access to the soldier during training and invest in the new role. Specific prices and durations await balancing. |
+| APPROVED | Keep one initial signature unit per faction. Hold additional signature units for a later stage. | Keeping the first roster compact was accepted. Three signatures per faction is an aspiration for later consideration. |
+| APPROVED | Distinguish an ordinary expedition specialist, a master trained in three disciplines and a signature reached through faction activity. | The distinction was accepted to clarify the differing routes to special military roles. |
+| APPROVED | Use a short veterancy progression. Further training into a different or mixed role resets rank. | A dedicated lower-tier veteran should remain worth keeping instead of always being sent for further training. The exact choice between three and four ranks is undecided. |
+| APPROVED | Restrict manually activated combat abilities to Tier III and signature units. Basic and hybrid units can use passive or automatic behavior. | The aim is to minimize manual ability use. Expedition interactions and ordinary commands remain available to lower tiers. |
+| APPROVED | Omit horse taming for now. Retain the Golden Horde’s mounted identity. | Wild horses would add a system mainly serving one faction once each faction already has its own expedition mechanic. |
+
+## Expeditions and faction fantasy
+
+| Status | Decision | Reason or basis in the discussion |
+| --- | --- | --- |
+| APPROVED | Give each faction an activity outside its settlement tied to its distinctive military options. | The player should be able to rush an expedition or spend extra time preparing an escort. This gives armies a reason to meet before an attack on a settlement. |
+| APPROVED | Apply the trained-specialist route consistently across factions. A specialist travels to the relevant site, interacts there and returns. | Equal prerequisites were requested so a faction cannot gain an opening by sending an ordinary villager while others must train first. |
+| APPROVED | Train a Krivis to undertake the Baltic expedition. That Krivis can later evolve into an Omen Walker. | The explicit clarification resolves the earlier duplicate listing of the Omen Walker as a basic recruit and a signature. The player can postpone evolution. The rule for replacements is undecided. |
+| APPROVED | Allow restrained supernatural or exceptional faction abilities. Keep the themes of Teutonic bells, Baltic ravens and omens, and Byzantine scholarship. The Horde should also have a distinctive ability. | The brief asks for distinctive fantasy without too much magic. The Byzantines can express it through machinery or alchemy. |
+| APPROVED | Give all factions equal numbers of reachable opportunities and comparable access on simple skirmish maps. | A rush or an escorted expedition should be a strategic choice for every player. The initial geography must contain all necessary resources and sites. |
+| APPROVED | Begin with simple maps, large enough for resources and faction activities. Defer more elaborate regional features. | Reachability and completeness were the stated priorities for the first maps. |
+
+## Combat, recovery and terrain
+
+| Status | Decision | Reason or basis in the discussion |
+| --- | --- | --- |
+| APPROVED | Use slashing, piercing and blunt as the physical damage categories, with fire and spirit for exceptional attacks. | Slashing should favor light or unarmored targets. Piercing should be useful against armor. Blunt was considered for suitable impact weapons. The five-type outline was subsequently accepted. |
+| APPROVED | Use armor to distinguish weapon performance. Keep the first stat model compact. | The intent is to support counters without a large collection of resistances or equipment statistics. |
+| APPROVED | Give units walking and running with stamina governing sustained running. | The requested reference was Battle Realms. Sprinting should be a movement decision. |
+| APPROVED | Provide some unit collision and physical blocking. | Units need a physical presence on the field. The exact behavior and dimensions depend on later visual and movement testing. |
+| APPROVED | Let most units heal passively toward about 80% of maximum health. Allow select units to recover fully and external healing to restore the remainder. | Partial recovery preserves the value of fielding healers. The threshold is a target pending balance. |
+| APPROVED | Include terrain effects that can affect factions or unit types differently. | The requested ground effects make a route matter differently to different armies. |
+| APPROVED | Preserve normal sight from high terrain looking down. Allow substantial cliffs and ridges to obstruct sight from below. Small rocks and stumps should not fully block vision. | Height should convey meaningful tactical information without minor scenery obscuring an entire viewing direction. |
+| APPROVED | Include fog of war. | Concealed territory is a firm part of the battlefield design. Painted mist is the preferred visual idea for exploration. |
+| APPROVED | Leave morale out for now. | The system was considered too complex at this stage. Earlier fear and morale effects therefore require review. |
+
+## Orders, victory and scope
+
+| Status | Decision | Reason or basis in the discussion |
+| --- | --- | --- |
+| APPROVED | Support click selection, drag selection and direct orders. | The requested control scheme is simple and centers on individual units and mixed selections. |
+| APPROVED | Offer normal or reactive, defensive and aggressive stances. | These are the three chosen behavior settings. Exact pursuit distances are undecided. |
+| APPROVED | Leave patrols and player-controlled formations out. | The controls were deliberately kept simple. |
+| APPROVED | Support Shift-queued actions and movement for villagers and military units. | Both builders and troops should be able to follow a sequence of orders. |
+| APPROVED | Give unit-producing buildings rally points that can target the ground or another building. | A player can arrange a physical route through several training buildings. |
+| APPROVED | Start with destruction as the primary victory mode. | The first game mode should focus on defeating the opposing settlement. The precise defeat condition is undecided. |
+| APPROVED | Keep siege warfare simple initially. Hold more detailed Stronghold-inspired siege mechanics for later. | Detailed siege design was explicitly deferred. |
+| APPROVED | Defer heroes, neutral inhabitants and alternate objectives. Leave room for neutral interactions in later map work. | Heroes and objectives were reserved for later. The map should be further along before neutral encounters are designed in detail. |
+
+## Art direction and camera
+
+| Status | Decision | Reason or basis in the discussion |
+| --- | --- | --- |
+| APPROVED | Use the painted diorama direction with more grit, fantasy and stylization. Skip the illustrated comic treatment. | The painted option was selected after comparing the three visual proposals. |
+| APPROVED | Allow medieval manuscript influence as secondary inspiration. | Decorative influence was welcomed, with feasibility concerns about literal implementation. |
+| APPROVED | Keep angle and zoom fixed. Use 42° elevation and the 85% setting from the composition sketch as the starting reference. | This framing was selected from the schematic preview. The exact size of a unit on screen is undecided. |
+| APPROVED | Give the factions stronger contrast and more distinct colors. | The earlier muted palettes were judged insufficiently differentiated. |
+| APPROVED | Put black and red against cloth-white for the Teutonic Order. | Both dark and red areas should contrast clearly with the white cloth. |
+| APPROVED | Draw Baltic clothing from traditional Lithuanian and Baltic folk dress. Keep the large areas earthy, neutral and linen-colored. Limit stronger colors, especially red, to accessories and accents. | The first colorful study put too much red across whole garments. The latest correction takes precedence over that study. |
+| APPROVED | Give the Golden Horde gold, leather and rough lamellar armor colors. | The requested contrast comes from its mix of bright color and weathered armor materials. |
+| APPROVED | Use royal purple and metal as the dominant Byzantine colors. Allow brighter additional colors on architecture and other details. | The revised palette differentiates the troops while allowing the buildings greater variety. |

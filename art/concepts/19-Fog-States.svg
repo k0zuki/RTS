@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 180" width="340" height="180" style="color:black;background:white">
+<defs>
+<radialGradient id="fogDemo">
+<stop offset="0%" stop-color="#a9b980"/>
+<stop offset="43%" stop-color="#a9b980"/>
+<stop offset="53%" stop-color="#818a70"/>
+<stop offset="70%" stop-color="#686e63"/>
+<stop offset="83%" stop-color="#41484b"/>
+<stop offset="100%" stop-color="#252b32"/>
+</radialGradient>
+</defs>
+<rect x="4" y="4" width="332" height="172" rx="8" fill="url(#fogDemo)"/>
+<circle cx="40" cy="42" r="13" fill="#344b3b" opacity=".6"/>
+<circle cx="36" cy="38" r="9" fill="#637c51" opacity=".65"/>
+<circle cx="63" cy="132" r="13" fill="#344b3b" opacity=".6"/>
+<circle cx="59" cy="128" r="9" fill="#637c51" opacity=".65"/>
+<circle cx="112" cy="27" r="13" fill="#344b3b" opacity=".6"/>
+<circle cx="108" cy="23" r="9" fill="#637c51" opacity=".65"/>
+<circle cx="135" cy="135" r="13" fill="#344b3b" opacity=".6"/>
+<circle cx="131" cy="131" r="9" fill="#637c51" opacity=".65"/>
+<circle cx="215" cy="40" r="13" fill="#344b3b" opacity=".6"/>
+<circle cx="211" cy="36" r="9" fill="#637c51" opacity=".65"/>
+<circle cx="240" cy="132" r="13" fill="#344b3b" opacity=".6"/>
+<circle cx="236" cy="128" r="9" fill="#637c51" opacity=".65"/>
+<circle cx="292" cy="46" r="13" fill="#344b3b" opacity=".6"/>
+<circle cx="288" cy="42" r="9" fill="#637c51" opacity=".65"/>
+<circle cx="302" cy="120" r="13" fill="#344b3b" opacity=".6"/>
+<circle cx="298" cy="116" r="9" fill="#637c51" opacity=".65"/>
+<path d="M10 110Q100 30 180 100T330 80" fill="none" stroke="#d5c3a0" stroke-width="8" opacity=".35"/>
+<circle cx="170" cy="90" r="44" stroke="#e8e4ce" stroke-dasharray="3 4" fill="none" opacity=".5"/>
+<circle cx="170" cy="90" r="7" fill="#517da7" stroke="#29465c"/>
+<text x="170" y="115" text-anchor="middle" font-size="10" fill="#263a31">Visible</text>
+<text x="244" y="91" text-anchor="middle" font-size="10" fill="#eee">Explored</text>
+<text x="45" y="91" text-anchor="middle" font-size="10" fill="#eee">Unknown</text>
+</svg>

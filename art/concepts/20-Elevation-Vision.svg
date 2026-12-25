@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" width="340" height="200" style="color:black;background:white">
+<path d="M5 164H133L174 96H335V195H5Z" fill="#a28d6b" fill-opacity=".55" stroke="#807358"/>
+<path d="M5 164H133L174 96H335" fill="none" stroke="#75915d" stroke-width="8"/>
+<path d="M80 145L167 77L167 145Z" fill="#b36b55" fill-opacity=".13"/>
+<path d="M80 145L165 81" stroke="#b36b55" stroke-dasharray="4 3" stroke-width="1.5"/>
+<path d="M248 77L26 164L326 96Z" fill="#7197b8" fill-opacity=".16"/>
+<path d="M248 77L26 164M248 77L326 96" stroke="#7197b8" stroke-dasharray="4 3"/>
+<circle cx="80" cy="138" r="5" fill="#cfa77f"/>
+<rect x="75" y="145" width="10" height="16" rx="2" fill="#b36b55"/>
+<circle cx="248" cy="70" r="5" fill="#cfa77f"/>
+<rect x="243" y="77" width="10" height="16" rx="2" fill="#7197b8"/>
+<text x="67" y="119" font-size="10" fill="black" text-anchor="middle">Restricted vision</text>
+<text x="248" y="40" font-size="11" fill="black" text-anchor="middle">Full vision range</text>
+<text x="169" y="184" font-size="10" fill="black" text-anchor="middle">Major elevation change</text>
+</svg>

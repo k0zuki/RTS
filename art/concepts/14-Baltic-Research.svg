@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="280" viewBox="0 0 340 280" color="black" font-family="sans-serif">
+<path d="M170 44V58H60V78M170 58V78M170 58H280V78M60 116V144M170 116V144M280 116V144M60 182V208H170V230M170 182V230M280 182V208H170" stroke="currentColor" opacity=".35" fill="none" stroke-width="1.5"/>
+<rect x="122" y="6" width="96" height="38" rx="6" fill="#89847a" fill-opacity=".2" stroke="#89847a"/>
+<text x="170" y="29" font-size="10.5" text-anchor="middle" font-weight="medium" fill="currentColor">Sacred Grove</text>
+<rect x="12" y="78" width="96" height="38" rx="6" fill="#71915f" fill-opacity=".2" stroke="#71915f"/>
+<text x="60" y="101" font-size="10.5" text-anchor="middle" font-weight="medium" fill="currentColor">Forestcraft</text>
+<rect x="122" y="78" width="96" height="38" rx="6" fill="#b28354" fill-opacity=".2" stroke="#b28354"/>
+<text x="170" y="101" font-size="10.5" text-anchor="middle" font-weight="medium" fill="currentColor">Warrior Rites</text>
+<rect x="232" y="78" width="96" height="38" rx="6" fill="#9581af" fill-opacity=".2" stroke="#9581af"/>
+<text x="280" y="101" font-size="10.5" text-anchor="middle" font-weight="medium" fill="currentColor">Ancestral Lore</text>
+<rect x="12" y="144" width="96" height="38" rx="6" fill="#71915f" fill-opacity=".2" stroke="#71915f"/>
+<text x="60" y="167" font-size="10.5" text-anchor="middle" font-weight="medium" fill="currentColor">Hidden Paths</text>
+<rect x="122" y="144" width="96" height="38" rx="6" fill="#b28354" fill-opacity=".2" stroke="#b28354"/>
+<text x="170" y="167" font-size="10.5" text-anchor="middle" font-weight="medium" fill="currentColor">Tempered Iron</text>
+<rect x="232" y="144" width="96" height="38" rx="6" fill="#9581af" fill-opacity=".2" stroke="#9581af"/>
+<text x="280" y="167" font-size="10.5" text-anchor="middle" font-weight="medium" fill="currentColor">Greater Omens</text>
+<rect x="122" y="231" width="96" height="38" rx="6" fill="#b4a05f" fill-opacity=".2" stroke="#b4a05f"/>
+<text x="170" y="254" font-size="10.5" text-anchor="middle" font-weight="medium" fill="currentColor">Ancient Traditions</text>
+</svg>

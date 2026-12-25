@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" width="110" height="110" style="color:black;background:white">
+<rect x="3" y="3" width="104" height="104" rx="8" fill="#829477" fill-opacity=".15"/>
+<circle cx="35" cy="30" r="12" fill="#7197b8" fill-opacity=".2" stroke="#7197b8"/>
+<circle cx="35" cy="30" r="8" fill="#7197b8"/>
+<circle cx="35" cy="55" r="12" fill="#7197b8" fill-opacity=".2" stroke="#7197b8"/>
+<circle cx="35" cy="55" r="8" fill="#7197b8"/>
+<circle cx="35" cy="80" r="12" fill="#7197b8" fill-opacity=".2" stroke="#7197b8"/>
+<circle cx="35" cy="80" r="8" fill="#7197b8"/>
+<circle cx="60" cy="30" r="12" fill="#b46d5a" fill-opacity=".2" stroke="#b46d5a"/>
+<circle cx="60" cy="30" r="8" fill="#b46d5a"/>
+<circle cx="60" cy="55" r="12" fill="#b46d5a" fill-opacity=".2" stroke="#b46d5a"/>
+<circle cx="60" cy="55" r="8" fill="#b46d5a"/>
+<circle cx="60" cy="80" r="12" fill="#b46d5a" fill-opacity=".2" stroke="#b46d5a"/>
+<circle cx="60" cy="80" r="8" fill="#b46d5a"/>
+</svg>
