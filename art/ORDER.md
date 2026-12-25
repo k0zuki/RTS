@@ -2,9 +2,22 @@
 
 Claude keeps this page up to date. ChatGPT draws only what is listed under "Now". Format rules: [`AGENTS.md`](../AGENTS.md).
 
-## Now · S-006 · The style, with character
+## Now · S-006 · One village in four moods
 
-**For:** confirming the style before anything is made for the game (decision 116). **Deliver to:** `art/concepts/S-006/village.png`, 1536 × 1024, with `manifest.json`. One picture.
+**For:** choosing the mood of the world (decisions 116 and 117). **Deliver to:** `art/concepts/S-006/`, four pictures, 1536 × 1024, with one `manifest.json`. **Start as soon as you read this.**
+
+| File | Mood | Ground and nature | Buildings | Light and colour |
+|---|---|---|---|---|
+| `1-autumn.png` | **Lived-in autumn.** Rough, wet, homely. People have worked here for a hundred years | Mud, olive and brown grass, puddles, birch and spruce | Turf, old thatch, grey wood, moss | Soft, overcast. Earth colours, small red trims |
+| `2-dark.png` | **Dark fantasy.** The old gods are real and not kind | Nearly black earth, dead and twisted trees, pale mushrooms, roots that come out of the ground, a few bones and hanging charms | Black, tarred wood, the gods look hungry, skulls of animals on the gables | Low, greenish and brown, with a few small warm lights in doors and at the shrine. **People stay the brightest things** |
+| `3-gothic.png` | **Cold Gothic.** Sharp, direct, strict | Frost, grey stone, bare trees like iron, straight hard edges | Steep, pointed roofs, tall narrow shapes, every line vertical, wood cut like blades | Cold blue-grey and black, white frost, one single accent: deep red |
+| `4-bold.png` | **Bold.** Between a comic shooter and pixel art, strongly exaggerated | Big simple shapes, hard areas of colour, a few thick strokes | Crooked, top-heavy, huge gods, tiny doors, an axe as tall as the hut | Thick uneven black lines, hard shadows in two steps, strong but dirty colours, slightly visible pixels. Here the lines may also be around buildings |
+
+**The four must differ at first glance, not only in tint.** Change shapes, trees, ground and light, not just the colours. What stays the same: the places, the angle, the sizes, who is fighting, and the idea of each building below. Do not copy anything from an existing game. In picture 4, people may have much larger heads, hands and weapons; the "no comic" rule in AGENTS.md does not apply to it.
+
+Work in this order and deliver what is finished if time or allowance runs out: 1, 2, 3, 4.
+
+**The points below apply to all four.** Where a mood above says something else about colour, ground or lines, the mood wins.
 
 **The director chose A** ([`A-models.png`](concepts/S-005/A-models.png)), with what B did better. ChatGPT's own argument for B is the reason: soldiers must stand out.
 
@@ -17,7 +30,7 @@ Claude keeps this page up to date. ChatGPT draws only what is listed under "Now"
 
 **2. Grittier colours**
 
-- Late autumn. Dark olive and brownish grass, wet dark earth, grey wood, old thatch. No bright lawn green, no orange-yellow wood.
+- In every mood: no bright lawn green, no orange-yellow wood.
 - The ground is duller and darker than the people on it. Still easy to read: no fog, no night, no strong light.
 
 **3. An environment with a history**
