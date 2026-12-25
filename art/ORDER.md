@@ -16,18 +16,26 @@ Claude keeps this page up to date. ChatGPT draws only what is listed under "Now"
 | `B-woodcut.png` | **Woodcut print** | A medieval woodcut that has come alive. Thick, uneven dark carved lines, shadows made only of cut strokes, five or six flat, slightly misprinted colours |
 | `C-altar.png` | **Altar carving** | Late Gothic carved altars. Deep, sharp folds, thin dramatic faces, crowded carved detail, near-black shadows, old gold and dark red catching the light |
 
-**The hall is not a house with ornaments.** Its shape itself must be new. A starting point, which you may improve: a hall grown around a huge ancient oak that breaks through the roof. The roof lies like the back of a sleeping animal. The corner posts are tall carved gods who carry it on their shoulders. The door is low, so everyone has to bow. Use the same idea in all three, so that the director compares styles.
+**The hall is not a house with ornaments.** Its shape itself must be new. The director's direction (decision 99): **a small wooden fort that seems alive in a strange way.**
+
+- Tall carved gods are its corner posts and carry the roof on their shoulders.
+- It looks grown rather than built: trunks that still have roots, branches and bark, an ancient oak breaking through the middle, a palisade like teeth or ribs.
+- Alive, but only just: it should feel as if it might breathe or turn its head when nobody looks. No cartoon face, no eyes and mouth on the front.
+- The ground shape is free: round, crooked or in several parts. The door is low, so everyone has to bow.
+- **Wood**, not stone.
+
+Use the same hall in all three pictures, so that the director compares styles.
 
 **What to learn from the director's examples. Learn from them, never copy a design:**
 
-- *Battle Realms:* every faction builds in a way nobody else would. You know the owner from the outline alone.
+- *Battle Realms:* every faction builds in a way nobody else would. You know the owner from the outline alone. The Wolf Clan is the closest to our Balts: wild, natural, made of what the land gives. They used stone and bone, we use wood.
 - *Sea of Thieves:* big, crooked, simple shapes and brave colour. Nothing is straight.
 - *Path of Exile 2:* weight, dirt, darkness, and light used for drama.
 - *Heroes III and Olden Era, town screens:* each town is a small world of its own, with impossible buildings in a mood you remember.
 
 **Fixed rules**
 
-- **Camera:** use [`camera-guide.png`](screenshots/S-002/camera-guide.png) as the picture's angle. 42° from above, turned 45°. **No vanishing point: edges that are parallel in the world stay parallel in the picture**, about 34° in both directions. In V1 they ran at 29°, 39° and 45°. The guide gives the angle and the ground rectangle, **not the shape of the hall**. The grey house is only a box.
+- **Camera:** use [`camera-guide.png`](screenshots/S-002/camera-guide.png) as the picture's angle. 42° from above, turned 45°. **No vanishing point: edges that are parallel in the world stay parallel in the picture**, about 34° in both directions. In V1 they ran at 29°, 39° and 45°. The guide gives only the angle and the scale, **not the shape of the hall or its ground**. The grey house is only a box.
 - Light from the upper left. A little ground under and around the hall. No text, no frame.
 - **Everything must make sense to the people who built it.** Paired animal heads look outward, away from each other. Ladders lead to an opening. Doors can be reached.
 - Shrink each picture until the Axeman is 70 pixels tall. Hall, man and weapon must still be clear.
