@@ -1,6 +1,6 @@
 # Milestone 1 · The Ford
 
-> **Waiting.** This is stage 3 of the [plan](PLAN.md) (decision 63). It is brought up to date with the approved outline before work starts. Step 0 moves to the start of the art stage.
+> **Waiting.** This is stage 3 of the [plan](PLAN.md) (decision 63). It is brought up to date with the approved outline before work starts. Step 0 moves to the start of the art stage. The first map is now a simple one with fields and forests, not the river (decision 89).
 
 **The question:** is it fun to grow a small village into a mixed army and beat a neighbour who is doing the same?
 

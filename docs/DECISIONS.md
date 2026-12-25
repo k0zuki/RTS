@@ -123,3 +123,12 @@ Decisions are numbered from here on. The 54 rows above count as 1 to 54, in orde
 | 78 | 2026-12-25 | Every faction can steal goods and must carry them home. Horde soldiers carry twice as much. Burning a building gives no wealth. | Agreed by the director on ChatGPT's and Claude's proposal. |
 | 79 | 2026-12-25 | At most three special units at a time, for now. | The old proposal allowed sixteen. |
 | 80 | 2026-12-25 | The Balts' rider throws javelins. With melee training he becomes a mounted spearman, who throws a javelin before he charges. He can also stay at range: slower, but safer when others block the way. | The director's idea. It replaces the Mounted Skirmisher that ChatGPT proposed. |
+| 81 | 2026-12-25 | Nobody stands on walls in the first version. Towers bring their own guards, like workplaces bring workers. Guards do not count towards the 50 soldiers and differ by faction, for example one crossbowman for the Order or two archers for another. | The director's idea: it saves places in the army and gives each faction its own towers. |
+| 82 | 2026-12-25 | Knowledge grows slowly by itself while the specialist building stands. Expeditions add a large step. Research costs no other resources. | Side question 2, answer A. |
+| 83 | 2026-12-25 | Only certain units can hide in a forest. | Side question 3, answer C. |
+| 84 | 2026-12-25 | A simple skirmish against the computer comes first. The story campaign is for later. | A skirmish is enough to test all mechanics. |
+| 85 | 2026-12-25 | There is one main hall per player for now. Losing it loses the match. | This simplifies decision 60. A second hall stays an idea (D-001). |
+| 86 | 2026-12-25 | The building list of outline 0.1 is used for now, with the Order's food chain changed: first a mill with its farmland around it, then a bakery. | The director's change. |
+| 87 | 2026-12-25 | Every building fits into a fixed rectangle, its yard included. The rectangle is used for placing it, as a border for controllable units, and for the building's interface. | Easy to build and easy to understand. |
+| 88 | 2026-12-25 | After the look is chosen, buildings except the main hall get two or three versions that differ only in looks, food buildings first. Examples: a Baltic gatherer with an apple orchard or berry bushes, a Byzantine farm with cows or pigs. | The director's idea. They all produce the same. |
+| 89 | 2026-12-25 | The first map is a simple, balanced one with plain fields and forests. | It replaces The Ford as the map of the first demo. The Ford stays on the map list. |
