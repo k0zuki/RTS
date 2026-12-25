@@ -2,11 +2,16 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-25 · Claude · Window W01 opened
+
+- ChatGPT's test files arrived on GitHub twice: once by hand and once from its scheduled task. Handovers work without the director.
+- Decisions 76 to 80 recorded. Ideas C-001 and C-002 written, both from faults ChatGPT found in the outline.
+
 ## 2026-12-25 · Claude · First window prepared
 
 - The art style is decided in words (decisions 72 to 74). The first window makes a look pack in three variants (decision 75): order S-002.
 - Fixed a fault in the workflow before it could happen: ChatGPT cannot mark its jobs as done, so an hourly task could have done the same job twice. A job now counts as done when its branch exists.
-- **Open:** the window itself. It waits for the director. ChatGPT's push from the director's computer is still untested.
+- **Open:** the window itself. It waits for the director. ChatGPT's push from the director's computer was still untested then.
 
 ## 2026-12-25 · Claude · The brief is answered
 

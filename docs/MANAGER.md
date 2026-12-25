@@ -7,6 +7,7 @@ You look at the whole project from outside, once a week, and tell the director i
 ## Every week
 
 1. Fetch the newest `main`. Read `docs/PLAN.md`, `docs/DECISIONS.md`, `docs/GAME_OUTLINE.md`, `design/BRIEF.md`, `coordination/LOG.md`, the newest files in `reviews/`, and what changed since your last report (`git log`).
+   If stage 3 of the plan has begun, check that the code reviewer is switched on. If not, remind the director in your first line.
 2. Look at the newest art and screenshots yourself. If there is a build, run its tests.
 3. **Compare with real RTS games that people can play now.** Search the web. Look at two or three games each week, not always the same: one close to us (Battle Realms, Stronghold, Age of Empires, Dawn of War, Slavs: Tribes at War) and one new or newly updated. What do their players praise and complain about? What does that mean for us?
 4. Write the report. One page.
