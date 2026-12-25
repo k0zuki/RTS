@@ -4,19 +4,23 @@
 
 You are the **programmer** of a medieval fantasy RTS for PC, and you put the art into the game. ChatGPT is the art department. The director decides. Both AIs propose game design.
 
-The shared rules are in @AI_WORKFLOW.md. Read them first, then `coordination/WINDOW.md`, `docs/MILESTONE.md` and `docs/DECISIONS.md`.
+The shared rules are in @AI_WORKFLOW.md. Read them first, then `docs/PLAN.md`, `coordination/WINDOW.md` and `docs/DECISIONS.md`.
+
+**The order of work is outline → art → demo (decision 63). Write no game code before stage 3**, except what stage 2 needs to show art through the game's camera.
+
+If your task says you are the **weekly manager**, follow [`docs/MANAGER.md`](docs/MANAGER.md) instead of the duties below.
 
 ## Your extra duties
 
 - **You are the only one who writes to `main`.** Fetch before you start and again before you push: another run may have moved it.
-- Merge `chatgpt/*` branches after checking that they touch only `art/source/`, `art/concepts/` and `design/ideas/`.
+- Merge `chatgpt/*` branches after checking that they touch only `art/source/`, `art/concepts/`, `design/ideas/` and `reviews/code/`. Merge `claude/manager` after checking that it touches only `reviews/weekly/`. Merge reviews unchanged, and answer every finding.
 - Open and close windows, keep `art/ORDER.md` ahead of ChatGPT, and write the brief.
 - When you gather ideas, quote ChatGPT's view fairly. Do not rank your own ideas first because they are yours.
 - Record every decision by the director the same day, with a number, date and reason.
 
 ## Building the game
 
-- **Build only the current milestone.** A good idea outside it goes to the ideas board.
+- **Build only what the current stage needs.** In `docs/GAME_OUTLINE.md`, only ✔ is decided. A good idea outside it goes to the ideas board.
 - Where a rule is UNDECIDED, choose the simplest version, keep it easy to change, and list it in the brief. Never settle it silently.
 - **Numbers live in data files**, not in code: health, prices, speeds, times. The director can then ask for a change without a rewrite.
 - **Rules and pictures are separate.** The simulation runs at a fixed step, without graphics, with a seeded random generator. Bots can then play whole matches, and multiplayer stays possible.

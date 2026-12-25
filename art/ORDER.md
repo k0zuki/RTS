@@ -2,9 +2,20 @@
 
 Claude keeps this page up to date. ChatGPT draws only what is listed under "Now". Format rules: [`AGENTS.md`](../AGENTS.md).
 
-## Now · A-001 · Look test
+## Now · S-001 · Sketches for the outline
 
-**For:** milestone 1, step 0. **Deliver to:** `art/source/A-001/`. **Work from the top down.** If time or allowance runs out, stop after a finished part.
+**For:** stage 1 of the [plan](../docs/PLAN.md). These are sketches to decide with, not game art. **Deliver to:** `art/concepts/`, names starting with `S-001-`. Quick and clear is better than finished.
+
+1. `S-001-map-ford.png`, `S-001-map-frozen-lake.png`, `S-001-map-monastery.png`: three maps from chapter 7 of the [outline](../docs/GAME_OUTLINE.md), whole, seen from above, painted like an old map. Show both villages, roads, water, forest, high ground and the notable places. No text.
+2. `S-001-villages.png`: the four villages side by side, small, seen from 42°. The **shape** must differ: walled, scattered, rings, dense streets.
+
+Soldiers and buildings are not sketched yet: their lists wait for the director's answers in the [brief](../design/BRIEF.md).
+
+## Waiting · A-001 · The first Axeman
+
+**Do not draw this yet.** It is the first order of stage 2.
+
+**For:** the check at the start of stage 2. **Deliver to:** `art/source/A-001/`. **Work from the top down.** If time or allowance runs out, stop after a finished part.
 
 ### 1. The Axeman, for a 3D figure
 
@@ -36,6 +47,6 @@ The man from study 02, linen version. Approved colours: peat-brown wool, oat lin
 - Paper texture, shadows on the ground, or text.
 - If a transparent background does not work, use flat `#FF00FF` and say so in the manifest.
 
-## Next, not yet ordered
+## Later
 
-The Order's Sergeant, the Hunter, the training buildings and trees. They wait until the director has seen the Axeman in the game.
+Everything else waits until the outline is approved and the director has seen the Axeman stand and walk.

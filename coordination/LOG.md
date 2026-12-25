@@ -2,6 +2,14 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-25 · Claude · Plan changed: paper first
+
+- The director changed the order of work: outline, then art, then demo (decision 63). The Ford waits as stage 3.
+- Written: the outline of the whole game, version 0.1; the plan; five questions in the brief; the guides for the weekly manager and the code reviewer (decisions 64 and 65).
+- **Checked:** the unit and building counts in the outline add up. Which RTS games are current was searched on the web, without playing them.
+- **Not checked:** ChatGPT has not seen the outline yet. The comparison with other games is a first, short look.
+- **Next:** the director answers the five questions, or opens the first window so ChatGPT can add its view.
+
 ## 2026-12-25 · Claude · Workflow in force
 
 - The director approved the workflow, Godot 4.8 and milestone 1. Decisions 55 to 62 are recorded.

@@ -12,9 +12,9 @@
 
 ## Status
 
-No playable build yet. The first milestone is [The Ford](docs/MILESTONE.md), made in Godot 4.8 for Windows.
+**Stage 1 of 4: the whole game on paper.** Then the art, then a playable demo in Godot 4.8 for Windows. [The plan](docs/PLAN.md) · [The whole game in one document](docs/GAME_OUTLINE.md)
 
-The game is made by a director, Claude (programming) and ChatGPT (art). [How we work](AI_WORKFLOW.md) · [Current window](coordination/WINDOW.md) · [Art order](art/ORDER.md) · [Ideas](design/ideas) · [Waiting for the director](design/BRIEF.md) · [Log](coordination/LOG.md)
+The game is made by a director, Claude (programming) and ChatGPT (art). [How we work](AI_WORKFLOW.md) · [Current window](coordination/WINDOW.md) · [Art order](art/ORDER.md) · [Ideas](design/ideas) · [Waiting for the director](design/BRIEF.md) · [Log](coordination/LOG.md) · [Reviews](reviews)
 
 ## Design archive
 

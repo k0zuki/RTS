@@ -8,7 +8,7 @@
 | PROPOSED | A working design, candidate name, numerical example, test or earlier alternative. Superseded examples are identified in place. |
 | UNDECIDED | No choice has been made. An unspecified cost, effect or limit is undecided, never implicitly zero. |
 
-**Decisions numbered 55 and higher in [DECISIONS.md](DECISIONS.md) take precedence over this document.**
+**Decisions numbered 55 and higher in [DECISIONS.md](DECISIONS.md) take precedence over this document. The current outline of the whole game is [GAME_OUTLINE.md](GAME_OUTLINE.md); this document is its history.**
 
 [Decisions](DECISIONS.md) · [Open questions](OPEN_QUESTIONS.md) · [Art direction](ART_DIRECTION.md) · [Concept art](../art/CONCEPTS.md)
 

@@ -1,5 +1,7 @@
 # Milestone 1 · The Ford
 
+> **Waiting.** This is stage 3 of the [plan](PLAN.md) (decision 63). It is brought up to date with the approved outline before work starts. Step 0 moves to the start of the art stage.
+
 **The question:** is it fun to grow a small village into a mixed army and beat a neighbour who is doing the same?
 
 You play the Baltic Pagans against a computer-controlled Teutonic Order. One map, a river between you, about 10 to 15 minutes. It runs on Windows 10.
