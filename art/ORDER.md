@@ -23,8 +23,8 @@ Claude keeps this page up to date. ChatGPT draws only what is listed under "Now"
 | File | Hall (decision 99) | Way of carving | Soldier |
 |---|---|---|---|
 | `balts.png` | The hall from S-003, now **taller and really a fort**: a ring of rough palisade, a low gate, a crooked lookout high in the broken oak. The carved gods stand three men high and carry the roof. Grown rather than built. It might breathe when nobody looks | Knotty, twisted, uneven | Axeman |
-| `order.png` | **A war cathedral.** The grand master made the church his war room. Tall, narrow, strict, far too heavy, on the ground shape of a cross. Rows of bells of all sizes, iron chains holding the walls together, shields and captured banners. Through the open doors a map table stands where the altar was. Dark brick, black iron, cloth-white, blood red | Straight, vertical, hard edges, sharp folds like armour | Sergeant: tall, narrow, long pointed shield |
-| `horde.png` | **The hall that never settled.** A great felt tent on huge crooked wheels, with smaller tents stacked on its back like a camel's load. A giant sky drum on top, horse tails flying in the wind. No stone, no stairs of stone: everything could leave tomorrow. Gold, dark leather, felt | Curved, sweeping, running animals | Sabreman |
+| `order.png` | **A war cathedral.** The grand master made the church his war room. Tall, narrow, strict, far too heavy, on the ground shape of a cross. Rows of bells of all sizes, iron chains holding the walls together, shields and captured banners. The altar has been dragged **outside, onto the broad steps in front of the doors**, and is now the war table: a big stone slab with a carved map and a few small flags. It must be visible from above, so nothing covers it. Dark brick, black iron, cloth-white, blood red | Straight, vertical, hard edges, sharp folds like armour | Sergeant: tall, narrow, long pointed shield |
+| `horde.png` | **The hall that never settled.** A great felt tent on huge crooked wheels, with smaller tents stacked on its back like a camel's load. A giant sky drum on top, horse tails flying in the wind. No stone, no stairs of stone: everything could leave tomorrow. Dark leather, heavy grey felt black with smoke, old gold only on fittings. **It must not look like a circus tent:** no stripes, no high pointed top, no scalloped edges, no rows of little flags, no bright red and yellow panels. Low, broad and bent by the wind, tied down with ropes and hides, like a loaded animal lying down | Curved, sweeping, running animals | Sabreman |
 | `byzantines.png` | **A clockwork palace.** Round, in rings that could turn against each other. Domes like the inside of a clock, water running down between the steps, brass birds on the roof. Rich, clever, slightly mad. Purple, metal, mosaic. No lilies | Round, layered, repeating scales, like carved ivory | Spearman: layered scales, spear well away from the body |
 
 **Corrections from S-003, for all four**
@@ -34,7 +34,8 @@ Claude keeps this page up to date. ChatGPT draws only what is listed under "Now"
 3. **The camera** as before: [`camera-guide.png`](screenshots/S-002/camera-guide.png) for angle and scale only. No vanishing point. Edges that are parallel in the world stay parallel, about 34° both ways. S-003 was closer, but still off by up to 7°.
 4. **Each hall must be known from its black shape alone**, and no hall may look like a house with ornaments.
 5. The hall is five to seven soldiers wide. The soldier is about 150 pixels tall in the picture. Light from the upper left. No text, no frame.
-6. Stone looks like stone and iron like iron: the **shapes** are carved, the materials are real. Everything must make sense to the people who built it.
+6. **Show only what the camera can see.** Roofs hide what is inside. Anything important stands outside or on top.
+7. Stone looks like stone and iron like iron: the **shapes** are carved, the materials are real. Everything must make sense to the people who built it.
 
 Work in the order of the table. If time or allowance runs out, deliver what is finished and say so.
 
