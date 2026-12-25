@@ -1,6 +1,6 @@
 # The whole game on paper
 
-> **Version 0.1, 25 December 2026. Written by Claude for the director to change.**
+> **Version 0.2, 25 December 2026. Chapters 1 to 4 contain all decisions up to 100. Chapters 5 to 12 are still version 0.1 and are updated next;** where they disagree with [DECISIONS.md](DECISIONS.md), the decisions win.
 > **✔** decided by the director. **◇** proposal, nothing decided. Numbers are starting points only.
 > When a chapter is approved, its ◇ become ✔ and it replaces the older drafts in `GAME_DESIGN.md`.
 
@@ -16,18 +16,18 @@ You lead a village in an exaggerated 13th-century Europe. Villagers arrive by th
 |---|---|---|
 | **Village** | Build, repair and grow | Every builder is a soldier you do not have |
 | **Army** | Train better soldiers | Retraining costs time, resources and the veteran's rank |
-| **Map** | Explore, hold places, raid | Every soldier out there is missing at home |
+| **Map** | Explore, hold places, trade, raid | Every soldier out there is missing at home |
 
-**Winning:** destroy the enemy's last main hall. While you still have one, you can rebuild. ✔
+**Winning:** destroy the enemy's main hall. Each player has one, and losing it ends the match. ✔
 
-**A match, 25 to 40 minutes** ◇
+**A match, 25 to 35 minutes** ✔ The first real fight comes after 5 to 10 minutes. The map decides when: long distances and few resources make it later. ✔
 
 | Minutes | What happens |
 |---|---|
-| 0–5 | First workplaces. A scout looks around |
-| 5–12 | First soldiers, first notable places, small raids |
-| 12–25 | Mixed soldiers, walls, research, fights over trade and roads |
-| 25–40 | Masters, special units and rams. Someone's hall falls |
+| 0–5 ◇ | First workplaces. A scout looks around |
+| 5–10 ◇ | First soldiers, first notable places, the first raid |
+| 10–22 ◇ | Mixed soldiers, walls, research, fights over trade, roads and new mines |
+| 22–35 ◇ | Masters, special units and rams. Someone's hall falls |
 
 ## 2. The village
 
@@ -35,25 +35,35 @@ You lead a village in an exaggerated 13th-century Europe. Villagers arrive by th
 
 | Group | Most | Who controls them |
 |---|---|---|
-| Workers | 40 | Nobody. A workplace brings two of its own; they work and carry goods in plain sight ✔ |
+| Workers | 40 | Nobody. A workplace brings its own; they work and carry goods in plain sight ✔ Two for each workplace ◇ |
 | Villagers | 10 | You. They build, repair and train ✔ |
 | Soldiers | 50 ✔ | You |
+| Tower guards | Set by the number of towers | Nobody. A tower brings its own. They do not count towards the 50 ✔ |
 
-- A new villager arrives about every 20 seconds while there is **food in store and room in a house**. No food means nobody comes; nobody starves. ◇
+- **Villagers come out of the main hall by themselves** while there is food and room. A button stops and restarts it. ✔ About one every 20 seconds. ◇ No food means nobody comes; nobody starves. ◇
+- **The main hall is the first warehouse.** Storehouses are optional and shorten the walk. ✔
 - A house gives room for 8 people. ◇
-- Dead workers are replaced slowly by their workplace. ◇
+- Dead workers and guards are replaced slowly by their building. ◇
 - One villager is always kept back from automatic training, so you can still build. ◇
+- **In a raid,** workers flee into their building. Everyone you control, villagers included, stays and fights, villagers with the tool they carry. ✔
+- What happens to a player who has lost everything but the hall is being discussed: [C-001](../design/ideas/C-001-recover-from-a-raid.md).
 
 **Resources** ✔ four of them
 
-| Resource | From ◇ | For ◇ |
+| Resource | From | For ◇ |
 |---|---|---|
-| Food | Fields, forest, herds | New villagers, all training |
-| Wood | Trees | Buildings, palisades, rams, bows |
-| Iron | Mines on the map, few and worth fighting for | Armoured and mixed soldiers |
-| Wealth | **Trade.** Your market sends a trader with a cart along the road to a trading post on the map and back | Mixed soldiers, masters, research |
+| Food | Fields, forest, herds. Grows again ✔ | New villagers, all training |
+| Wood | Trees. Grow again ✔ | Buildings, palisades, rams, bows |
+| Iron | Mines on the map, few and worth fighting for ◇ They run out, but an empty mine still gives a little ✔ | Armoured and mixed soldiers |
+| Wealth | **Trading and raiding** ✔ | Mixed soldiers, masters |
 
-The trader makes wealth visible and gives raiders something to catch. ◇
+**Trading** ✔ Every faction has one simple trader with one bonus. The trader walks from your market to a trading post on the map and back. ◇
+
+| Order | Balts | Horde | Byzantines |
+|---|---|---|---|
+| Tougher | Leaves the road and cuts corners | Faster | Carries more, and is a little tougher (a quarter to a third of the Order's bonus) |
+
+**Raiding** ✔ Everyone can steal and must carry the goods home. Horde soldiers carry twice as much. Burning a building gives no wealth. You can rob a loaded trader or a workplace that has goods. ◇
 
 ## 3. The four factions
 
@@ -64,18 +74,23 @@ The trader makes wealth visible and gives raiders something to catch. ◇
 | **In one line** | Slow, and very hard to push back | You do not see them until it is too late | Always somewhere else | The clever, expensive army |
 | **Strong at** | Holding ground, armour, walls | Forest, ambush, recovering | Speed, open ground, raids | Machines, fire, combining units |
 | **Weak at** | Speed, catching anyone | Open fields, heavy armour | Narrow places, sieges, holding ground | Slow start, high cost |
-| **Village twist** | Grain goes to a bakehouse: more food, but two buildings to protect | Food comes from living forest. Cutting it down for wood costs food and hiding places | Herds graze in the open and can be driven elsewhere. Burning enemy buildings brings wealth | Houses standing close together pay tax. A dense city is rich and burns well |
+| **Main hall** ✔ | A strict war cathedral, used as a war room, with bells | A small wooden fort with carved gods, alive in a strange way | A great tent on wheels, still to be judged | A clockwork palace |
+| **Village twist** | A mill with farmland around it, then a bakery ✔ More food, but two buildings to protect | Food comes from living forest. Cutting it down for wood costs food and hiding places | Herds graze in the open and can be driven elsewhere. The best raiders: they carry twice as much ✔ | Houses standing close together pay tax. A dense city is rich and burns well |
 | **Shape of the village** | Tight, walled | Scattered among trees | Loose rings of yurts | Dense streets |
 | **Walls** | Brick and stone | Palisade | Stakes only | Stone |
+| **Towers** | More of them through research ✔ | | | More of them through research ✔ |
+
+Each village has its **own soundscape**, built around the main hall. ✔
 
 ## 4. Units
 
 **The rule for everyone** ✔ villager → basic soldier → mixed soldier → master. Each step is a real walk into a building.
 
-**Size** ◇ 11 soldiers per faction: 5 basic, 4 mixed, 1 master, 1 special. That makes 44. Not every combination exists, only those worth having. Training order does not matter.
+**Size** ✔ 11 soldiers per faction: 5 basic, 4 mixed, 1 master, 1 special. That makes 44. The names and jobs below are ◇ unless marked. Not every combination exists, only those worth having. Training order does not matter.
 
 - Basic and mixed soldiers have no buttons to press. Masters and special units have **one** ability each. ✔ the limit, ◇ exactly one
-- A special unit takes 3 of the 50 places, so nobody fields ten of them. ◇
+- **At most three special units at a time**, for now. ✔ Each takes 1 of the 50 places. ◇
+- Why anyone should keep basic soldiers is being discussed: [C-002](../design/ideas/C-002-why-keep-basic-soldiers.md).
 - Every faction also has villagers, workers, a trader and a ram. ◇
 
 ### Teutonic Order ◇
@@ -102,12 +117,12 @@ The trader makes wealth visible and gives raiders something to catch. ◇
 | Basic | Hunter | Ranged | Quick bow, good eyes |
 | Basic | Žolininkas | Healer | Herb healer |
 | Basic | Krivis | Specialist | Goes to sacred places |
-| Basic | Pathfinder | Fifth role, **open** | Hides in forest, lays snares on paths |
+| Basic | Raitelis (name ◇) | Rider | ✔ Light rider who throws javelins |
 | Mixed | Forest Raider | Melee + ranged | Throws axes, then charges. Not slowed by forest |
 | Mixed | Bloodbound Warrior | Melee + healer | Heals himself to full |
 | Mixed | Sacred Guardian | Melee + specialist | Tough, stronger near sacred places and the grove |
-| Mixed | Snare Hunter | Ranged + Pathfinder | Slows riders and heavy troops |
-| Master | Wild Hunt Warrior | Forest Raider + Pathfinder | **Vanish:** disappears in forest, the first blow hits hard |
+| Mixed | Mounted Spearman | Melee + rider | ✔ Throws a javelin, then charges. Can also stay at range: slower, but safer |
+| Master | Wild Hunt Warrior | Forest Raider or Mounted Spearman + the third role | **Vanish:** rider and horse disappear in forest, the first blow hits hard |
 | Special | Omen Walker | Krivis's journey ✔ | **Raven Flight:** a raven shows the land along its path |
 
 ### Golden Horde ◇
@@ -142,7 +157,7 @@ The trader makes wealth visible and gives raiders something to catch. ◇
 | Master | Fire Wagon | Fire Siphoner or Bolt Engine + the third role | **Sea Fire:** the ground burns for a while |
 | Special | Imperial Automaton | Scholar's journey | **Ram:** the lion lunges into the first thing in its way |
 
-**What I changed from the older drafts:** Bell Bearer, Raven Caller and War Drummer are gone, because they did the special unit's job. The Hospitaller Knight exists once. The Varangian Guard is set aside: training a scholar into an axeman made little sense.
+**What I changed from the older drafts:** Bell Bearer, Raven Caller and War Drummer are gone, because they did the special unit's job. The Hospitaller Knight exists once. The Varangian Guard is set aside: training a scholar into an axeman made little sense. **New in 0.2:** the Balts have a rider. The Pathfinder and the Snare Hunter are gone.
 
 ## 5. Buildings
 

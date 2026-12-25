@@ -2,6 +2,11 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-25 · Claude · S-003 checked
+
+- **V1 of S-002: rejected** by the director as generic. Not used.
+- **S-003: delivered, waits for the director.** All three are a real step away from V1, clear at game size, and their camera is much closer to the game's. Still open in all three: the edges are not yet exactly parallel, the gods are seen too much from the front, the Axeman looks less carved than the hall, and the hall reads more as a hut than as a small fort.
+
 ## 2026-12-25 · Claude · Workflow changes
 
 - Decision 95. Done now: manager every second Monday, code review as a window job after bigger features, one sample before large orders.
