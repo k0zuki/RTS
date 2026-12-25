@@ -165,3 +165,4 @@ Decisions are numbered from here on. The 54 rows above count as 1 to 54, in orde
 | 120 | 2026-12-25 | Each player may have four towers. Research gives the Order and the Byzantines two more. | As above. It gives decision 90 its starting numbers. |
 | 121 | 2026-12-25 | Only the Balts' Hunter, Forest Raider and Wild Hunt Warrior can hide in forest. | As above. It fills in decision 83. |
 | 122 | 2026-12-25 | The first map has four kinds of notable places: faction site, trading post, rich mine and old watchtower. | As above. The other three kinds come with later maps. |
+| 123 | 2026-12-25 | All four moods of S-006 are rejected. No mood is chosen. | The director: the colour palettes are lost, the hall looks wonky, and no building has correct perspective. How to go on is open. |

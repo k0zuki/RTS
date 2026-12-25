@@ -2,9 +2,17 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-25 · Claude · S-006 rejected, and why
+
+- The director rejected all four (123). Claude had written that the angle was right. **That was wrong.** With the camera lines laid over the pictures, the walls roughly follow them, but the lookout, the roof, the gods and the fallen tree each point their own way.
+- **Cause 1:** every part is painted separately by an image generator. It imitates perspective, it does not calculate it. Better wording will not fix that.
+- **Cause 2:** no palette was fixed first. The order described colours in words, four times.
+- **Cause 3:** Claude's order asked for an uneven roof, a crooked lookout and gods as pillars on one 340-pixel building.
+- No new art is ordered until the director chooses a way forward.
+
 ## 2026-12-25 · Claude · S-006 checked
 
-- **Delivered: four moods of the same village. Waits for the director.** Every building now has its own idea, and the angle is right.
+- **Delivered: four moods of the same village. Waits for the director.** Every building now has its own idea. ~~The angle is right.~~ Corrected below.
 - **Open in all four:** the soldiers are nearly the same in every picture, so mood 4 is not exaggerated yet where people are concerned. The hall has ordinary windows and has lost its own palisade. Different faces for the same soldier look good, but each one is a full extra set of animations.
 
 ## 2026-12-25 · Claude · Outline 0.2 complete

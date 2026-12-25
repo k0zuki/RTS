@@ -55,7 +55,7 @@ Made by a director, Claude (code) and ChatGPT (art)</p>
 
 | Lately | |
 |---|---|
-| 25 December 2026 | The style changes from large, detailed paintings to simple game pictures. Two mock screenshots are being drawn to choose from |
+| 25 December 2026 | The style changes from large, detailed paintings to simple game pictures. Six mock screenshots later, the right look is not found yet |
 | 25 December 2026 | Four ideas for main halls. Rules for trade, raids, iron, towers and the length of a match are decided |
 | 25 December 2026 | The outline of the whole game, and the way the team works |
 
