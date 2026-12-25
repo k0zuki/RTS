@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch();for(const n of process.argv.slice(2)){const p=await b.newPage({viewport:{width:1920,height:1080}});p.on('pageerror',e=>console.log(n,'ERR',e.message));
+await p.setContent('<body style="margin:0;background:#000"><canvas id=c style="display:block"></canvas></body>');await p.addScriptTag({content:'(()=>{'+fs.readFileSync('lib.js','utf8')+'\n'+fs.readFileSync(n+'.js','utf8')+'})()'});await p.screenshot({path:n+'.png'});await p.close()}await b.close()})()

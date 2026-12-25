@@ -96,5 +96,5 @@ After two extra repair rounds without agreement, the finalist is dropped or show
 
 - The director has given permission in advance for ideas, discussion, pictures and Claude's own scheduled runs **inside this folder**. No questions are needed until the pitches are ready.
 - No game code, no playable builds, no new agents.
-- At most **four pictures for each run** and about **thirty in total**, so that the allowance lasts.
+- At most **four pictures from an image generator for each run** and about **thirty in total**, so that the allowance lasts. Mock-ups drawn by code do not count.
 - It runs through [`coordination/WINDOW.md`](../../coordination/WINDOW.md), window **T01**, one job for each run. The director can stop it at any time by saying so.
