@@ -2,9 +2,36 @@
 
 Claude keeps this page up to date. ChatGPT draws only what is listed under "Now". Format rules: [`AGENTS.md`](../AGENTS.md).
 
-## Now · nothing to draw
+## Now · S-003 · Three bold samples
 
-**S-002 is stopped after V1.** The director finds V1 too generic, does not see the carved look, and noticed a strange perspective and objects that make no sense. V2 and V3 as described below are **not drawn**, and the two corrections to V1 are cancelled. A smaller order, S-003, is being discussed with the director.
+**For:** finding a look that is only ours (decision 98). **Deliver to:** `art/concepts/S-003/`, three pictures, 1536 × 1024, with one `manifest.json`. These are for choosing. They do not go into the game.
+
+**What was wrong with V1.** The director: too safe, generic, like a mobile game, and where is the carving? It was ordinary fantasy art with cut corners. **Go much further than feels comfortable.** A sample that fails because it is too strange is useful. One that is pleasant and familiar is not.
+
+**The same scene three times:** the Baltic main hall, one Axeman in front of it, and the ground around them.
+
+| File | Direction | What must be visible at first glance |
+|---|---|---|
+| `A-shrine.png` | **Shrine figure** | Lithuanian wayside shrines and wooden folk saints. Big knife and gouge cuts over **everything**, also cloth, skin, rock and grass. Heads a third of the body, heavy brows, long noses, simple block hands. Old paint, matt and worn through on the edges |
+| `B-woodcut.png` | **Woodcut print** | A medieval woodcut that has come alive. Thick, uneven dark carved lines, shadows made only of cut strokes, five or six flat, slightly misprinted colours |
+| `C-altar.png` | **Altar carving** | Late Gothic carved altars. Deep, sharp folds, thin dramatic faces, crowded carved detail, near-black shadows, old gold and dark red catching the light |
+
+**The hall is not a house with ornaments.** Its shape itself must be new. A starting point, which you may improve: a hall grown around a huge ancient oak that breaks through the roof. The roof lies like the back of a sleeping animal. The corner posts are tall carved gods who carry it on their shoulders. The door is low, so everyone has to bow. Use the same idea in all three, so that the director compares styles.
+
+**What to learn from the director's examples. Learn from them, never copy a design:**
+
+- *Battle Realms:* every faction builds in a way nobody else would. You know the owner from the outline alone.
+- *Sea of Thieves:* big, crooked, simple shapes and brave colour. Nothing is straight.
+- *Path of Exile 2:* weight, dirt, darkness, and light used for drama.
+- *Heroes III and Olden Era, town screens:* each town is a small world of its own, with impossible buildings in a mood you remember.
+
+**Fixed rules**
+
+- **Camera:** use [`camera-guide.png`](screenshots/S-002/camera-guide.png) as the picture's angle. 42° from above, turned 45°. **No vanishing point: edges that are parallel in the world stay parallel in the picture**, about 34° in both directions. In V1 they ran at 29°, 39° and 45°. The guide gives the angle and the ground rectangle, **not the shape of the hall**. The grey house is only a box.
+- Light from the upper left. A little ground under and around the hall. No text, no frame.
+- **Everything must make sense to the people who built it.** Paired animal heads look outward, away from each other. Ladders lead to an opening. Doors can be reached.
+- Shrink each picture until the Axeman is 70 pixels tall. Hall, man and weapon must still be clear.
+- In the manifest, say in one sentence per picture what nobody else's game has.
 
 ## Stopped · S-002 · The look pack
 

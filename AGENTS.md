@@ -32,6 +32,7 @@ Everything else is read-only for you. If something there is wrong, say so in you
 ## The look (approved)
 
 - **Painted woodcarving** (decisions 72 to 74): shapes with large, uneven planes, as if cut by hand, then painted with gouache and watercolour. Skin is skin and iron is iron; only the **shapes** are carved. Not comic, not cel-shaded, not photoreal, not cute, not a wooden toy.
+- **Bold and unique before realistic** (decision 98). V1 of S-002 was rejected as generic. If your picture could be from any fantasy mobile game, start again. Impossible shapes are welcome. Three questions before you deliver: Have I seen this building before? Can I see the knife cuts at once? Does every object make sense for the people who made it?
 - **Strong exaggeration** of what is seen from above: heads, hands, shoulders, weapons, hats. Feet and body width stay sensible. Special units may go further.
 - **Brushwork** bold on ground, roofs and walls; only a few large strokes on soldiers.
 - Beautiful land, rough people. Everyone is completely serious, even in a ridiculous situation.
