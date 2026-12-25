@@ -2,6 +2,11 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-25 · Claude · S-004 checked
+
+- **Delivered: four halls with one soldier each. Waits for the director.** They belong to one game, and each hall is unmistakable.
+- **Open:** the Order's church is too low and spread out for a war cathedral. The Baltic fort is still broader than tall. The big knife cuts of sample A have become a fine texture. The soldiers look less carved than the halls. The Byzantine palace is the cleanest and the closest to ordinary fantasy.
+
 ## 2026-12-25 · Claude · S-003 checked
 
 - **V1 of S-002: rejected** by the director as generic. Not used.
