@@ -1,6 +1,6 @@
 # The whole game on paper
 
-> **Version 0.2, 25 December 2026.** Contains all decisions up to 117. Where it disagrees with [DECISIONS.md](DECISIONS.md), the decisions win.
+> **Version 0.2, 25 December 2026.** Contains all decisions up to 122. Where it disagrees with [DECISIONS.md](DECISIONS.md), the decisions win.
 > **✔** decided by the director. **◇** proposal, nothing decided. Numbers are starting points only.
 > When a chapter is approved, its ◇ become ✔ and it replaces the older drafts in `GAME_DESIGN.md`.
 
@@ -40,7 +40,7 @@ You lead a village in an exaggerated 13th-century Europe. Villagers arrive by th
 | Soldiers | 50 ✔ | You |
 | Tower guards | Set by the number of towers | Nobody. A tower brings its own. They do not count towards the 50 ✔ |
 
-- **Villagers come out of the main hall by themselves** while there is food and room. A button stops and restarts it. ✔ About one every 20 seconds. ◇ No food means nobody comes; nobody starves. ◇
+- **Villagers come out of the main hall by themselves** while there is food and room. A button stops and restarts it. ✔ About one every 20 seconds. ◇ No food means nobody comes; nobody starves. ✔
 - **The main hall is the first warehouse.** Storehouses are optional and shorten the walk. ✔
 - A house gives room for 8 people. ◇
 - Dead workers and guards are replaced slowly by their building. ◇
@@ -185,7 +185,7 @@ Every faction has the same 15 jobs, with its own look and name. The Order has on
 
 - Place buildings freely; villagers put them up step by step. Drag to plan a wall. ✔
 - Every building fits into a fixed rectangle, its yard included. The rectangle is also the border for units and the area you click. ✔ Only main halls may have their own ground shape. ✔
-- Buildings cannot be turned. ◇ Every direction would need its own set of pictures. Walls and gates have the directions they need.
+- Buildings cannot be turned. ✔ Every direction would need its own set of pictures. Walls and gates have the directions they need.
 - One main hall per player. ✔ A second one stays an [idea](../design/ideas/D-001-second-main-hall.md).
 - A mixed soldier needs both training buildings. Nothing else is locked. ◇
 - Later, ordinary buildings get two or three versions that differ only in looks, food buildings first. ✔
@@ -194,7 +194,7 @@ Every faction has the same 15 jobs, with its own look and name. The Order has on
 
 - Nobody stands on walls. ✔
 - A tower brings its own guards and shoots by itself. Guards do not count towards the 50. ✔
-- Each player may have a limited number of towers. The Order and the Byzantines can raise the limit through research. ✔ Start: four, research adds two. ◇
+- Each player may have a limited number of towers. The Order and the Byzantines can raise the limit through research. ✔ Four each, research adds two. ✔
 
 | Tower ◇ | Guards | Good at |
 |---|---|---|
@@ -233,7 +233,7 @@ Every faction has the same 15 jobs, with its own look and name. The Order has on
 | Healing | Everyone slowly heals to 80%. The rest needs a healer ✔ |
 | Ranks | A small bonus, well below 30%, and a small sign above the head. Retraining starts again at the lowest rank ✔ Three ranks: Recruit, Veteran +5%, Elite +10% health and damage ◇ |
 | Earning a rank | By fighting, not only by the last blow. A healer earns it by healing ◇ |
-| Hiding | Only certain units can hide in forest ✔ Hunter, Forest Raider and Wild Hunt Warrior ◇ An enemy who comes close, or an attack, reveals them ◇ |
+| Hiding | Only certain units can hide in forest ✔ The Balts' Hunter, Forest Raider and Wild Hunt Warrior ✔ An enemy who comes close, or an attack, reveals them ◇ |
 | Behaviour | Normal, defensive, aggressive ✔ |
 | Bodies | Enemies block the way, friends make room ✔ |
 | Height | From high ground you see everything; from below you do not see up a cliff ✔ Archers on high ground hit 10% harder ◇ |
@@ -250,7 +250,7 @@ Every faction has the same 15 jobs, with its own look and name. The Order has on
 
 ## 7. Maps
 
-**Notable places** ◇ give a reason to explore. They stand empty until someone comes.
+**Notable places** give a reason to explore. They stand empty until someone comes. The first map has four kinds: faction site, trading post, rich mine and old watchtower. ✔ What each gives is ◇.
 
 | Place | What it gives |
 |---|---|
@@ -288,10 +288,10 @@ Every faction has the same 15 jobs, with its own look and name. The Order has on
 |---|---|---|---|
 | **Village** (all) | Better tools: workers are faster | Strong timber: buildings are tougher | Good roads: workers and traders walk faster |
 | **War** (all) | Hard training: a little more health | Tempered iron: a little more damage | Long march: more stamina |
-| **Order** | Watchmen: two more towers ✔ the idea | Processions: Preachers heal allies near them | Great bells: halls and towers warn of enemies early |
+| **Order** | Watchmen: two more towers ✔ | Processions: Preachers heal allies near them | Great bells: halls and towers warn of enemies early |
 | **Balts** | Hidden paths: units that can hide may also move while hidden, slowly | Bog walkers: mud does not slow you | Greater omens: the raven flies further |
 | **Horde** | Quick hands: stealing goes faster | Endless steppe: riders recover faster | Ancestor drums: Second Wind reaches further |
-| **Byzantines** | City watch: two more towers ✔ the idea | Field engineers: machines are repaired on the march | Lasting fire: Sea Fire burns longer |
+| **Byzantines** | City watch: two more towers ✔ | Field engineers: machines are repaired on the march | Lasting fire: Sea Fire burns longer |
 
 ## 9. Features
 
@@ -320,7 +320,7 @@ Every faction has the same 15 jobs, with its own look and name. The Order has on
 | Villager, worker, trader | 3 | 3 | 12 |
 | Ram | 1 | | 1 |
 | Buildings | 15 | 16 | 61 |
-| Notable places | up to 7 | | 7, the faction site in four forms: 10 |
+| Notable places | 4 | | 7, the faction site in four forms: 10 |
 | Trees, rocks, ground, small things ◇ | about 15 | | about 40 |
 | Icons ◇ | about 45 | about 40 | about 180 |
 | Maps | 1 | | 7 |
@@ -348,14 +348,6 @@ A first, short look from general knowledge, not checked with sources. The manage
 
 ## 12. Questions for the director
 
-Answer by chapter: *"5 ok, 6 ok, 7 change …"*. What is approved becomes ✔. The points where Claude is least sure:
-
-| Chapter | Question | Claude suggests |
-|---|---|---|
-| 2 | Can people starve? | No. Without food nobody new comes |
-| 5 | Can buildings be turned? | No, it would multiply the pictures |
-| 5 | How many towers? | Four, six with research |
-| 6 | Who can hide in forest? | Three Baltic soldiers, nobody else |
-| 7 | Are seven kinds of notable places too many for the first map? | Start with four: faction site, trading post, rich mine, old watchtower |
+Answer by chapter: *"5 ok, 6 ok, 7 change …"*. What is approved becomes ✔. The five points where Claude was least sure are answered (decisions 118 to 122).
 
 Discussed on the ideas board: [recovering from a raid](../design/ideas/C-001-recover-from-a-raid.md), [why keep basic soldiers](../design/ideas/C-002-why-keep-basic-soldiers.md), [the title](../design/ideas/D-003-the-title.md).
