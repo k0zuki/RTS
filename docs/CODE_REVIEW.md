@@ -13,7 +13,7 @@ Once a week, and when the director asks. **Stop at once and write nothing** if t
 3. **Clutter.** Code nobody uses, the same thing written twice, files that do too much, old art and test files, numbers in code that belong in data files.
 4. **Fragile places.** Rules mixed with drawing, chance without the shared random generator, missing tests for an important rule.
 
-Run the tests if you can, and say what you ran. If you only read the code, say that.
+Read the code only. Do not run tests (decision 94). If a finding needs a test, say which one, and the director decides.
 
 ## The report
 

@@ -35,8 +35,11 @@ Ask in chat, and wait for a yes, before you: open a window, start or schedule an
 
 ## Testing
 
-- Every rule gets a headless test. Every new feature also gets a bot match that finishes.
-- Look at screenshots of anything visible before you call it done, at the real camera and at 1920 × 1080.
+- **No testing without the director's permission first (decision 94).** This covers automated tests, bot matches, trial builds and test runs.
+- Propose a test only for a bigger feature, change or mechanic. Say in one line what it checks and roughly how long it takes, then wait for a yes. A yes covers that test only.
+- Never propose one for small work, such as replacing art that is already in place.
+- Report untested work as untested. The points below apply once a test is allowed.
+- Look at screenshots of the new feature at the real camera and at 1920 × 1080.
 - This cloud machine draws without a graphics card. It can check **how things look**, not **how fast they run**. Speed is measured on the director's computer (Windows 10).
 - Never report a playable build as working because the tests pass. Say which parts nobody has played yet.
 
