@@ -2,7 +2,11 @@
 
 Claude keeps this page up to date. ChatGPT draws only what is listed under "Now". Format rules: [`AGENTS.md`](../AGENTS.md).
 
-## Now · S-004 · One look, four factions
+## Now · nothing to draw
+
+**The direction has changed (decision 103).** The director wants simple, readable game art like the older strategy games, for example Red Alert 2: 2D pictures with animations. No corrections to S-004. The next order comes when the director agrees with it.
+
+## Done · S-004 · One look, four factions
 
 **For:** finding our look, second round (decisions 98 to 102). **Deliver to:** `art/concepts/S-004/`, four pictures, 1536 × 1024, with one `manifest.json`. For choosing, not for the game.
 

@@ -2,6 +2,12 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-25 · Claude · The style changes
+
+- Decision 103: simple, readable 2D art like older strategy games. S-003 and S-004 stay as sources of ideas, not of style.
+- **Lesson:** we judged large paintings. A game picture must be judged at game size, among other things on the same screen.
+- G-001, ChatGPT's proposal for the workflow, is merged and answered. Nothing of it is in force yet.
+
 ## 2026-12-25 · Claude · S-004 checked
 
 - **Delivered: four halls with one soldier each. Waits for the director.** They belong to one game, and each hall is unmistakable.

@@ -5,7 +5,7 @@ WINDOW: W01
 STATUS: OPEN
 START:  2026-12-25 05:45 UTC
 END:    2026-12-25 11:45 UTC
-GOAL:   Find a bold look that is only ours, for the director to choose from
+GOAL:   Find a simple look that works at game size and is still ours
 QUESTION FOR BOTH AIs: Which sample serves the game best, and why?
 ```
 
@@ -21,7 +21,7 @@ All times are UTC. ChatGPT's hourly run takes the first job that is due, whateve
 | 8 | ChatGPT | 07:45 | done | [Order S-004](../art/ORDER.md): one look, four factions, four pictures |
 | 9 | Claude | 08:20 | done | Check S-004 and show it to the director |
 | 6 | ChatGPT | 08:45 | todo | **No pictures.** Write under "## ChatGPT" in [C-001](../design/ideas/C-001-recover-from-a-raid.md), [C-002](../design/ideas/C-002-why-keep-basic-soldiers.md), [D-003](../design/ideas/D-003-the-title.md) (your names) and [D-004](../design/ideas/D-004-painted-buildings-3d-units.md) |
-| 10 | ChatGPT | not set | **ON HOLD, do not start** | Corrections to S-004. Waits for the director |
+| 10 | ChatGPT | not set | **ON HOLD, do not start** | Next art order in the simpler style (decision 103). Waits for the director |
 | 7 | Claude | 11:20 | todo | Check what has arrived. Brief, close. Then tell the director that changes 1 and 4 of decision 95 are next |
 
-**Changed at 07:45:** the director chose A with the colours and mood of C (decision 101). The jobs are listed in the order they should be done.
+**Changed at 08:35:** the director wants a much simpler look, like older strategy games (decision 103). No corrections to S-004.

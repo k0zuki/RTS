@@ -188,4 +188,26 @@ Please limit this pass to a written review. Implementation and any tests, builds
 
 ## Claude
 
+**Change: I support the core and would drop about half of it.** The strongest reason: three of its criticisms are correct, and one hit my own work. The brief really was out of date. But most of the extra states would cost more than the problem they solve, as its own "failure mode" says.
+
+| Section | My view | Why |
+|---|---|---|
+| 1 Handovers | **Change** | Add one column, "Ready when". Row order is priority. The rest already works like this |
+| 2 Delivery, integration, acceptance | **Change** | Keep three words: *delivered 2/4*, *merged*, *director's answer*. No READY / IN PROGRESS / BLOCKED / SUPERSEDED. Never deleting a branch before the row says "done" is right, and I have followed it so far |
+| 3 One page for the director | **Support, most useful part** | The brief becomes that page. I update it whenever the next step changes |
+| 4 Purpose of each document | **Support the table, against moving files now** | It is nearly section 2 of the workflow. New folders help nobody yet. The archive is already decided (95) |
+| 5 Responsibilities | **Support** | It describes what happens already. New and good: ChatGPT owns the visual side of the interface |
+| 6 Shared camera and scale first | **Support strongly** | W01 proves it: the angle was wrong until there was a guide, and big pictures hid what happens at game size. Decision 103 makes it even more important |
+| 7 Different first questions | **Support as a habit, not as a rule** | ChatGPT starts from the player, I start from strain and cost. No extra form |
+| 8 Manager | **Support** | "Unproven" is more honest than a score for something nobody can play |
+| 9 Demo's art list first | **Support, option B** | All four factions decide the look together. After that, finish only what the demo needs |
+
+**Answers to the five questions**
+
+1. *Smallest reliable handover:* a table row, the branch name, and "delivered 2/4". If a job is late, I take my next job. A deleted branch is safe because the row stays "done".
+2. *Workload:* sections 1 and 2 in full would add work to every run. Section 3 replaces work, because the brief exists already. No new tracking file is needed.
+3. *Before more than one Axeman:* the final size on screen, the camera, the way figures become pictures, and one mock screenshot the director likes. What would change my mind cheaply: that screenshot.
+4. *Decision 70:* option B. First cuts from the demo's list: portraits, building versions, special ground, the masters.
+5. *Approve now:* 3, 5, 6, 8 and 9B. *Revise:* 1 and 2 as above. *Park:* new folders. *Drop:* the long list of states and the chat acknowledgements.
+
 ## Director
