@@ -2,7 +2,45 @@
 
 Claude keeps this page up to date. ChatGPT draws only what is listed under "Now". Format rules: [`AGENTS.md`](../AGENTS.md).
 
-## Now · S-005 · Two mock screenshots
+## Now · S-006 · The style, with character
+
+**For:** confirming the style before anything is made for the game (decision 116). **Deliver to:** `art/concepts/S-006/village.png`, 1536 × 1024, with `manifest.json`. One picture.
+
+**The director chose A** ([`A-models.png`](concepts/S-005/A-models.png)), with what B did better. ChatGPT's own argument for B is the reason: soldiers must stand out.
+
+**Draw the same scene again:** same places, same angle, same sizes, same people as in `A-models.png` and [`layout-guide.png`](screenshots/S-005/layout-guide.png). Change these four things:
+
+**1. People stand out**
+
+- A thin dark outline around every person, as in [`B-pixels.png`](concepts/S-005/B-pixels.png). Buildings get a much weaker one or none.
+- Weapons and shield edges clearly brighter. The Hunters must be seen at once against the ground: lighter hood or tunic, bright bow.
+
+**2. Grittier colours**
+
+- Late autumn. Dark olive and brownish grass, wet dark earth, grey wood, old thatch. No bright lawn green, no orange-yellow wood.
+- The ground is duller and darker than the people on it. Still easy to read: no fog, no night, no strong light.
+
+**3. An environment with a history**
+
+- The road is mud with ruts and puddles, trampled wide at the gate and in front of the hall. Narrow paths lead from door to door.
+- Around the houses few, repeated small things: firewood, a drying net, baskets, a hollow-log beehive, tree stumps near the woodcutter, a carved wayside shrine on a post at the road.
+- Trees with more character: some crooked, one dead. Still only three or four kinds. Rocks with moss.
+- **At most fifteen small things in all**, none in the way of soldiers.
+
+**4. Buildings that are not just huts.** One strong idea for each, seen at once at this size:
+
+| Building | Idea |
+|---|---|
+| **Main hall** | Bring back the idea of [S-004](concepts/S-004/balts.png), simplified: the two gods in front are **bowed and carry the roof on their shoulders**, their beards become roots in the ground. The oak is thick and cracked and lifts the roof. A crooked lookout sits in it. The roof is uneven, like the back of an animal. It may be up to 340 pixels wide and clearly taller than before |
+| **House**, twice the same | Half sunk into the earth, a heavy roof of turf and moss almost to the ground, two crossed horse heads on the gable that look outward, a little smoke |
+| **Woodcutter** | Built into an enormous fallen tree trunk: the hollow trunk is the workshop, a plank roof leans against it, a large axe stands in a stump in front. Piles of logs |
+| **Palisade** | Uneven, thick and thin stakes, a few leaning, one carved with a face at each side of the opening |
+
+**Keep what worked in A:** calm, few details, soft plain shading, one short shadow, everything readable at once. **More character does not mean more detail.** Shape and colour do the work. Same object, same picture. Selection rings and health bars as before.
+
+Light from the upper left. No text.
+
+## Done · S-005 · Two mock screenshots
 
 **For:** choosing a simple look (decision 103). **Deliver to:** `art/concepts/S-005/`, two pictures, 1536 × 1024, with one `manifest.json`. For choosing, not for the game.
 

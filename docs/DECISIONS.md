@@ -158,3 +158,4 @@ Decisions are numbered from here on. The 54 rows above count as 1 to 54, in orde
 | 113 | 2026-12-25 | There are three game speeds: slow, normal and fast. The game is balanced for normal. | The director's choice, option A. Slow helps beginners, because no orders can be given while paused. |
 | 114 | 2026-12-25 | The computer opponent never sees through the fog, on any level. | Agreed by the director on Claude's proposal. Hiding would be worthless otherwise. |
 | 115 | 2026-12-25 | Yardstick for balance: five or six soldiers are a danger to an undefended trader or mine, but not to a village with towers. | Agreed by the director on Claude's proposal. |
+| 116 | 2026-12-25 | The style is A of S-005: small 2D pictures in the manner of simple 3D models, with the dark outlines and brighter weapons of B. Colours become grittier, the environment and the ordinary buildings get more character. | The director's choice between the two mock screenshots. Pixel art is dropped. |

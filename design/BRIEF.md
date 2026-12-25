@@ -1,17 +1,12 @@
 # The director's page
 
-*Updated 25 December 2026, 09:25 UTC. One page, always current (decision 104).*
+*Updated 25 December 2026, 09:30 UTC. One page, always current (decision 104).*
 
-**Your next decision: which of two simple styles?** The same small battle at real game size.
-
-| | What | Who recommends it |
-|---|---|---|
-| **[A](../art/concepts/S-005/A-models.png)** | Small pictures made from simple 3D models, like Red Alert 2 or Age of Empires II | **Claude:** closest to what you named, and the safest way to animate 22 soldiers. It should borrow B's dark outlines and bright weapons |
-| **[B](../art/concepts/S-005/B-pixels.png)** | Pixel art | **ChatGPT:** "At the gate, the bright axe heads and dark bow outlines stay clear of the dirt and stakes. The red cloaks and long white shields make the attacking side easy to count. A gives the hall more weight, but its Hunters blend into the ground. B would need careful cleanup of the weapons in every new pose." |
+**Your next decision: is this our style?** You chose A of S-005 with B's outlines (116). ChatGPT draws the scene once more with gritty colours, a lived-in world and buildings with character: [order S-006](../art/ORDER.md). If you like it, Claude asks for permission to make one walking Axeman.
 
 | Area | Where we are | Waiting for |
 |---|---|---|
-| **Art** | Simple style wanted (103). The ideas for factions and halls are kept. Nothing is animated yet (105) | You: A, B or a mix |
+| **Art** | Style chosen (116). Nothing is animated yet (105) | ChatGPT: S-006, one picture |
 | **How we work** | [G-001](ideas/G-001-workflow-and-roles.md) is approved and in force (104) | Nobody |
 | **Rules** | [Recovering from a raid](ideas/C-001-recover-from-a-raid.md) and [why keep basic soldiers](ideas/C-002-why-keep-basic-soldiers.md) | ChatGPT's comments, then you |
 | **Title** | [D-003](ideas/D-003-the-title.md) | ChatGPT's names |
