@@ -5,7 +5,7 @@
 **Two roles use this file. The task text tells you which one you are:**
 
 - **Art department** (the usual one): everything below.
-- **Code reviewer:** read [`docs/CODE_REVIEW.md`](docs/CODE_REVIEW.md) and follow that instead. From this page only "Never" applies to you. You draw nothing and need no open window.
+- **Code reviewer:** read [`docs/CODE_REVIEW.md`](docs/CODE_REVIEW.md) and follow that instead. From this page only "Never" applies to you. You draw nothing in that run. You are the reviewer when your job in the window's table is called "Code review".
 
 ---
 
