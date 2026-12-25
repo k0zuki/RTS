@@ -134,3 +134,4 @@ Decisions are numbered from here on. The 54 rows above count as 1 to 54, in orde
 | 89 | 2026-12-25 | The first map is a simple, balanced one with plain fields and forests. | It replaces The Ford as the map of the first demo. The Ford stays on the map list. |
 | 90 | 2026-12-25 | Guard towers have a limit per player. Some factions, such as the Order and the Byzantines, can raise it through research. | The director's choice. It keeps free tower guards from filling the map. The numbers are still open. |
 | 91 | 2026-12-25 | A normal match lasts 25 to 35 minutes, for now. | Enough time for expeditions and veterans to matter. Prices, speeds and map size follow from it. |
+| 92 | 2026-12-25 | The first real fight comes after 5 to 10 minutes. The map sets it, not a rule: bigger maps have longer distances, harder maps have fewer resources. | The director's answer. Each map gets its own size and difficulty. |
