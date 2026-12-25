@@ -2,7 +2,43 @@
 
 Claude keeps this page up to date. ChatGPT draws only what is listed under "Now". Format rules: [`AGENTS.md`](../AGENTS.md).
 
-## Now · S-001 · Sketches for the outline
+## Now · S-002 · The look pack
+
+**For:** choosing the look (decision 75). **Deliver to:** `art/concepts/S-002/`, with one `manifest.json` per variant (`V1-manifest.json` and so on). These pictures are for choosing. They do not go into the game.
+
+**Three variants. All of them follow decisions 72 to 74. They differ in what leads:**
+
+| Variant | What leads | In short |
+|---|---|---|
+| **V1 · Carved** | The shape | Big, clear cut planes. Few brush strokes. Quiet surfaces, strong light and shadow |
+| **V2 · Painted** | The brush | Softer carving, broad visible gouache strokes, ragged edges, rich colour in the shadows |
+| **V3 · Folk** | The character | The largest heads, noses, hands and hats. Houses that lean and almost have a face. Odd, but serious |
+
+**Five pictures for each variant**, landscape 1536 × 1024:
+
+| File | Shows |
+|---|---|
+| `V1-world.png` | One piece of land: grass, a muddy road with a bend, a forest edge, a rock ledge, shallow water, an old watchtower. One Axeman, for size |
+| `V1-order.png` | Main hall · Sergeant · Bellkeeper · trader with cart |
+| `V1-balts.png` | Main hall · Axeman · Omen Walker · trader with pack horse and light cart |
+| `V1-horde.png` | Main hall · Sabreman · Thunder Drummer · trader with fast cart |
+| `V1-byzantines.png` | Main hall · Spearman · Imperial Automaton · trader with large cart |
+
+**Rules for all fifteen**
+
+- Seen from **42° above**, same diagonal, no horizon, light from the upper left.
+- Faction pictures: flat light grey background, no paper, no swatches, no text. Hall on the left, the three figures on the right, nothing overlapping.
+- **True sizes next to each other**, as in study 05: the hall about four times as wide as a soldier is tall. In the game a soldier is about 70 pixels tall.
+- **Keep the subjects and the arrangement the same in all three variants.** Only the style changes. Otherwise the director compares ideas, not styles.
+- Each faction must be recognisable from its **shapes alone**. Claude turns every picture into grey and into black outlines to check.
+- Look at each picture shrunk until the soldier is 70 pixels tall before you deliver it.
+- The studies 01 to 06 show who the figures are. Do **not** copy their style; it is what we are moving away from.
+
+One variant per job. If the allowance runs low: finish the current variant, stop, and say so. Three factions in one variant help less than one complete variant.
+
+## Waiting · S-001 · Sketches for the outline
+
+**Do not draw this yet.** It waits until the look is chosen.
 
 **For:** stage 1 of the [plan](../docs/PLAN.md). These are sketches to decide with, not game art. **Deliver to:** `art/concepts/`, names starting with `S-001-`. Quick and clear is better than finished.
 

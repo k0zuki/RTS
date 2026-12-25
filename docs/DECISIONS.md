@@ -114,3 +114,7 @@ Decisions are numbered from here on. The 54 rows above count as 1 to 54, in orde
 | 69 | 2026-12-25 | Wealth comes from both trading and raiding. Factions differ in which one suits them better. | Brief question 4, answers A and C together. How each faction does it is still open. |
 | 70 | 2026-12-25 | Art is made for all four factions side by side, but only after the art style has been discussed and agreed. | Brief question 5, answer B. This replaces "two factions first" in the plan. |
 | 71 | 2026-12-25 | Claude asks the director before anything that uses much usage or is an important decision. | The director wants to make changes first. |
+| 72 | 2026-12-25 | The art style is **painted woodcarving**: shapes look cut by hand, then painted with gouache. People, iron and cloth stay people, iron and cloth; nothing is made of wood that is not wood. It develops the approved painted diorama further. | The director chose Claude's four picks after ChatGPT's proposal. |
+| 73 | 2026-12-25 | People are strongly exaggerated, but not extremely. Special units may go further. Brushwork is bold on the world and calm on soldiers. | As above. |
+| 74 | 2026-12-25 | Beautiful land, rough people. Completely serious characters in sometimes ridiculous situations. This is also the tone of the writing. | As above. It settles the open question about tone. |
+| 75 | 2026-12-25 | The first goal is a small look pack: the world and each faction, in three variants to choose from. It is the job of the first work window. | The director wants to choose a look before going deeper. |

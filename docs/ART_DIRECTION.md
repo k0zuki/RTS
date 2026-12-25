@@ -1,5 +1,7 @@
 # Art direction
 
+> **Decisions 72 to 74 in [DECISIONS.md](DECISIONS.md) come first:** painted woodcarving, strong exaggeration, bold brushwork on the world and calm on soldiers. The older text below still holds where it agrees with them.
+
 **APPROVED** — A gritty, stylized fantasy diorama set in an exaggerated 13th-century Europe. The view stays fixed as the player pans over painted landscapes, working settlements and individually controlled soldiers. The four civilizations are the Teutonic Order, Baltic Pagans, Golden Horde and Byzantine Empire.
 
 **PROPOSED** — Use the [concept catalogue](../art/CONCEPTS.md) for individual studies, prompts and revision history. The overhead figures and ford paintings show how shapes and colors might work in the game. They are illustrations. Actual camera calibration, model proportions, movement and readability still need testing in-engine.

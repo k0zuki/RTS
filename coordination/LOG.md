@@ -2,6 +2,12 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-25 · Claude · First window prepared
+
+- The art style is decided in words (decisions 72 to 74). The first window makes a look pack in three variants (decision 75): order S-002.
+- Fixed a fault in the workflow before it could happen: ChatGPT cannot mark its jobs as done, so an hourly task could have done the same job twice. A job now counts as done when its branch exists.
+- **Open:** the window itself. It waits for the director. ChatGPT's push from the director's computer is still untested.
+
 ## 2026-12-25 · Claude · The brief is answered
 
 - The director answered all five questions (decisions 66 to 70) and wants to be asked before larger steps (decision 71).

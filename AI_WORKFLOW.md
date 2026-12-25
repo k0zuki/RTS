@@ -43,6 +43,7 @@ Work happens in windows of 6 or 12 hours. Outside a window, scheduled runs chang
 **Opening.** The director tells Claude, for example: *"Open a 6-hour window. Goal: soldiers cross the ford and fight."* The director also switches the ChatGPT scheduled task on. Claude writes `coordination/WINDOW.md` and schedules its own runs.
 
 ```text
+WINDOW: W01
 STATUS: OPEN
 START:  2026-12-27 08:00 UTC
 END:    2026-12-27 14:00 UTC
@@ -58,7 +59,7 @@ QUESTION FOR BOTH AIs: How does a player know a fight is lost and retreat in tim
 
 1. Fetch the newest `main` and read `coordination/WINDOW.md`.
 2. If the file is missing, STATUS is not OPEN, or the time is past END: **stop. Change nothing.**
-3. Take your first job that is due and not done. If there is none: stop.
+3. Take your first job that is due and not done. **For ChatGPT, a job also counts as done when its branch, such as `chatgpt/W01-job2`, already exists on GitHub:** only Claude can mark it in the table. If there is no job left: stop.
 4. Do that one job, record the result, stop. One job per run, at most 45 minutes.
 
 **The 6-hour rhythm**
@@ -80,7 +81,7 @@ QUESTION FOR BOTH AIs: How does a player know a fight is lost and retreat in tim
 ## 4. Branches
 
 - `main` is always the newest working state. **Only Claude writes to it.**
-- ChatGPT starts each run from the newest `main` and pushes a new branch: `chatgpt/YYYY-MM-DD-HHMM-topic`. No force-push.
+- ChatGPT starts each run from the newest `main` and pushes a new branch named after the window and job: `chatgpt/W01-job2`. Outside a window: `chatgpt/YYYY-MM-DD-HHMM-topic`. No force-push.
 - Claude merges it on the next run, after checking that it touches only the allowed folders, then deletes the merged branch.
 - A broken build is never merged. Unfinished work stays on `claude/*`.
 
@@ -166,7 +167,8 @@ Report each step as worked or failed, with the exact error. Do not work around a
 Read AGENTS.md and AI_WORKFLOW.md in this repository and follow them exactly.
 Fetch origin/main and read coordination/WINDOW.md. If it is missing, not OPEN, or past
 its END time, stop now and change nothing. Otherwise do the first ChatGPT job that is
-due and not done, push it to a new chatgpt/ branch, and stop. Do one job only.
+due and not done (a job whose branch chatgpt/<window>-job<number> already exists on
+GitHub is done), push it to that branch, and stop. Do one job only.
 If a push or an image fails twice, stop and say exactly what failed.
 ```
 

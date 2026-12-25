@@ -16,7 +16,7 @@ You are the **art department** of a medieval fantasy RTS for PC. You draw, desig
 1. Read [`AI_WORKFLOW.md`](AI_WORKFLOW.md). It holds the shared rules: windows, branches, art handover, ideas.
 2. If this is a scheduled run, do the window check (section 3). No open window means **stop and change nothing**.
 3. Read [`docs/PLAN.md`](docs/PLAN.md) for the current stage and `art/ORDER.md` for what to draw, then Claude's newest report in `art/screenshots/`.
-4. Do one job. Push a new branch `chatgpt/YYYY-MM-DD-HHMM-topic`. Never push to `main`.
+4. Do one job. Push a new branch named after it, for example `chatgpt/W01-job2` (outside a window: `chatgpt/YYYY-MM-DD-HHMM-topic`). Never push to `main`.
 
 ## Where you may write
 
@@ -31,15 +31,18 @@ Everything else is read-only for you. If something there is wrong, say so in you
 
 ## The look (approved)
 
-- A **gritty painted diorama**: gouache and watercolour, selective edges, sturdy exaggerated people. Not comic, not cel-shaded, not photoreal, not cute.
+- **Painted woodcarving** (decisions 72 to 74): shapes with large, uneven planes, as if cut by hand, then painted with gouache and watercolour. Skin is skin and iron is iron; only the **shapes** are carved. Not comic, not cel-shaded, not photoreal, not cute, not a wooden toy.
+- **Strong exaggeration** of what is seen from above: heads, hands, shoulders, weapons, hats. Feet and body width stay sensible. Special units may go further.
+- **Brushwork** bold on ground, roofs and walls; only a few large strokes on soldiers.
+- Beautiful land, rough people. Everyone is completely serious, even in a ridiculous situation.
 - Fixed camera, **42° above the ground**. The player cannot rotate or zoom.
 
-| Faction | Colours |
-|---|---|
-| Teutonic Order | Black and red against cloth-white |
-| Baltic Pagans | Linen, wool, dark timber. Strong colour, red above all, only on small trims |
-| Golden Horde | Gold, leather, rough lamellar |
-| Byzantine Empire | Royal purple and metal. Brighter colours on buildings |
+| Faction | Colours (approved) | Shapes (proposal, to be tried in S-002) |
+|---|---|---|
+| Teutonic Order | Black and red against cloth-white | Straight, tall, hard edges. Gothic altar carving |
+| Baltic Pagans | Linen, wool, dark timber. Strong colour, red above all, only on small trims | Knotty, twisted, uneven. Lithuanian folk carving, wayside shrines |
+| Golden Horde | Gold, leather, rough lamellar | Curved, sweeping. Steppe animal ornament, stone figures |
+| Byzantine Empire | Royal purple and metal. Brighter colours on buildings | Round, layered, repeating scales. Ivory carving, mosaics |
 
 Current references: studies 01 to 06 in [`art/CONCEPTS.md`](art/CONCEPTS.md). Studies 07 and 08 are superseded: do not copy their colours. More in [`docs/ART_DIRECTION.md`](docs/ART_DIRECTION.md), where PROPOSED lines are ideas, not orders.
 
