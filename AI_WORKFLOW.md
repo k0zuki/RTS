@@ -11,8 +11,8 @@ The common rules for everyone working on this game. Claude also reads [`CLAUDE.m
 | **Director** | Sets the goal of each window, plays the builds, answers the brief | Everything about the game | Anything |
 | **Claude** | Programming, putting art into the game, testing, builds, merging, gathering ideas into the brief | How the code works | `main`, `claude/*` |
 | **ChatGPT** (Codex) | Art, visual design, readability review of screenshots | How to draw what is ordered | `chatgpt/*` branches only |
-| **Manager** (Claude, weekly) | Looks at the whole project from outside and reports: [`docs/MANAGER.md`](docs/MANAGER.md) | Nothing | `claude/manager`, only `reviews/weekly/` |
-| **Code reviewer** (ChatGPT, weekly) | Checks the code and recommends fixes: [`docs/CODE_REVIEW.md`](docs/CODE_REVIEW.md) | Nothing | `chatgpt/*`, only `reviews/code/` |
+| **Manager** (Claude, every second Monday) | Looks at the whole project from outside and reports: [`docs/MANAGER.md`](docs/MANAGER.md) | Nothing | `claude/manager`, only `reviews/weekly/` |
+| **Code reviewer** (ChatGPT, after each bigger feature) | Checks the code and recommends fixes: [`docs/CODE_REVIEW.md`](docs/CODE_REVIEW.md) | Nothing | `chatgpt/*`, only `reviews/code/` |
 | **Both AIs** | Propose game design and comment on each other's ideas | Nothing about the design | `design/ideas/` |
 
 - A proposal becomes a rule only when the director says so. Silence is not approval, and two AIs agreeing is not approval.
@@ -38,7 +38,7 @@ The background files keep superseded drafts on purpose. **Never build or draw fr
 
 ## 3. Work windows
 
-Work happens in windows of 6 or 12 hours. Outside a window, scheduled runs change nothing. The two weekly checks are the exception: they run without a window, but only write their own report.
+Work happens in windows of 6 or 12 hours. Outside a window, scheduled runs change nothing. The manager is the exception: it runs without a window, but only writes its own report.
 
 **Opening.** The director tells Claude, for example: *"Open a 6-hour window. Goal: soldiers cross the ford and fight."* The director also switches the ChatGPT scheduled task on. Claude writes `coordination/WINDOW.md` and schedules its own runs.
 
@@ -91,6 +91,7 @@ QUESTION FOR BOTH AIs: How does a player know a fight is lost and retreat in tim
 2. ChatGPT delivers to `art/source/<order>/` with a `manifest.json`. Originals are never changed afterwards.
 3. Claude converts the files for the game and puts them in. Screenshots go to `art/screenshots/<order>/` when the director wants to see them there.
 4. Claude reports what was used, changed or rejected, and why. ChatGPT reads this before the next order.
+5. **Large orders start with one sample** (decision 95). The rest is drawn only after the director has said yes to it. This starts with the order after S-002.
 
 **If ChatGPT cannot push:** it packs everything, message included, into **one file**. The director hands that file to Claude. The same check applies.
 
@@ -174,23 +175,15 @@ GitHub is done), push it to that branch, and stop. Do one job only.
 If a push or an image fails twice, stop and say exactly what failed.
 ```
 
-**The code reviewer** is a second scheduled task in the same project: once a week on Sunday evening, separate worktree, GPT-6.3 Astra, effort **High**. Until the demo has code it has nothing to do, so create it when stage 3 begins.
-
-```text
-You are the code reviewer, not the art department. Read AGENTS.md and docs/CODE_REVIEW.md
-in this repository and follow them exactly. This task does not need an open window.
-Fetch origin/main. If there is no game/ folder, or it has not changed since your last
-report in reviews/code/, stop now and write nothing. Otherwise write one report, push it
-to a new chatgpt/ branch, and stop. Do not change any code.
-```
+**The code reviewer** needs no task of its own. After each bigger feature Claude puts a job "Code review" into the window's table, and ChatGPT's hourly task does it by following [`docs/CODE_REVIEW.md`](docs/CODE_REVIEW.md). Every run starts fresh, so the reviewer is not influenced by drawing work. Before the first review, Claude reminds the director, who can raise the effort to **High** for that window.
 
 **If the rehearsal fails:** allow this project to use the network and push to `chatgpt/*`, then try again. Do not give it full access to the computer. If it still fails, use the one-file handover in section 5; the rest of the workflow stays the same.
 
-## 9. The weekly checks
+## 9. The regular checks
 
 | When | Who | What happens with it |
 |---|---|---|
-| Sunday evening | Code reviewer (from stage 3) | Claude answers every finding: fixed, planned or no, with a reason |
-| Monday morning | Manager | The director reads one page. Answers go to Claude, who records them |
+| After each bigger feature, from stage 3 | Code reviewer | Claude answers every finding: fixed, planned or no, with a reason |
+| Every second Monday | Manager | The director reads one page. Answers go to Claude, who records them |
 
 Claude merges the reports into `main` unchanged, also when they criticise Claude. A recommendation is not an order: anything about the game itself needs the director.

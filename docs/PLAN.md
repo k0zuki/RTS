@@ -11,7 +11,7 @@ Paper first, then art, then the demo (decision 63).
 
 **When stage 3 begins, remind the director:**
 
-- [ ] **Switch on ChatGPT's code reviewer.** The director asked for this reminder on 25 December 2026. The text to paste is in [`AI_WORKFLOW.md`](../AI_WORKFLOW.md), section 8. Claude says it in chat before the first game code is written; the weekly manager checks that it happened.
+- [ ] **ChatGPT's code reviewer starts now.** The director asked for this reminder on 25 December 2026. Claude says it in chat before the first game code is written, and adds the job "Code review" after the first bigger feature. The manager checks that it happened.
 - [ ] Ask for permission to check that a small build starts on the director's computer.
 
 **One check at the start of stage 2.** The first art is a single Axeman, who must stand and walk in the game's camera before the rest is drawn. This is not a demo, only a look at one figure. Without it, 43 more soldiers could be painted in a form the game cannot use.

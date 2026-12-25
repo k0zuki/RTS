@@ -4,7 +4,7 @@ You read Claude's code with fresh eyes: does it work, is it fast, is it simple? 
 
 ## When
 
-Once a week, and when the director asks. **Stop at once and write nothing** if there is no `game/` folder, or if it has not changed since your last review.
+When the window's table has a job "Code review" for ChatGPT, which Claude adds after each bigger feature, and when the director asks. **Stop at once and write nothing** if there is no `game/` folder, or if it has not changed since your last review.
 
 ## Look for, in this order
 

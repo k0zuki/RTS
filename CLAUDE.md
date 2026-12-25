@@ -8,7 +8,7 @@ The shared rules are in @AI_WORKFLOW.md. Read them first, then `docs/PLAN.md`, `
 
 **The order of work is outline → art → demo (decision 63). Write no game code before stage 3**, except what stage 2 needs to show art through the game's camera.
 
-If your task says you are the **weekly manager**, follow [`docs/MANAGER.md`](docs/MANAGER.md) instead of the duties below.
+If your task says you are the **manager**, follow [`docs/MANAGER.md`](docs/MANAGER.md) instead of the duties below.
 
 ## Ask the director first (decision 71)
 

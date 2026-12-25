@@ -2,6 +2,11 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-25 · Claude · Workflow changes
+
+- Decision 95. Done now: manager every second Monday, code review as a window job after bigger features, one sample before large orders.
+- **Open until W01 is closed:** the new rhythm for art windows, and moving the old background files to an archive after checking them against outline 0.2.
+
 ## 2026-12-25 · Claude · Window W01 opened
 
 - ChatGPT's test files arrived on GitHub twice: once by hand and once from its scheduled task. Handovers work without the director.
