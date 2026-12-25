@@ -273,7 +273,7 @@ Each village has its **own soundscape**, built around the main hall. ✔
 | Three computer characters: builder, raider, attacker | Multiplayer. The code is prepared for it from the start | Ship battles |
 | A tutorial village | Three or four players, teams | Shop, loot boxes |
 | Minimap, alerts, idle-villager button | Map editor | |
-| Pause **with** giving orders, three game speeds | More special units, masters and siege weapons | |
+| Pause without giving orders ✔, three game speeds | More special units, masters and siege weapons | |
 | Saving during a match | Weather that changes play | |
 | Units show through roofs and trees as an outline | Bandits, wolves, merchants on the map | |
 | Voices and music with a sound for each faction | A fifth faction, such as the Cumans | |
