@@ -116,6 +116,7 @@ CUTS:          What it replaces or simplifies.
 **Rules**
 
 - **Think first, read later.** When a window has a design question, each AI writes its own answer before reading the other's.
+- Claude keeps the list of ideas in `design/ideas/README.md` up to date, so the director can follow along on GitHub.
 - Each AI writes only under its own heading. Every comment says **support**, **change** or **against**, and why. "Good idea" alone is not a comment.
 - Two rounds of comments at most. Then the idea is READY, even if the AIs disagree.
 - At most 2 new ideas per AI per window and 12 open ideas in total. To add a thirteenth, park one.
