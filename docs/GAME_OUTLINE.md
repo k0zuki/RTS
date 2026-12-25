@@ -1,6 +1,6 @@
 # The whole game on paper
 
-> **Version 0.2, 25 December 2026. Chapters 1 to 4 contain all decisions up to 100. Chapters 5 to 12 are still version 0.1 and are updated next;** where they disagree with [DECISIONS.md](DECISIONS.md), the decisions win.
+> **Version 0.2, 25 December 2026.** Contains all decisions up to 117. Where it disagrees with [DECISIONS.md](DECISIONS.md), the decisions win.
 > **✔** decided by the director. **◇** proposal, nothing decided. Numbers are starting points only.
 > When a chapter is approved, its ◇ become ✔ and it replaces the older drafts in `GAME_DESIGN.md`.
 
@@ -74,7 +74,7 @@ You lead a village in an exaggerated 13th-century Europe. Villagers arrive by th
 | **In one line** | Slow, and very hard to push back | You do not see them until it is too late | Always somewhere else | The clever, expensive army |
 | **Strong at** | Holding ground, armour, walls | Forest, ambush, recovering | Speed, open ground, raids | Machines, fire, combining units |
 | **Weak at** | Speed, catching anyone | Open fields, heavy armour | Narrow places, sieges, holding ground | Slow start, high cost |
-| **Main hall** ✔ | A strict war cathedral, used as a war room, with bells | A small wooden fort with carved gods, alive in a strange way | A great tent on wheels, still to be judged | A clockwork palace |
+| **Main hall** ✔ | A strict war cathedral, used as a war room, with bells | A small wooden fort with carved gods, alive in a strange way | A great tent on wheels, with a drum | A clockwork palace |
 | **Village twist** | A mill with farmland around it, then a bakery ✔ More food, but two buildings to protect | Food comes from living forest. Cutting it down for wood costs food and hiding places | Herds graze in the open and can be driven elsewhere. The best raiders: they carry twice as much ✔ | Houses standing close together pay tax. A dense city is rich and burns well |
 | **Shape of the village** | Tight, walled | Scattered among trees | Loose rings of yurts | Dense streets |
 | **Walls** | Brick and stone | Palisade | Stakes only | Stone |
@@ -161,37 +161,59 @@ Each village has its **own soundscape**, built around the main hall. ✔
 
 ## 5. Buildings
 
-◇ Every faction has the same 15 jobs, with its own look and name. The Order has one more, the Bakehouse. That makes 61 buildings.
+Every faction has the same 15 jobs, with its own look and name. The Order has one more, because its food comes from a mill and then a bakery. That makes 61 buildings. ✔ for now; the names are ◇
 
 | Job | Teutonic Order | Baltic Pagans | Golden Horde | Byzantine Empire |
 |---|---|---|---|---|
-| Main hall | Commandery | Great Hall | Khan's Yurt | Governor's Palace |
+| Main hall, first warehouse | Commandery | Great Hall | Khan's Yurt | Governor's Palace |
 | Room for people | Brick cottage | Timber house | Yurt | Town house |
-| Food | Farm + **Bakehouse** | Forager's hut | Herd pen | Farm |
+| Food | **Mill** with its farmland, then **Bakery** ✔ | Forager's hut | Herd pen | Farm |
 | Wood | Woodcutter | Woodcutter | Woodcutter | Woodcutter |
 | Iron | Mine | Bog-iron pit | Ore camp | Mine |
-| Wealth | Market | Amber trader | Caravan camp | Bazaar |
-| Storage closer to work | Storehouse | Storehouse | Supply yurt | Warehouse |
+| Wealth, sends the trader | Market | Amber trader | Caravan camp | Bazaar |
+| Storage closer to work, optional | Storehouse | Storehouse | Supply yurt | Warehouse |
 | Melee | Barracks | Warrior Lodge | Sabre ground | Barracks |
 | Ranged | Shooting range | Hunting Lodge | Archery field | Shooting range |
 | Healer | Infirmary | Herb hut | Medicine yurt | Hospital |
 | Specialist **and** research | Chapter House | Sacred Grove | Council Yurt | Academy |
-| Fifth role | Stable | Pathfinder's camp | Horse lines | Workshop |
+| Fifth role | Stable | Horse yard | Horse lines | Workshop |
 | Wall | Brick wall | Palisade | Stakes | Stone wall |
 | Gate | Gatehouse | Timber gate | Cart barrier | Bronze gate |
 | Tower | Brick tower | Watch platform | Light watchtower | Stone tower |
 
-- Place buildings freely; villagers put them up step by step. Drag to plan a wall. ✔
-- Buildings can be turned in four directions. ◇
-- A tower only shoots when soldiers stand in it, up to three. Nobody walks on walls in the first version. ◇
-- A mixed soldier needs both training buildings; nothing else is locked. ◇
-- **More main halls:** you may build a second hall later in the match. That is your insurance. ◇
+**Placing them**
 
-**Breaking in** ◇ Ordinary soldiers damage buildings slowly ✔. Villagers can build a **ram** in the field, like a small building; it then takes 1 army place. Fire and blunt weapons are better against buildings.
+- Place buildings freely; villagers put them up step by step. Drag to plan a wall. ✔
+- Every building fits into a fixed rectangle, its yard included. The rectangle is also the border for units and the area you click. ✔ Only main halls may have their own ground shape. ✔
+- Buildings cannot be turned. ◇ Every direction would need its own set of pictures. Walls and gates have the directions they need.
+- One main hall per player. ✔ A second one stays an [idea](../design/ideas/D-001-second-main-hall.md).
+- A mixed soldier needs both training buildings. Nothing else is locked. ◇
+- Later, ordinary buildings get two or three versions that differ only in looks, food buildings first. ✔
+
+**Walls and towers**
+
+- Nobody stands on walls. ✔
+- A tower brings its own guards and shoots by itself. Guards do not count towards the 50. ✔
+- Each player may have a limited number of towers. The Order and the Byzantines can raise the limit through research. ✔ Start: four, research adds two. ◇
+
+| Tower ◇ | Guards | Good at |
+|---|---|---|
+| Order | 1 crossbowman | Slow, strong, also against armour |
+| Balts | 1 hunter | Sees far, cheap, wood only |
+| Horde | 1 bowman | Quickest to build, weakest |
+| Byzantines | 2 archers | Steady fire, expensive |
+
+**Breaking in**
+
+- Ordinary soldiers damage buildings, slowly. ✔
+- Villagers build a **ram** in the field, like a small building. It then takes 1 of the 50 places. ◇
+- Fire and blunt weapons are better against buildings than blades. ◇
 
 ## 6. Fighting
 
-**Damage** ✔ five kinds. ◇ A simple table replaces the old formulas, because there blunt had no real use and fire was best nearly everywhere.
+**The size of a fight** ✔ The game is balanced for two or three groups in different places. One big army is possible, and natural late in a match. The yardstick: **five or six soldiers are a danger to an undefended trader or mine, but not to a village with towers.**
+
+**Damage** ✔ five kinds. ◇ the numbers.
 
 | Damage in % | No armour | Light | Heavy | Buildings | Who |
 |---|---|---|---|---|---|
@@ -207,8 +229,11 @@ Each village has its **own soundscape**, built around the main hall. ✔
 |---|---|
 | Spears | Strong against riders ◇ |
 | Running | Uses stamina; walking and standing bring it back ✔ |
+| Retreat | Works for those who decide early: fresh soldiers get away, tired ones do not. No extra damage for turning away ✔ |
 | Healing | Everyone slowly heals to 80%. The rest needs a healer ✔ |
-| Ranks | Three: Recruit, Veteran, Elite, each a little stronger. Retraining starts again at Recruit ✔ the reset, ◇ three |
+| Ranks | A small bonus, well below 30%, and a small sign above the head. Retraining starts again at the lowest rank ✔ Three ranks: Recruit, Veteran +5%, Elite +10% health and damage ◇ |
+| Earning a rank | By fighting, not only by the last blow. A healer earns it by healing ◇ |
+| Hiding | Only certain units can hide in forest ✔ Hunter, Forest Raider and Wild Hunt Warrior ◇ An enemy who comes close, or an attack, reveals them ◇ |
 | Behaviour | Normal, defensive, aggressive ✔ |
 | Bodies | Enemies block the way, friends make room ✔ |
 | Height | From high ground you see everything; from below you do not see up a cliff ✔ Archers on high ground hit 10% harder ◇ |
@@ -218,9 +243,9 @@ Each village has its **own soundscape**, built around the main hall. ✔
 |---|---|
 | Grass | Normal |
 | Road | Faster, running costs less |
-| Forest | Slower. Some units can hide |
+| Forest | Slower |
 | Mud | Slow, worst for riders and machines |
-| Shallow water | Slow, no machines |
+| Shallow water | Slow. Machines and rams cannot cross, they need a bridge |
 | Snow and ice | Slow. Ice only on the lake map |
 
 ## 7. Maps
@@ -230,92 +255,107 @@ Each village has its **own soundscape**, built around the main hall. ✔
 | Place | What it gives |
 |---|---|
 | Faction site | The specialist's journey. One kind of place serves everyone: shrine, aukuras, ancestral stones or ruin, depending on who visits |
-| Trading post | Where traders go. The nearer and safer, the richer |
+| Trading post | Where traders go. The further away, the richer |
 | Old watchtower | Whoever stands there sees far |
 | Abandoned farm | A store of food for the first to come |
 | Old battlefield | Scrap iron for the first to come |
 | Holy spring | Soldiers nearby heal fully |
 | Rich mine | More iron, in a dangerous spot |
 
-**The specialist's journey** ✔ one part of the game among others, the same for every faction, each specialist travels for themselves. ◇ On returning you choose **one**: the specialist becomes the special unit, or the village gains a large step in research.
+**The specialist's journey** ✔ is one part of the game among others and the same for every faction. Each specialist travels for themselves. On returning you choose **one**: the specialist becomes the special unit, or the village gains a large step in research. ✔
 
-**Six maps** ◇ for two players each. Both sides always get equal chances. ✔
+**Every map** gives both sides equal chances. ✔ Its size and its resources set how early the first fight comes and how hard the map is. ✔ Iron runs out, but an empty mine still gives a little. Food and wood grow again. ✔
 
-| Map | Look | Its one idea |
-|---|---|---|
-| **The Ford** | River, forest, autumn | Two crossings. Which do you guard? |
-| **Amber Coast** | Beach, dunes, pine | The richest trade road runs along the open shore |
-| **The Long Grass** | Steppe, low hills | No narrow places. Being surrounded is the danger |
-| **Monastery Hill** | Ruined abbey on a rock | One high place sees half the map |
-| **The Frozen Lake** | Snow and ice | The short way is over the ice, slow and without cover |
-| **The Old City** | Overgrown Roman ruins | Many narrow streets, many old treasures |
+**Seven maps** ◇ for two players each. Only the first is needed for the demo.
+
+| Map | Look | Its one idea | Size ◇ | Resources ◇ |
+|---|---|---|---|---|
+| **1. Home Fields** (name ◇) | Plain fields and forests ✔ | Simple and balanced ✔ No special idea, on purpose | Medium | Normal |
+| **The Ford** | River, forest | A ford and a bridge. Soldiers can use both, rams only the bridge. Which do you guard? | Medium | Normal |
+| **Amber Coast** | Beach, dunes, pine | The richest trade road runs along the open shore | Medium | Much wealth, little iron |
+| **The Long Grass** | Steppe, low hills | No narrow places. Being surrounded is the danger | Large | Normal |
+| **Monastery Hill** | Ruined abbey on a rock | One high place sees half the map | Small | Normal |
+| **The Frozen Lake** | Snow and ice | The short way is over the ice, slow and without cover | Medium | Little food |
+| **The Old City** | Overgrown Roman ruins | Many narrow streets, many old treasures | Large | Little wood |
 
 ## 8. Research
 
-◇ 9 steps per faction in three lines of three, researched in the specialist building. Knowledge grows slowly by itself; a specialist's journey can give a large step. No ages. ✔ compact, no ages
+- Knowledge grows slowly by itself while the specialist building stands. A specialist's journey can add a large step. Research costs nothing else. ✔
+- Compact, and no ages. ✔ Nine steps for each faction, in three lines of three. ◇
+- Each step has one clear effect. Like ranks, bonuses in fighting stay small. ◇
 
-| Line | 1 | 2 | 3 |
+| Line ◇ | 1 | 2 | 3 |
 |---|---|---|---|
-| **Village** (all) | Better tools | Strong timber | A third worker in every workplace |
-| **War** (all) | Hard training | Tempered iron | Long march |
-| **Order** | Thick walls | Processions: Preachers heal allies near them | Great bells: halls and towers warn of enemies early |
-| **Balts** | Hidden paths: soldiers standing still in forest are hidden | Bog walkers: mud does not slow you | Greater omens: the raven flies further |
-| **Horde** | Spoils: more wealth from burning | Endless steppe: riders recover faster | Ancestor drums: Second Wind reaches further |
-| **Byzantines** | Tax registers | Field engineers: machines are repaired on the march | Sea fire burns longer |
+| **Village** (all) | Better tools: workers are faster | Strong timber: buildings are tougher | Good roads: workers and traders walk faster |
+| **War** (all) | Hard training: a little more health | Tempered iron: a little more damage | Long march: more stamina |
+| **Order** | Watchmen: two more towers ✔ the idea | Processions: Preachers heal allies near them | Great bells: halls and towers warn of enemies early |
+| **Balts** | Hidden paths: units that can hide may also move while hidden, slowly | Bog walkers: mud does not slow you | Greater omens: the raven flies further |
+| **Horde** | Quick hands: stealing goes faster | Endless steppe: riders recover faster | Ancestor drums: Second Wind reaches further |
+| **Byzantines** | City watch: two more towers ✔ the idea | Field engineers: machines are repaired on the march | Lasting fire: Sea Fire burns longer |
 
 ## 9. Features
 
-◇ all of it.
-
-| In the first full version | Later | Not planned |
+| First full version | Later | Not planned ◇ |
 |---|---|---|
-| Skirmish against the computer, three difficulties | Story campaign, 6 to 8 missions | Heroes with levels |
-| Three computer characters: builder, raider, attacker | Multiplayer. The code is prepared for it from the start | Ship battles |
-| A tutorial village | Three or four players, teams | Shop, loot boxes |
-| Minimap, alerts, idle-villager button | Map editor | |
-| Pause without giving orders ✔, three game speeds ✔ | More special units, masters and siege weapons | |
-| Saving during a match | Weather that changes play | |
-| Units show through roofs and trees as an outline | Bandits, wolves, merchants on the map | |
-| Voices and music with a sound for each faction | A fifth faction, such as the Cumans | |
-| Colour-blind safe player colours, larger text | | |
+| Skirmish against the computer ✔ | Story campaign ✔ | Heroes with levels |
+| Several difficulty levels. Only the hardest cheats, with extra food and wood, and says so ✔ Three levels ◇ | Multiplayer. The code is prepared for it from the start ◇ | Ship battles |
+| The computer never sees through the fog ✔ | Three or four players, teams ◇ | Shop, loot boxes |
+| Three computer characters: builder, raider, attacker ◇ | Map editor ◇ | |
+| Pause without giving orders ✔ Slow, normal and fast speed ✔ | More special units, masters and siege weapons ◇ | |
+| A soundscape for each village ✔ Voices and music ◇ | Weather that changes play ◇ | |
+| Orders in a row with Shift ✔ Alarm with a key that jumps to it, minimap, idle-villager button ◇ | Bandits, wolves, merchants on the map ◇ | |
+| Units show through roofs and trees as an outline ◇ | A fifth faction, such as the Cumans ◇ | |
+| A tutorial village, saving during a match ◇ | Halls that change with the state of the village ([idea](../design/ideas/D-005-halls-that-react.md)) | |
+| Colour-blind safe player colours, larger text ◇ | | |
 
 ## 10. The art list
 
-What this outline would need. This is why the size of the roster matters.
+**What we make** ✔ small 2D pictures with animations, in the manner of simple 3D models, dark outlines around people, bright weapons. The mood of the world is being chosen.
 
-| Group | Count |
-|---|---|
-| Soldiers | 44 |
-| Villagers, workers, traders (one of each per faction) | 12 |
-| Ram, animals | about 5 |
-| Buildings | 61 |
-| Notable places | 7, the faction site in four forms: 10 |
-| Trees, rocks, ground, small things | about 40 |
-| Portraits and icons | about 180 |
-| Maps | 6 |
+**How the people are made** ◇ One simple 3D figure for each person. A script photographs it from eight sides in every pose. This is unproven; one Axeman tries it first.
 
-**Two factions first** (Balts and Order) is roughly half of that and enough for the demo.
+| Group | Demo, step 1: Balts | Step 2 adds: Order | Whole game |
+|---|---|---|---|
+| Soldiers | 11 | 11 | 44 |
+| Villager, worker, trader | 3 | 3 | 12 |
+| Ram | 1 | | 1 |
+| Buildings | 15 | 16 | 61 |
+| Notable places | up to 7 | | 7, the faction site in four forms: 10 |
+| Trees, rocks, ground, small things ◇ | about 15 | | about 40 |
+| Icons ◇ | about 45 | about 40 | about 180 |
+| Maps | 1 | | 7 |
+
+**What one of them means in pictures** ◇
+
+- **A person:** standing, walking, fighting and falling is about 24 pictures, from eight sides about 190. For the 15 figures of step 1 that is nearly 3,000 small pictures. Nobody can draw that by hand, but a script can make it from 15 figures. Riders and healers need a little more.
+- **A building:** three pictures: half built, finished, damaged. Walls and gates need more, for corners and directions.
+- **Player colours:** when Balts fight Balts, you must see at once who is yours. Every person and building needs one piece of cloth, shield or paint that the game can recolour. **This has to be planned into the first figure**; it is expensive to add later.
 
 ## 11. Next to other games
 
-A first, short look. The weekly manager continues it with sources.
+A first, short look from general knowledge, not checked with sources. The manager continues it.
 
 | Game | What it does well | What we do differently |
 |---|---|---|
 | Battle Realms | Villagers train by walking through buildings | Workers, walls, trade and research. Veterans worth keeping |
 | Stronghold | You see bread and castles being made | Your people are also your army |
+| Red Alert 2 | Readable at a glance, strange and memorable units | Slower, with people to protect |
 | Age of Empires IV | Four-resource economy, distinct factions, long matches | At most 50 soldiers, each one chosen |
 | Dawn of War IV | Heavy, brutal close combat | A living village, no squads |
 | Tempest Rising | Clean, classic, fast | Slower, with roads and people to protect |
 
-**What nobody else has together:** a village you watch, soldiers you turn into something else, and veterans you do not want to retrain. If a feature does not make one of these three better, it is a candidate for cutting.
+**What we want to be known for:** a village you watch, soldiers you turn into something else, and veterans you do not want to retrain. If a feature does not make one of these three better, it is a candidate for cutting.
 
 ## 12. Questions for the director
 
-The five largest are in [`design/BRIEF.md`](../design/BRIEF.md). For the rest, answer by chapter: *"1 ok, 2 ok, 3 change …"*. Smaller open points:
+Answer by chapter: *"5 ok, 6 ok, 7 change …"*. What is approved becomes ✔. The points where Claude is least sure:
 
-- **Chapter 2:** Should starving be possible, or is "nobody comes" enough?
-- **Chapter 5:** Which buildings do you miss, and which are too many?
-- **Chapter 7:** Which map would you play first?
-- **Chapter 9:** Is the campaign rightly "later"?
-- **Everywhere:** The title and the tone (serious, dark humour, or lighter) are still open.
+| Chapter | Question | Claude suggests |
+|---|---|---|
+| 2 | Can people starve? | No. Without food nobody new comes |
+| 5 | Can buildings be turned? | No, it would multiply the pictures |
+| 5 | How many towers? | Four, six with research |
+| 6 | Who can hide in forest? | Three Baltic soldiers, nobody else |
+| 7 | Are seven kinds of notable places too many for the first map? | Start with four: faction site, trading post, rich mine, old watchtower |
+
+Discussed on the ideas board: [recovering from a raid](../design/ideas/C-001-recover-from-a-raid.md), [why keep basic soldiers](../design/ideas/C-002-why-keep-basic-soldiers.md), [the title](../design/ideas/D-003-the-title.md).

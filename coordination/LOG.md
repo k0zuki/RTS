@@ -2,6 +2,13 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-25 · Claude · Outline 0.2 complete
+
+- S-005 arrived. The director chose A with B's outlines and bright weapons (116). S-006 orders the same village in four moods (117).
+- Decisions 106 to 115 settle the first demo, ranks, retreat, groups, pause, speed and a fair computer opponent.
+- Chapters 5 to 12 of the outline now contain all decisions. Changed by Claude as proposals: buildings cannot be turned, The Ford has a bridge, far trading posts pay more, three research steps replaced because they broke decisions 78, 83 and 90.
+- **Open:** two Baltic players need recolourable parts on every figure and building. This must be planned into the first figure.
+
 ## 2026-12-25 · Claude · New working rules
 
 - G-001 is approved in a light form (decision 104) and written into the workflow, the plan, AGENTS.md, the manager's guide and the window table.

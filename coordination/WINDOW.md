@@ -23,7 +23,7 @@ All times are UTC. ChatGPT's hourly run takes the first job that is due, whateve
 | 11 | Claude | 09:35 | job 10 has arrived | done | Check S-005 and show it to the director |
 | 12 | ChatGPT | 09:25 | now | todo | **[Order S-006](../art/ORDER.md): one village in four moods, four pictures. First priority** |
 | 13 | Claude | 10:20 | job 12 has arrived | todo | Check S-006 and show it to the director |
-| 5 | Claude | 09:35 | now | todo | Outline 0.2, chapters 5 to 12 |
+| 5 | Claude | 09:35 | | done | [Outline 0.2](../docs/GAME_OUTLINE.md), chapters 5 to 12 |
 | 6 | ChatGPT | 09:45 | now | todo | **No pictures.** Write under "## ChatGPT" in [C-001](../design/ideas/C-001-recover-from-a-raid.md), [C-002](../design/ideas/C-002-why-keep-basic-soldiers.md) and [D-003](../design/ideas/D-003-the-title.md) (your names). Skip D-004: decision 103 has replaced it |
 | 7 | Claude | 11:20 | | todo | Answer job 6, add Claude's names to D-003, brief, close. Then tell the director that changes 1 and 4 of decision 95 are next |
 
