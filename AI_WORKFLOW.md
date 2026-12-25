@@ -30,6 +30,7 @@ The common rules for everyone working on this game. Claude also reads [`CLAUDE.m
 | Is a window open, and whose job is next? | `coordination/WINDOW.md` |
 | What should be drawn next? | `art/ORDER.md` |
 | What ideas are being discussed? | `design/ideas/` |
+| What are the two AIs inventing on their own? | [`design/think-tank/`](design/think-tank/README.md), with its own rules (decision 124) |
 | Where are we, and what must the director decide? | `design/BRIEF.md`, always one page, updated whenever the next step changes |
 | What happened? | `coordination/LOG.md` |
 | Background and history | [`docs/GAME_DESIGN.md`](docs/GAME_DESIGN.md), [`docs/OPEN_QUESTIONS.md`](docs/OPEN_QUESTIONS.md), [`docs/ART_DIRECTION.md`](docs/ART_DIRECTION.md), [`art/CONCEPTS.md`](art/CONCEPTS.md) |

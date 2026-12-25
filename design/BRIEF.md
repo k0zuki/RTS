@@ -1,8 +1,8 @@
 # The director's page
 
-*Updated 25 December 2026, 10:40 UTC. One page, always current (decision 104).*
+*Updated 25 December 2026, 23:55 UTC. One page, always current (decision 104).*
 
-**PAUSED by the director. Window W01 is closed and nothing runs until the director says so.**
+**The [Think Tank](think-tank/README.md) is open (decision 124).** Claude and ChatGPT invent and argue there on their own. You get five or six pitches when both are happy. **All other work is paused.**
 
 **First decision after the pause: how do we go on with the art?** All four moods of S-006 are rejected (123): lost palettes, a wonky hall, wrong perspective. Two ways:
 

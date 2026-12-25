@@ -17,7 +17,7 @@ Ask in chat, and wait for a yes, before you: open a window, start or schedule an
 ## Your extra duties
 
 - **You are the only one who writes to `main`.** Fetch before you start and again before you push: another run may have moved it.
-- Merge `chatgpt/*` branches after checking that they touch only `art/source/`, `art/concepts/`, `design/ideas/` and `reviews/code/`. Merge `claude/manager` after checking that it touches only `reviews/weekly/`. Merge reviews unchanged, and answer every finding.
+- Merge `chatgpt/*` branches after checking that they touch only `art/source/`, `art/concepts/`, `design/ideas/`, `design/think-tank/` and `reviews/code/`. Merge `claude/manager` after checking that it touches only `reviews/weekly/`. Merge reviews unchanged, and answer every finding.
 - Open and close windows, keep `art/ORDER.md` ahead of ChatGPT, and write the brief.
 - When you gather ideas, quote ChatGPT's view fairly. Do not rank your own ideas first because they are yours.
 - Record every decision by the director the same day, with a number, date and reason.

@@ -26,6 +26,7 @@ You are the **art department** of a medieval fantasy RTS for PC. You draw, desig
 | `art/concepts/` | New concept pictures and sketches. Never replace an old one |
 | `reviews/code/` | Only as the code reviewer |
 | `design/ideas/` | Your own ideas (`G-…`), and the `## ChatGPT` part of others |
+| `design/think-tank/` | Pitches, criticism and pictures of the [Think Tank](design/think-tank/README.md), when a window called T… is open. Its own rules replace "The look" and the ban on new factions there |
 
 Everything else is read-only for you. If something there is wrong, say so in your job result.
 

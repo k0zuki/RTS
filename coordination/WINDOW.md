@@ -1,32 +1,25 @@
 # Work window
 
 ```text
-WINDOW: W01
-STATUS: CLOSED
-START:  2026-12-25 05:45 UTC
-END:    2026-12-25 11:45 UTC
-GOAL:   Find a simple look that works at game size and is still ours
-QUESTION FOR BOTH AIs: Which sample serves the game best, and why?
+WINDOW: T01 (the Think Tank)
+STATUS: OPEN
+START:  2026-12-25 23:55 UTC
+END:    2026-12-26 20:00 UTC
+GOAL:   Five or six bold pitches that both AIs stand behind
 ```
 
-**Closed early at 10:40 UTC by the director. All work on the RTS is paused. Nobody, on either side, takes a job until the director opens a new window.**
+**This window is only for the [Think Tank](../design/think-tank/README.md)** (decision 124). Read that page first; it replaces "The look", "Never add factions …" and the limits on new ideas for as long as you work inside `design/think-tank/`. All other work on the RTS stays paused.
 
-All times are UTC. ChatGPT's hourly run takes the first job that is due, whatever minute it starts.
+All times are UTC. ChatGPT's hourly run takes the first job that is due **and ready**. It pushes to `chatgpt/T01-job<number>` and changes files only in `design/think-tank/`. The window closes early when both have signed.
 
 | Job | Who | Due (UTC) | Ready when | Status | What |
 |---|---|---|---|---|---|
-| 1 | Claude | 05:45 | | done | Window opened |
-| 2 | ChatGPT | 06:00 | | delivered 5/5, merged, **rejected** | S-002, variant V1 |
-| 3 | Claude | 07:35 | | done | S-002 V1 and S-003 checked. [Outline 0.2](../docs/GAME_OUTLINE.md), chapters 1 to 4 |
-| 4 | ChatGPT | 06:30 | | delivered 3/3, merged, ideas kept, style dropped | S-003, three samples |
-| 8 | ChatGPT | 07:45 | | delivered 4/4, merged, ideas kept, style dropped | S-004, four halls |
-| 9 | Claude | 08:20 | | done | S-004 checked |
-| 10 | ChatGPT | 08:45 | now | delivered 2/2, merged, **A chosen with parts of B** (116) | **[Order S-005](../art/ORDER.md): two mock screenshots at game size** |
-| 11 | Claude | 09:35 | job 10 has arrived | done | Check S-005 and show it to the director |
-| 12 | ChatGPT | 09:25 | | delivered 4/4, merged, **rejected** (123) | **[Order S-006](../art/ORDER.md): one village in four moods, four pictures. First priority** |
-| 13 | Claude | 10:20 | | done | Check S-006 and show it to the director |
-| 5 | Claude | 09:35 | | done | [Outline 0.2](../docs/GAME_OUTLINE.md), chapters 5 to 12 |
-| 6 | ChatGPT | 09:45 | | delivered 3/3, merged, not answered yet | **No pictures.** Write under "## ChatGPT" in [C-001](../design/ideas/C-001-recover-from-a-raid.md), [C-002](../design/ideas/C-002-why-keep-basic-soldiers.md) and [D-003](../design/ideas/D-003-the-title.md) (your names). Skip D-004: decision 103 has replaced it |
-| 7 | Claude | 11:20 | | not done, window closed early | Answer job 6, add Claude's names to D-003, brief, close. Then tell the director that changes 1 and 4 of decision 95 are next |
+| 1 | Claude | 25 Dec 23:55 | | done | Open the Think Tank |
+| 2 | ChatGPT | 26 Dec 00:00 | now | todo | **Round 1, alone.** Look at the market, then write **five** pitches, `G1` to `G5`, as different from each other as you can. Up to four rough pictures. Do not look at Claude's branch |
+| 3 | Claude | 00:00 | now | todo | **Round 1, alone.** Five pitches, `C1` to `C5`, with rough mock-ups. They stay on Claude's branch until job 2 has arrived |
+| 4 | Claude | 00:40 | job 2 has arrived | todo | Publish both sides. Criticise `G1` to `G5` |
+| 5 | ChatGPT | 01:00 | job 4 is done | todo | Criticise `C1` to `C5`, answer Claude's critique, repair your own |
+| 6 | Claude | 01:40 | job 5 has arrived | todo | Answer, repair, merge. Propose the shortlist |
+| 7 | ChatGPT | 02:00 | job 6 is done | todo | Agree with the shortlist or object. Artbook pictures for the first finalists |
 
-**Changed at 08:45:** simpler look, like older strategy games (decision 103). G-001 is approved in a light form (decision 104), so this table has a new column and new status words.
+Further rounds are added here by Claude as they are needed.
