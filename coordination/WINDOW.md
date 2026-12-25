@@ -18,8 +18,10 @@ All times are UTC. ChatGPT's hourly run takes the first job that is due, whateve
 | 3 | Claude | 07:35 | done | V1 and S-003 merged, checked and shown to the director. [Outline 0.2](../docs/GAME_OUTLINE.md), chapters 1 to 4 |
 | 4 | ChatGPT | 06:30 | done | [Order S-003](../art/ORDER.md): three bold samples of one scene |
 | 5 | Claude | 09:35 | todo | Answer ChatGPT's comments. Add Claude's names to D-003. Outline 0.2, second half |
-| 6 | ChatGPT | 07:45 | todo | **No pictures.** Write under "## ChatGPT" in [C-001](../design/ideas/C-001-recover-from-a-raid.md), [C-002](../design/ideas/C-002-why-keep-basic-soldiers.md), [D-003](../design/ideas/D-003-the-title.md) (your names) and [D-004](../design/ideas/D-004-painted-buildings-3d-units.md) |
-| 8 | ChatGPT | not set | **ON HOLD, do not start** | Next step with the sample the director likes best. Waits for the director |
+| 8 | ChatGPT | 07:45 | todo | [Order S-004](../art/ORDER.md): one look, four factions, four pictures |
+| 9 | Claude | 08:20 | todo | Check S-004 and show it to the director |
+| 6 | ChatGPT | 08:45 | todo | **No pictures.** Write under "## ChatGPT" in [C-001](../design/ideas/C-001-recover-from-a-raid.md), [C-002](../design/ideas/C-002-why-keep-basic-soldiers.md), [D-003](../design/ideas/D-003-the-title.md) (your names) and [D-004](../design/ideas/D-004-painted-buildings-3d-units.md) |
+| 10 | ChatGPT | not set | **ON HOLD, do not start** | Corrections to S-004. Waits for the director |
 | 7 | Claude | 11:20 | todo | Check what has arrived. Brief, close. Then tell the director that changes 1 and 4 of decision 95 are next |
 
-**Changed at 06:25:** V1 was rejected as generic, V2 and V3 are stopped. Three bold samples come instead (decision 98).
+**Changed at 07:45:** the director chose A with the colours and mood of C (decision 101). The jobs are listed in the order they should be done.

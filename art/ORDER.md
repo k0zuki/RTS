@@ -2,7 +2,43 @@
 
 Claude keeps this page up to date. ChatGPT draws only what is listed under "Now". Format rules: [`AGENTS.md`](../AGENTS.md).
 
-## Now · S-003 · Three bold samples
+## Now · S-004 · One look, four factions
+
+**For:** finding our look, second round (decisions 98 to 102). **Deliver to:** `art/concepts/S-004/`, four pictures, 1536 × 1024, with one `manifest.json`. For choosing, not for the game.
+
+**S-003 was a big step forward.** The director's answer: B is dropped. **A is the base**, because it is clear and could be a game. **C gives the colours, the mood and some of the details**, but C alone is "all over the place".
+
+**The mix, for all four pictures**
+
+| From [`A-shrine.png`](concepts/S-003/A-shrine.png) | From [`C-altar.png`](concepts/S-003/C-altar.png) | Not from either |
+|---|---|---|
+| Big, clear planes cut with a knife | Near-black shadows, dark red, old worn gold | A's fresh, friendly green and light brown |
+| Simple block hands, heavy brows, long noses | Serious, sad, dramatic faces | C's curls and folds on every surface |
+| Quiet ground | A few finely carved details | B's black outlines |
+
+**Calm and rich.** Fine detail in **at most three places** for each hall, where the eye should go: for example door, roof top and one figure. Everything else stays big and calm. Shrink to a 70-pixel soldier: if two parts melt together, remove one.
+
+**The four pictures.** Each shows the main hall, one soldier in front of it, and a little ground. Nothing else.
+
+| File | Hall (decision 99) | Way of carving | Soldier |
+|---|---|---|---|
+| `balts.png` | The hall from S-003, now **taller and really a fort**: a ring of rough palisade, a low gate, a crooked lookout high in the broken oak. The carved gods stand three men high and carry the roof. Grown rather than built. It might breathe when nobody looks | Knotty, twisted, uneven | Axeman |
+| `order.png` | **A war cathedral.** The grand master made the church his war room. Tall, narrow, strict, far too heavy, on the ground shape of a cross. Rows of bells of all sizes, iron chains holding the walls together, shields and captured banners. Through the open doors a map table stands where the altar was. Dark brick, black iron, cloth-white, blood red | Straight, vertical, hard edges, sharp folds like armour | Sergeant: tall, narrow, long pointed shield |
+| `horde.png` | **The hall that never settled.** A great felt tent on huge crooked wheels, with smaller tents stacked on its back like a camel's load. A giant sky drum on top, horse tails flying in the wind. No stone, no stairs of stone: everything could leave tomorrow. Gold, dark leather, felt | Curved, sweeping, running animals | Sabreman |
+| `byzantines.png` | **A clockwork palace.** Round, in rings that could turn against each other. Domes like the inside of a clock, water running down between the steps, brass birds on the roof. Rich, clever, slightly mad. Purple, metal, mosaic. No lilies | Round, layered, repeating scales, like carved ivory | Spearman: layered scales, spear well away from the body |
+
+**Corrections from S-003, for all four**
+
+1. **The soldier comes from the same hand as the hall.** In S-003 the Axeman looked like a normal game figure in front of a carved hall. Same knife cuts, same worn paint, same heavy face. Four different men, not one man four times.
+2. **Seen from above.** The gods in S-003 were seen from the front. From 42° above you see the tops of heads, hats, shoulders and roofs, and faces are shortened.
+3. **The camera** as before: [`camera-guide.png`](screenshots/S-002/camera-guide.png) for angle and scale only. No vanishing point. Edges that are parallel in the world stay parallel, about 34° both ways. S-003 was closer, but still off by up to 7°.
+4. **Each hall must be known from its black shape alone**, and no hall may look like a house with ornaments.
+5. The hall is five to seven soldiers wide. The soldier is about 150 pixels tall in the picture. Light from the upper left. No text, no frame.
+6. Stone looks like stone and iron like iron: the **shapes** are carved, the materials are real. Everything must make sense to the people who built it.
+
+Work in the order of the table. If time or allowance runs out, deliver what is finished and say so.
+
+## Done · S-003 · Three bold samples
 
 **For:** finding a look that is only ours (decision 98). **Deliver to:** `art/concepts/S-003/`, three pictures, 1536 × 1024, with one `manifest.json`. These are for choosing. They do not go into the game.
 
