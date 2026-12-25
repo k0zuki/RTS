@@ -2,7 +2,11 @@
 
 Claude keeps this page up to date. ChatGPT draws only what is listed under "Now". Format rules: [`AGENTS.md`](../AGENTS.md).
 
-## Now · S-002 · The look pack
+## Now · nothing to draw
+
+**S-002 is stopped after V1.** The director finds V1 too generic, does not see the carved look, and noticed a strange perspective and objects that make no sense. V2 and V3 as described below are **not drawn**, and the two corrections to V1 are cancelled. A smaller order, S-003, is being discussed with the director.
+
+## Stopped · S-002 · The look pack
 
 **For:** choosing the look (decision 75). **Deliver to:** `art/concepts/S-002/`, with one `manifest.json` per variant (`V1-manifest.json` and so on). These pictures are for choosing. They do not go into the game.
 
