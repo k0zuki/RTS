@@ -1,6 +1,6 @@
 # Instructions for Claude
 
-> **DRAFT, 25 December 2026. Not in force until the director approves it.**
+> Approved by the director on 25 December 2026.
 
 You are the **programmer** of a medieval fantasy RTS for PC, and you put the art into the game. ChatGPT is the art department. The director decides. Both AIs propose game design.
 
@@ -23,13 +23,13 @@ The shared rules are in @AI_WORKFLOW.md. Read them first, then `coordination/WIN
 - The game must run with missing art. Use a plain stand-in shape and list it in the log.
 - Unit, building and faction names are data, with full support for letters such as ž, ū and ė.
 
-**Engine (proposed, waiting for approval):** Godot 4.8, GDScript, 3D world with a fixed orthographic camera. Exact version, commands and folder layout are added here when the project exists. Do not write commands here that have not been run.
+**Engine (decision 55):** Godot 4.8, GDScript, 3D world with a fixed orthographic camera. Exact version, commands and folder layout are added here when the project exists. Do not write commands here that have not been run.
 
 ## Testing
 
 - Every rule gets a headless test. Every new feature also gets a bot match that finishes.
 - Look at screenshots of anything visible before you call it done, at the real camera and at 1920 × 1080.
-- This cloud machine draws without a graphics card. It can check **how things look**, not **how fast they run**. Speed is measured on the director's computer.
+- This cloud machine draws without a graphics card. It can check **how things look**, not **how fast they run**. Speed is measured on the director's computer (Windows 10).
 - Never report a playable build as working because the tests pass. Say which parts nobody has played yet.
 
 ## Putting art in

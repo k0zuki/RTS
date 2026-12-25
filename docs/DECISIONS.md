@@ -90,3 +90,18 @@ This register records the scope of each approval. The last explicit revision tak
 | APPROVED | Draw Baltic clothing from traditional Lithuanian and Baltic folk dress. Keep the large areas earthy, neutral and linen-colored. Limit stronger colors, especially red, to accessories and accents. | The first colorful study put too much red across whole garments. The latest correction takes precedence over that study. |
 | APPROVED | Give the Golden Horde gold, leather and rough lamellar armor colors. | The requested contrast comes from its mix of bright color and weathered armor materials. |
 | APPROVED | Use royal purple and metal as the dominant Byzantine colors. Allow brighter additional colors on architecture and other details. | The revised palette differentiates the troops while allowing the buildings greater variety. |
+
+## Decisions since 25 December 2026
+
+Decisions are numbered from here on. The 54 rows above count as 1 to 54, in order. A newer number wins over an older one.
+
+| No. | Date | Decision | Reason or basis |
+| --- | --- | --- | --- |
+| 55 | 2026-12-25 | Build the game in Godot 4.8 with a 3D world and a fixed orthographic camera. | Approved on Claude's recommendation: free, text-based, and shown to run in Claude's environment. |
+| 56 | 2026-12-25 | The game is for PC. Test builds must run on the director's Windows 10 computer. | The director plays the builds there. |
+| 57 | 2026-12-25 | Work follows `AI_WORKFLOW.md`, `CLAUDE.md` and `AGENTS.md`. Claude is the only one who writes to `main`. | Approved as drafted. |
+| 58 | 2026-12-25 | The first playable milestone is "The Ford": Balts against a computer-controlled Order. See `docs/MILESTONE.md`. | Approved, with the balance changed by decision 62. |
+| 59 | 2026-12-25 | Ordinary soldiers can damage buildings, slowly. | Without this, victory by destruction could not be reached before siege weapons exist. |
+| 60 | 2026-12-25 | Losing the last main hall loses the match. A player who still has a main hall can rebuild. | Chosen for now as the likely main destruction goal. The full building list will be reviewed later. |
+| 61 | 2026-12-25 | In the first test, every specialist must make their own journey to earn the special unit. | Approved as the first test. The permanent unlock stays the alternative. |
+| 62 | 2026-12-25 | Expeditions are one mechanic that every faction has. They do not take priority over other parts of the game. Their purpose is to explore the map, fill it with notable places, and give a special unit, research experience, or both. | The director's correction: the plans leaned too much on the Krivis. |
