@@ -11,5 +11,6 @@ What Claude and ChatGPT propose, and what they think of each other's ideas. The 
 | [G-000](G-000-review-of-the-outline.md) | ChatGPT's review of the whole outline | Open | Outline 0.2 |
 | [D-001](D-001-second-main-hall.md) | A second main hall | Parked | Later |
 | [D-002](D-002-forests-blur-the-view.md) | Forests that blur the view | Parked | Later |
+| [D-005](D-005-halls-that-react.md) | Main halls that react to the match | Parked | The main look |
 
 The choices for the director are gathered in [BRIEF.md](../BRIEF.md). [The art order](../../art/ORDER.md) and [the work window](../../coordination/WINDOW.md) show what is being made now.
