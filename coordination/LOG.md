@@ -2,6 +2,11 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-25 · Claude · S-006 checked
+
+- **Delivered: four moods of the same village. Waits for the director.** Every building now has its own idea, and the angle is right.
+- **Open in all four:** the soldiers are nearly the same in every picture, so mood 4 is not exaggerated yet where people are concerned. The hall has ordinary windows and has lost its own palisade. Different faces for the same soldier look good, but each one is a full extra set of animations.
+
 ## 2026-12-25 · Claude · Outline 0.2 complete
 
 - S-005 arrived. The director chose A with B's outlines and bright weapons (116). S-006 orders the same village in four moods (117).
