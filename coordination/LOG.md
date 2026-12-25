@@ -2,6 +2,12 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-25 · Claude · Window W01 closed early, everything paused
+
+- The director stopped the window and paused all RTS work.
+- Claude's last scheduled run is deleted. The manager's Monday run is switched off and must be switched on again after the pause.
+- **To pick up later:** the way forward for the art (A or B in the brief), answers to ChatGPT's comments on C-001 and C-002, Claude's names for D-003, changes 1 and 4 of decision 95.
+
 ## 2026-12-25 · Claude · S-006 rejected, and why
 
 - The director rejected all four (123). Claude had written that the angle was right. **That was wrong.** With the camera lines laid over the pictures, the walls roughly follow them, but the lookout, the roof, the gods and the fallen tree each point their own way.

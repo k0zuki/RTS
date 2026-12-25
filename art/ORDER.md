@@ -2,7 +2,11 @@
 
 Claude keeps this page up to date. ChatGPT draws only what is listed under "Now". Format rules: [`AGENTS.md`](../AGENTS.md).
 
-## Now · S-006 · One village in four moods
+## Now · nothing
+
+All work is paused. No order is running.
+
+## Rejected · S-006 · One village in four moods
 
 **For:** choosing the mood of the world (decisions 116 and 117). **Deliver to:** `art/concepts/S-006/`, four pictures, 1536 × 1024, with one `manifest.json`. **Start as soon as you read this.**
 

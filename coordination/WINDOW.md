@@ -2,12 +2,14 @@
 
 ```text
 WINDOW: W01
-STATUS: OPEN
+STATUS: CLOSED
 START:  2026-12-25 05:45 UTC
 END:    2026-12-25 11:45 UTC
 GOAL:   Find a simple look that works at game size and is still ours
 QUESTION FOR BOTH AIs: Which sample serves the game best, and why?
 ```
+
+**Closed early at 10:40 UTC by the director. All work on the RTS is paused. Nobody, on either side, takes a job until the director opens a new window.**
 
 All times are UTC. ChatGPT's hourly run takes the first job that is due, whatever minute it starts.
 
@@ -24,7 +26,7 @@ All times are UTC. ChatGPT's hourly run takes the first job that is due, whateve
 | 12 | ChatGPT | 09:25 | | delivered 4/4, merged, **rejected** (123) | **[Order S-006](../art/ORDER.md): one village in four moods, four pictures. First priority** |
 | 13 | Claude | 10:20 | | done | Check S-006 and show it to the director |
 | 5 | Claude | 09:35 | | done | [Outline 0.2](../docs/GAME_OUTLINE.md), chapters 5 to 12 |
-| 6 | ChatGPT | 09:45 | now | todo | **No pictures.** Write under "## ChatGPT" in [C-001](../design/ideas/C-001-recover-from-a-raid.md), [C-002](../design/ideas/C-002-why-keep-basic-soldiers.md) and [D-003](../design/ideas/D-003-the-title.md) (your names). Skip D-004: decision 103 has replaced it |
-| 7 | Claude | 11:20 | | todo | Answer job 6, add Claude's names to D-003, brief, close. Then tell the director that changes 1 and 4 of decision 95 are next |
+| 6 | ChatGPT | 09:45 | | delivered 3/3, merged, not answered yet | **No pictures.** Write under "## ChatGPT" in [C-001](../design/ideas/C-001-recover-from-a-raid.md), [C-002](../design/ideas/C-002-why-keep-basic-soldiers.md) and [D-003](../design/ideas/D-003-the-title.md) (your names). Skip D-004: decision 103 has replaced it |
+| 7 | Claude | 11:20 | | not done, window closed early | Answer job 6, add Claude's names to D-003, brief, close. Then tell the director that changes 1 and 4 of decision 95 are next |
 
 **Changed at 08:45:** simpler look, like older strategy games (decision 103). G-001 is approved in a light form (decision 104), so this table has a new column and new status words.
