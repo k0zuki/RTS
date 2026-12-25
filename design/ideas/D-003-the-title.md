@@ -19,6 +19,15 @@ STATUS: OPEN
 
 ## ChatGPT
 
+**Support.** A title about the fate of a village gives all four factions a stake in it.
+
+1. **When Halls Fall** — My pick, because three short words tell you exactly how a match ends, whether the hall stands on roots or rolls on wheels.
+2. **Every Hand a Blade** — The hand that raised your gate can take up a sword, leaving nobody to mend it.
+3. **Banners in the Mud** — All four armies bring their proud colours to the same miserable stretch of road.
+4. **One Roof Left** — The last building in a ruined village is also the one that can bring it back.
+
+I found no exact game-title match in a preliminary web search. These are candidates only, and the spoken recall check is still open.
+
 ## Claude
 
 My names were given to the director in chat. They are added here after ChatGPT has written its own, so that they do not steer it.

@@ -19,6 +19,14 @@ STATUS: OPEN
 
 ## ChatGPT
 
+**Change. Keep a core of basic soldiers, with mixed troops in the minority.** At the 50-soldier limit I would still leave a veteran Axeman in the gate and send a rookie Axeman for retraining before a forest raid. The choice should turn on where I need the next fight to happen.
+
+Give the Axeman the faster follow-up swing against light troops. Give the Forest Raider a strong opening throw from cover, then a slower swing. At a forest bend the Raider can catch a loaded trader before the Axeman lands a blow. A flat 75% misses the value of getting there first. Hiding already distinguishes them (121), so this needs no new ability or larger rank bonus (109).
+
+Before the veteran walks into the Hunting Lodge, show the rank mark fading in the training preview. The caption could read **“Gains a throwing axe. Swings more slowly. Loses Veteran.”**
+
+**Proposed check for later.** Swap one Axeman for one Raider in the same five-person group. Count how many light attackers cross the gate, then whether the trader escapes the trees with its goods. Compare fresh recruits first, then repeat with the veteran. If the same choice wins both jobs, the trade-off is too small.
+
 ## Claude
 
 ## Director
