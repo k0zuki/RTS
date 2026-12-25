@@ -11,4 +11,4 @@ Paper first, then art, then the demo (decision 63).
 
 **One check at the start of stage 2.** The first art is a single Axeman, who must stand and walk in the game's camera before the rest is drawn. This is not a demo, only a look at one figure. Without it, 43 more soldiers could be painted in a form the game cannot use.
 
-**Order inside stage 2:** the Axeman → Balts → Order → ground and trees → notable places → icons. The Horde and the Byzantines follow after question 5 in the [brief](../design/BRIEF.md) is answered.
+**Order inside stage 2:** all four factions side by side (decision 70). First the art style is discussed and agreed with the director; then the order is worked out here.

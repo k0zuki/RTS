@@ -108,3 +108,9 @@ Decisions are numbered from here on. The 54 rows above count as 1 to 54, in orde
 | 63 | 2026-12-25 | Plan more and test less at first. The order of work is: the whole game outlined on paper, then the art for it, then the playable demo. | The director's change of plan. Decision 58 stays, but The Ford becomes stage 3. See `docs/PLAN.md`. |
 | 64 | 2026-12-25 | A manager agent checks the project every week: progress, how the team works, and how the game compares with RTS games available now. It asks questions and gives simple feedback. | The director's request. See `docs/MANAGER.md`. |
 | 65 | 2026-12-25 | A second ChatGPT agent double-checks the code and recommends fixes: speed, less clutter, concrete solutions. | The director's request. See `docs/CODE_REVIEW.md`. |
+| 66 | 2026-12-25 | Each faction has 11 different soldiers: 5 basic, 4 mixed, 1 master, 1 special. | Brief question 1, answer A. |
+| 67 | 2026-12-25 | The Balts' fifth basic soldier is a light rider with javelins. The Pathfinder is dropped. | Brief question 2, answer B. Units that needed the Pathfinder must be redesigned. |
+| 68 | 2026-12-25 | A returning specialist brings a choice of one: the special unit, or a step in research. | Brief question 3, answer A. |
+| 69 | 2026-12-25 | Wealth comes from both trading and raiding. Factions differ in which one suits them better. | Brief question 4, answers A and C together. How each faction does it is still open. |
+| 70 | 2026-12-25 | Art is made for all four factions side by side, but only after the art style has been discussed and agreed. | Brief question 5, answer B. This replaces "two factions first" in the plan. |
+| 71 | 2026-12-25 | Claude asks the director before anything that uses much usage or is an important decision. | The director wants to make changes first. |

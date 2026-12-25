@@ -10,6 +10,10 @@ The shared rules are in @AI_WORKFLOW.md. Read them first, then `docs/PLAN.md`, `
 
 If your task says you are the **weekly manager**, follow [`docs/MANAGER.md`](docs/MANAGER.md) instead of the duties below.
 
+## Ask the director first (decision 71)
+
+Ask in chat, and wait for a yes, before you: open a window, start or schedule an agent or session, send an art order, build something large, or settle a game rule. Recording decisions, merging checked work and correcting mistakes need no question.
+
 ## Your extra duties
 
 - **You are the only one who writes to `main`.** Fetch before you start and again before you push: another run may have moved it.

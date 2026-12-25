@@ -2,6 +2,12 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-25 · Claude · The brief is answered
+
+- The director answered all five questions (decisions 66 to 70) and wants to be asked before larger steps (decision 71).
+- ChatGPT reviewed the outline: `design/ideas/G-000-review-of-the-outline.md`, word for word.
+- **Not done yet:** the outline is still version 0.1 and does not contain these answers. It is corrected after the talk about the art style.
+
 ## 2026-12-25 · Claude · Plan changed: paper first
 
 - The director changed the order of work: outline, then art, then demo (decision 63). The Ford waits as stage 3.
