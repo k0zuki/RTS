@@ -9,8 +9,8 @@ The common rules for everyone working on this game. Claude also reads [`CLAUDE.m
 | Who | Job | Decides | Writes to |
 |---|---|---|---|
 | **Director** | Sets the goal of each window, plays the builds, answers the brief | Everything about the game | Anything |
-| **Claude** | Programming, putting art into the game, testing, builds, merging, gathering ideas into the brief | How the code works | `main`, `claude/*` |
-| **ChatGPT** (Codex) | Art, visual design, readability review of screenshots | How to draw what is ordered | `chatgpt/*` branches only |
+| **Claude** | Technical direction and production: programming, putting art into the game, camera and size limits for the art, allowed tests, builds, merging, assignments, the director's page | How the code works | `main`, `claude/*` |
+| **ChatGPT** (Codex) | Art direction: look of the factions, concepts, game art, how movement should look, the visual side of buttons and menus, readability review of screenshots | How to draw what is ordered | `chatgpt/*` branches only |
 | **Manager** (Claude, every second Monday) | Looks at the whole project from outside and reports: [`docs/MANAGER.md`](docs/MANAGER.md) | Nothing | `claude/manager`, only `reviews/weekly/` |
 | **Code reviewer** (ChatGPT, after each bigger feature) | Checks the code and recommends fixes: [`docs/CODE_REVIEW.md`](docs/CODE_REVIEW.md) | Nothing | `chatgpt/*`, only `reviews/code/` |
 | **Both AIs** | Propose game design and comment on each other's ideas | Nothing about the design | `design/ideas/` |
@@ -30,7 +30,7 @@ The common rules for everyone working on this game. Claude also reads [`CLAUDE.m
 | Is a window open, and whose job is next? | `coordination/WINDOW.md` |
 | What should be drawn next? | `art/ORDER.md` |
 | What ideas are being discussed? | `design/ideas/` |
-| What must the director decide? | `design/BRIEF.md` |
+| Where are we, and what must the director decide? | `design/BRIEF.md`, always one page, updated whenever the next step changes |
 | What happened? | `coordination/LOG.md` |
 | Background and history | [`docs/GAME_DESIGN.md`](docs/GAME_DESIGN.md), [`docs/OPEN_QUESTIONS.md`](docs/OPEN_QUESTIONS.md), [`docs/ART_DIRECTION.md`](docs/ART_DIRECTION.md), [`art/CONCEPTS.md`](art/CONCEPTS.md) |
 
@@ -50,17 +50,25 @@ END:    2026-12-27 14:00 UTC
 GOAL:   Soldiers cross the ford and fight
 QUESTION FOR BOTH AIs: How does a player know a fight is lost and retreat in time?
 
-| Job | Who     | Due (UTC) | Status | Result |
-| 1   | Claude  | 08:00     | done   | ...    |
-| 2   | ChatGPT | 09:00     | todo   |        |
+| Job | Who     | Due (UTC) | Ready when    | Status | What |
+| 1   | Claude  | 08:00     | -             | done   | ...  |
+| 2   | ChatGPT | 09:00     | order written | todo   | ...  |
 ```
 
 **Every scheduled run, on both sides, begins with this check:**
 
 1. Fetch the newest `main` and read `coordination/WINDOW.md`.
 2. If the file is missing, STATUS is not OPEN, or the time is past END: **stop. Change nothing.**
-3. Take your first job that is due and not done. **For ChatGPT, a job also counts as done when its branch, such as `chatgpt/W01-job2`, already exists on GitHub:** only Claude can mark it in the table. If there is no job left: stop.
+3. Take your first job, from the top, that is due, ready and not done. **For ChatGPT, a job also counts as done when its branch, such as `chatgpt/W01-job2`, already exists on GitHub:** only Claude can mark it in the table. If there is no job left: stop.
 4. Do that one job, record the result, stop. One job per run, at most 45 minutes.
+
+**Handovers (decision 104).** The order of the rows is the priority. "Due" is the earliest start, not proof that the job before it is finished. "Ready when" says what must exist first.
+
+- The status of a delivered job says how much arrived: *delivered 4/4* or *delivered 2/4, missing: …*. Then *merged*. Then the director's answer. Merged does not mean approved.
+- Missing pieces and corrections get a **new job number**.
+- If the job before yours is late, take your next ready job or stop quietly.
+- If a picture or a push fails twice, stop. Claude marks the job *blocked* and tells the director, so that it is not tried again every hour.
+- A branch is deleted only after its row says it is merged.
 
 **The 6-hour rhythm**
 
@@ -91,7 +99,8 @@ QUESTION FOR BOTH AIs: How does a player know a fight is lost and retreat in tim
 2. ChatGPT delivers to `art/source/<order>/` with a `manifest.json`. Originals are never changed afterwards.
 3. Claude converts the files for the game and puts them in. Screenshots go to `art/screenshots/<order>/` when the director wants to see them there.
 4. Claude reports what was used, changed or rejected, and why. ChatGPT reads this before the next order.
-5. **Large orders start with one sample** (decision 95). The rest is drawn only after the director has said yes to it. This starts with the order after S-002.
+5. **Camera and size come first** (decision 104). Before game art is ordered in numbers, Claude supplies a guide with the camera angle, the size on screen and the ground area, and one sample is approved by the director at game size.
+6. **Large orders start with one sample** (decision 95). The rest is drawn only after the director has said yes to it. This starts with the order after S-002.
 
 **If ChatGPT cannot push:** it packs everything, message included, into **one file**. The director hands that file to Claude. The same check applies.
 
@@ -124,7 +133,9 @@ CUTS:          What it replaces or simplifies.
 - An idea that would change an approved decision must say so in its first line.
 - Claude only asks for tests of ideas that fit the current milestone. The rest are parked, not lost.
 
-**The brief.** When a window closes, Claude gathers the READY ideas into `design/BRIEF.md`: at most **five** decisions, most urgent first, each with options A/B/C, what each AI recommends, and where they disagree. ChatGPT's view is quoted in its own words, because Claude is the one gathering the list.
+**First questions.** To avoid two similar answers, ChatGPT looks first at what the player sees, understands and enjoys. Claude looks first at what breaks, what can be exploited and what it costs to build.
+
+**The brief** is the director's one page: where we are, what waits for whom, and the next decision. When a window closes, Claude also gathers the READY ideas into `design/BRIEF.md`: at most **five** decisions, most urgent first, each with options A/B/C, what each AI recommends, and where they disagree. ChatGPT's view is quoted in its own words, because Claude is the one gathering the list.
 
 The director answers in one line: `C-007 yes · G-004 B · G-005 no`. Claude records it in `docs/DECISIONS.md` with a number, date and reason, and updates the idea.
 

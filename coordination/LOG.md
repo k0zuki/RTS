@@ -2,6 +2,11 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-25 · Claude · New working rules
+
+- G-001 is approved in a light form (decision 104) and written into the workflow, the plan, AGENTS.md, the manager's guide and the window table.
+- Order S-005: two mock screenshots at game size, with a layout guide made by Claude.
+
 ## 2026-12-25 · Claude · The style changes
 
 - Decision 103: simple, readable 2D art like older strategy games. S-003 and S-004 stay as sources of ideas, not of style.

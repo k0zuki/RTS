@@ -16,4 +16,9 @@ Paper first, then art, then the demo (decision 63).
 
 **One check at the start of stage 2.** The first art is a single Axeman, who must stand and walk in the game's camera before the rest is drawn. This is not a demo, only a look at one figure. Without it, 43 more soldiers could be painted in a form the game cannot use.
 
-**Order inside stage 2:** all four factions side by side (decision 70). First the art style is discussed and agreed with the director; then the order is worked out here.
+**Order inside stage 2** (decision 104, option B)
+
+1. All four factions **decide the look together**: main halls and a few typical units.
+2. Camera and size are fixed, and the Axeman passes his check.
+3. Claude writes the **list of what the demo needs** and the director approves it. For each piece: faction, job, views, size on screen, when it counts as accepted.
+4. **Only that list is finished.** The other soldiers, building versions, portraits and special ground wait.

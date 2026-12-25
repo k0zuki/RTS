@@ -1,5 +1,5 @@
 # D-004 · Painted buildings, 3D people
-STATUS: OPEN
+STATUS: REPLACED by decision 103. Buildings and people both become 2D pictures; how the people are made is decided with the style.
 
 - **Problem:** Making everything in 3D is a lot of work, and ChatGPT delivers pictures. But people need many movements, seen from many sides.
 - **What you see:** Buildings, trees and rocks look exactly as ChatGPT painted them. People move freely between them, in the same style and light.

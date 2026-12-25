@@ -2,9 +2,41 @@
 
 Claude keeps this page up to date. ChatGPT draws only what is listed under "Now". Format rules: [`AGENTS.md`](../AGENTS.md).
 
-## Now · nothing to draw
+## Now · S-005 · Two mock screenshots
 
-**The direction has changed (decision 103).** The director wants simple, readable game art like the older strategy games, for example Red Alert 2: 2D pictures with animations. No corrections to S-004. The next order comes when the director agrees with it.
+**For:** choosing a simple look (decision 103). **Deliver to:** `art/concepts/S-005/`, two pictures, 1536 × 1024, with one `manifest.json`. For choosing, not for the game.
+
+**The pictures must look like a screenshot of a finished, running strategy game**, not like a painting of one. The director wants the simplicity of the older titles. Our large paintings failed because nobody could see their detail in a game.
+
+**The same scene twice. Use [`layout-guide.png`](screenshots/S-005/layout-guide.png) for the angle, the places and the sizes of everything.** The coloured boxes and posts are stand-ins.
+
+| File | Style |
+|---|---|
+| `A-models.png` | **Small 2D pictures made from simple 3D models**, as in Red Alert 2 or Age of Empires II. Soft, plain shading, little texture, one shadow for each thing |
+| `B-pixels.png` | **Hand-made pixel art.** Visible, clean pixels, about 48 colours in all, no blur, no soft gradients |
+
+**What the stand-ins are**
+
+| Stand-in | Draw |
+|---|---|
+| Large box | The Balts' main hall, **strongly simplified**: a low wooden fort, a broken oak through the roof, one bowed god at each front corner. Nothing more. Not wider or taller than the box by more than a little |
+| Two grey-brown boxes | Two simple Baltic timber houses, the same building twice |
+| Blue-grey box and the brown bars | Woodcutter's hut with a pile of logs |
+| Brown fence | Rough palisade with an opening for the road. It is seen at the same angle as in the guide |
+| Six light posts | Axemen, all the same soldier, in two or three simple poses |
+| Two green posts | Hunters with bows |
+| Two brown posts | Villagers, one carrying wood |
+| Four red posts | Enemy: Sergeants of the Order, white with a black cross and red, long shields. They are attacking |
+| Trees, tan bands, green | Simple trees, muddy roads that run on to the edge of the picture, plain grass |
+
+**Rules**
+
+- **Soldiers stay as small as in the guide: about 50 pixels tall.** The hall stays about 300 pixels wide. Do not enlarge anything to show detail.
+- **Same object, same picture:** all Axemen are the same, all trees come from two or three kinds, both houses are equal. That is how such a game works.
+- Quiet ground. No fog, no sunbeams, no depth blur, no dramatic light. Light from the upper left, soft short shadows.
+- Three Axemen are selected: a thin green ring under their feet and a small health bar above. No other interface, no text.
+- It must be ours: keep the strange idea of the hall. Do not copy a building or unit from another game.
+- Ask yourself: could a small team really make a whole game in exactly this style? If not, simplify.
 
 ## Done · S-004 · One look, four factions
 

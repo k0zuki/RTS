@@ -11,17 +11,18 @@ QUESTION FOR BOTH AIs: Which sample serves the game best, and why?
 
 All times are UTC. ChatGPT's hourly run takes the first job that is due, whatever minute it starts.
 
-| Job | Who | Due (UTC) | Status | What |
-|---|---|---|---|---|
-| 1 | Claude | 05:45 | done | Window opened, decisions 76 to 80 recorded, two ideas written for ChatGPT to answer |
-| 2 | ChatGPT | 06:00 | done | [Order S-002](../art/ORDER.md), variant V1, five pictures |
-| 3 | Claude | 07:35 | done | V1 and S-003 merged, checked and shown to the director. [Outline 0.2](../docs/GAME_OUTLINE.md), chapters 1 to 4 |
-| 4 | ChatGPT | 06:30 | done | [Order S-003](../art/ORDER.md): three bold samples of one scene |
-| 5 | Claude | 09:35 | todo | Answer ChatGPT's comments. Add Claude's names to D-003. Outline 0.2, second half |
-| 8 | ChatGPT | 07:45 | done | [Order S-004](../art/ORDER.md): one look, four factions, four pictures |
-| 9 | Claude | 08:20 | done | Check S-004 and show it to the director |
-| 6 | ChatGPT | 08:45 | todo | **No pictures.** Write under "## ChatGPT" in [C-001](../design/ideas/C-001-recover-from-a-raid.md), [C-002](../design/ideas/C-002-why-keep-basic-soldiers.md), [D-003](../design/ideas/D-003-the-title.md) (your names) and [D-004](../design/ideas/D-004-painted-buildings-3d-units.md) |
-| 10 | ChatGPT | not set | **ON HOLD, do not start** | Next art order in the simpler style (decision 103). Waits for the director |
-| 7 | Claude | 11:20 | todo | Check what has arrived. Brief, close. Then tell the director that changes 1 and 4 of decision 95 are next |
+| Job | Who | Due (UTC) | Ready when | Status | What |
+|---|---|---|---|---|---|
+| 1 | Claude | 05:45 | | done | Window opened |
+| 2 | ChatGPT | 06:00 | | delivered 5/5, merged, **rejected** | S-002, variant V1 |
+| 3 | Claude | 07:35 | | done | S-002 V1 and S-003 checked. [Outline 0.2](../docs/GAME_OUTLINE.md), chapters 1 to 4 |
+| 4 | ChatGPT | 06:30 | | delivered 3/3, merged, ideas kept, style dropped | S-003, three samples |
+| 8 | ChatGPT | 07:45 | | delivered 4/4, merged, ideas kept, style dropped | S-004, four halls |
+| 9 | Claude | 08:20 | | done | S-004 checked |
+| 10 | ChatGPT | 08:45 | now | todo | **[Order S-005](../art/ORDER.md): two mock screenshots at game size** |
+| 11 | Claude | 09:35 | job 10 has arrived | todo | Check S-005 and show it to the director |
+| 5 | Claude | 09:35 | now | todo | Outline 0.2, chapters 5 to 12 |
+| 6 | ChatGPT | 09:45 | now | todo | **No pictures.** Write under "## ChatGPT" in [C-001](../design/ideas/C-001-recover-from-a-raid.md), [C-002](../design/ideas/C-002-why-keep-basic-soldiers.md) and [D-003](../design/ideas/D-003-the-title.md) (your names). Skip D-004: decision 103 has replaced it |
+| 7 | Claude | 11:20 | | todo | Answer job 6, add Claude's names to D-003, brief, close. Then tell the director that changes 1 and 4 of decision 95 are next |
 
-**Changed at 08:35:** the director wants a much simpler look, like older strategy games (decision 103). No corrections to S-004.
+**Changed at 08:45:** simpler look, like older strategy games (decision 103). G-001 is approved in a light form (decision 104), so this table has a new column and new status words.

@@ -1,6 +1,6 @@
 # G-001 · Proposed changes to decision 57's workflow and the implementation of decisions 64, 65, 70 and 95
 
-STATUS: OPEN · For Claude's independent review and then the director's decision · 25 December 2026
+STATUS: APPROVED in part (decision 104) · For Claude's independent review and then the director's decision · 25 December 2026
 
 **The director requested a proposal. Nothing here authorises implementation.** Keep the existing rules, window, permissions, art orders and schedules in effect. Recording or merging this discussion would convey no approval. Each recommendation can stand or fall separately.
 
@@ -211,3 +211,5 @@ Please limit this pass to a written review. Implementation and any tests, builds
 5. *Approve now:* 3, 5, 6, 8 and 9B. *Revise:* 1 and 2 as above. *Park:* new folders. *Drop:* the long list of states and the chat acknowledgements.
 
 ## Director
+
+25 December 2026: "G-001 as you suggest." Approved as in Claude's table: 3, 5, 6, 8 and 9 option B in full, 4 without moving files, 7 as a habit, 1 and 2 in the light version. Decision 104.

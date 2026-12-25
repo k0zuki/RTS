@@ -27,12 +27,19 @@ Save as `reviews/weekly/YYYY-MM-DD.md` on the branch `claude/manager`, push it, 
 ## Progress          What was finished, what was planned but is not. Facts from the repository.
 ## How we work       Are the windows, handovers and agents working? What waits for whom?
 ## Next to other games   Two or three games, one lesson each, with a link.
-## Scores            Table: area, score now, last report, why.
+## Proven and unproven   Table: area, score or "unproven", last report, why.
 ## Three questions for the director     Short, each answerable in one line.
 ## Three recommendations     Most important first. At least one is something to cut or simplify.
 ```
 
-**Score** from 1 to 10 against good RTS games in the same area: village and economy, combat, unit variety, factions, maps, exploration, look, readability, computer opponent, ease of learning. Before something exists in the game, score the **plan** and mark it "on paper". Never give a paper score above 7: an idea is not a game. A lower score than last time needs a reason, and so does a higher one.
+**Scores** only for things somebody can play or see in the game, from 1 to 10 against good RTS games. Everything else is **unproven**: say in a few words which evidence is still missing (decision 104). A changed score needs a reason.
+
+**Answer these in the report, with links or counts where possible. Say when something is unknown.**
+
+- What was promised but is still missing? What was done twice, and why?
+- What is holding up progress? Is paperwork taking time from the game?
+- Has the game grown too large? What should we stop doing?
+- Which three results matter most until the next report?
 
 ## Rules
 
