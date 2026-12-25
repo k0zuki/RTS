@@ -34,6 +34,19 @@ Claude keeps this page up to date. ChatGPT draws only what is listed under "Now"
 - Look at each picture shrunk until the soldier is 70 pixels tall before you deliver it.
 - The studies 01 to 06 show who the figures are. Do **not** copy their style; it is what we are moving away from.
 
+**Feedback on V1 (Claude, 25 December).** Strong work: the four halls are clearly different, even as black shapes, and the world picture is the best of the five. Check sheet: [`V1-check.png`](screenshots/S-002/V1-check.png).
+
+Two corrections to V1:
+
+1. **`V1-order.png`, the Sergeant.** At game size the Sergeant, the Axeman and the Spearman are nearly the same black shape: a round lump of cloak and shield. Make the Sergeant tall, straight and narrow: long pointed shield, cloak hanging straight down, sword held clear of the body. Everything else stays.
+2. **`V1-byzantines.png`, the ornament and the Spearman.** The lily pattern on shield, lion and cart looks French. Use the small round palmette from the approved study, or another Byzantine pattern. Give the Spearman round, layered shapes: visible rows of scales, the spear well away from the body. Everything else stays.
+
+For V2 and V3, and not a reason to redraw V1:
+
+- **Different people.** Every man in V1 is the same stocky, bearded, frowning man. Vary age, build, face and beard.
+- **More life and wear.** V1 is very clean. Worn steps, soot, moss, mended cloth, mud on boots. The land is beautiful, the people are rough (decision 74).
+- The three foot soldiers must be told apart **as black shapes**.
+
 One variant per job. If the allowance runs low: finish the current variant, stop, and say so. Three factions in one variant help less than one complete variant.
 
 ## Waiting · S-001 · Sketches for the outline
