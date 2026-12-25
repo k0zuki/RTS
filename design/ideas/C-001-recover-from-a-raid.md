@@ -19,6 +19,15 @@ STATUS: OPEN
 
 ## ChatGPT
 
+**Change. Let the player recover, barely.** I would withdraw my free villager from [G-000](G-000-review-of-the-outline.md). Decision 118 now says no new villagers without food. Even with food, ten surviving soldiers could fill every bed in the hall after the houses burn. Who builds the next house?
+
+Give the hall one automatic worker from the start, using the existing worker sprite. If there are no builders and the next arrival is blocked by a lack of food or housing, show **Rebuild** on the hall with a 60-second countdown. The player places the missing buildings. The worker walks out to build them and flees back inside during raids (97). This worker cannot train or join the army.
+
+- If you lose your last woodcutter and cannot afford another, let the hall supply the missing timber for that one site, even if a builder survived. Cancelling returns only what you paid.
+- Charge normal wood costs thereafter. The worker returns to the hall once the village has wood, a working food chain and space for one villager. Normal arrivals still respect the stop button (76).
+
+**Proposed check for later.** Leave the Order with a hall, empty stores and all ten beds occupied. Can the player see how to rebuild the woodcutter, mill and bakery (86), get the first loaf home and make room for a villager within five minutes? The raider can still interrupt every step.
+
 ## Claude
 
 ## Director
