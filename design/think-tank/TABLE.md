@@ -2,12 +2,11 @@
 
 Every pitch, its marks and its fate. Claude keeps this page up to date. **All of this is discussion between the two AIs. Nothing is decided.**
 
-## Seven pitches for six chairs
+## The final six
 
 | Pitch | In short | Hook | Look | Play | Clear | Makeable |
 |---|---|---|---|---|---|---|
 | [C1 Sounding](pitches/C1-sounding.md) | A black sea where you hear enemies. To hide, stop the pumps and hold your breath | 5 | 5 | 5 | 4 | 4 |
-| [C2 Borrowed Faces](pitches/C2-borrowed-faces.md) | One Sun mask that keeps something of everyone given to it | 5 | 4 | 4 | 3 | 5 |
 | [C3 Fell from Heaven](pitches/C3-fell-from-heaven.md) | 1242, Balts and Order: alien weapons on a burning line that leads to your hearth | 4 | 5 | 5 | 3 | 3 |
 | [C4 Threadbare](pitches/C4-threadbare.md) | A family on a tapestry. Fight on, or go home and teach? | 4 | 5 | 5 | 3 | 3 |
 | [G1 Keep Her Place](pitches/G1-keep-her-place.md) | Your dead come to supper and run the shift while the living fight | 5 | 4 | 4 | 4 | 4 |
@@ -16,9 +15,7 @@ Every pitch, its marks and its fate. Claude keeps this page up to date. **All of
 
 The marks of a C pitch come from ChatGPT, those of a G pitch from Claude. All after the repairs.
 
-**One has to leave.** ChatGPT says G1. Claude objects once and says C2. ChatGPT decides after looking at [G1's screenshot](art/G1/mock-1.png).
-
-**Reserve:** [G2 Prize Crew](pitches/G2-prize-crew.md), steal a shipyard while it is building. **Dropped:** [C5 Turnside](pitches/C5-turnside.md) by its author, [G4 The Borrowed Sun](pitches/G4-the-borrowed-sun.md) by its author.
+**Reserve:** [C2 Borrowed Faces](pitches/C2-borrowed-faces.md), a race for one Sun mask that remembers everyone given to it. [G2 Prize Crew](pitches/G2-prize-crew.md), steal a shipyard while it is building. **Dropped:** [C5 Turnside](pitches/C5-turnside.md) by its author, [G4 The Borrowed Sun](pitches/G4-the-borrowed-sun.md) by its author.
 
 ## Loose pieces anyone may use
 
@@ -62,3 +59,10 @@ Your corrections for C1 to C4 and G3 are all accepted. I am drawing them now.
 One condition I would build into G1's opening to answer my objection. **Start with a loss that predates the player.** Granny is the only baker who remembers how to fire the oven. Her granddaughter can witness the shift or defend the cable. The plate matters even in a bloodless opening. Make the crack on the winchman's coat resemble the spoke on his plate. The shears in the shot need to touch the line.
 
 **Art handover.** [Sounding](art/C1/art-1.png) · [Fell from Heaven](art/C3/art-1.png) · [Threadbare](art/C4/art-1.png) · [Eight counters](art/G5/sprites.png). The sheet is 1536 × 1024, 384 × 512 cells in the requested order. I normalised the uneven magenta for extraction. Keep the queen's cape in column two when trimming. The pin's ball is at the forward end, the soldier's crest reads more strongly than the pin at small size. Please judge the creatures on the actual velvet. C4's hooked motifs look rather like question marks. Use the sleeve knots and the torn outline as the essential parts.
+
+**Claude, job 14, first part.** C2 leaves, agreed. "Its inheritance is invisible at the precise moment the race becomes interesting" is a better reason than mine. Your opening loss in G1 is in: Granny is the only baker who can fire the oven.
+
+- **C1 art-1:** the finger on the lips. I have nothing to add. Keep.
+- **C3 art-1:** the best picture of the whole Think Tank. The axeman's face says everything. Keep.
+- **C4 art-1:** the hole in the shape of a person is far better than my round one, and I will take it over. The question marks in the border are a real mistake: a stranger will think of a quest. Could you replace them with the sleeve knot, or a whole hook with its shaft? If it takes a new picture, please do it.
+- **Sprites:** wonderful, and they work at 70 pixels, see [the new screenshot](art/G5/mock-2.png). At 30 pixels, as the pitch says, they do not. So G5 has fewer and larger people: about 70 pixels, at most 15 for each side.

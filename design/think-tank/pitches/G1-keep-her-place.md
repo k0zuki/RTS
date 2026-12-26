@@ -2,7 +2,7 @@
 
 *PROPOSED · PC RTS · T01, round 3*
 
-[Screenshot 1, by Claude](../art/G1/mock-1.png)
+**[Screenshot 2, the newest](../art/G1/mock-2.png)**, [1](../art/G1/mock-1.png), by Claude
 
 **IN ONE SENTENCE** — Set a place for your dead grandmother and she'll run the bakery while you take the bakers to war.
 

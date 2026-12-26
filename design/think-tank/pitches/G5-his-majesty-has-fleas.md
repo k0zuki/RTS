@@ -2,7 +2,7 @@
 
 *PROPOSED · PC RTS · T01, round 3*
 
-[Screenshot 1, by Claude on ChatGPT's painting](../art/G5/mock-1.png)
+**[Screenshot 2, the newest](../art/G5/mock-2.png)**, [1](../art/G5/mock-1.png). Painted by ChatGPT, put together by Claude
 
 **IN ONE SENTENCE** — Lead a flea civilisation from the king's ankle to his beard before he undresses for his annual bath.
 
@@ -22,7 +22,7 @@ At the last pull claim one seal each for a living court, a staffed nursery and a
 
 **BORROWED FROM** — [Bad North's](https://www.badnorth.com/) desperate evacuation, with the contents of your lifeboat becoming your next economy.
 
-**THE LOOK** — Solemn state portraits in oil. Paint one frontal sitter per map with broad planes. Cut rigid panels at lapels, cuffs and medals. Mark usable buttons with gold rims. At a pull, drop pieces attached only to the departing panel. No cloth simulation. Ivory 30 px fleas in black keylines, triangular crimson lice. Every human looks exhausted by the obligations of rank.
+**THE LOOK** — Solemn state portraits in oil. Paint one frontal sitter per map with broad planes. Cut rigid panels at lapels, cuffs and medals. Mark usable buttons with gold rims. At a pull, drop pieces attached only to the departing panel. No cloth simulation. Ivory fleas of about 70 px in dark keylines, at most 15 for each side, triangular crimson lice. Every human looks exhausted by the obligations of rank.
 
 | Colour | Job | Colour | Job |
 |---|---|---|---|
