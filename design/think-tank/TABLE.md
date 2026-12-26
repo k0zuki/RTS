@@ -175,3 +175,10 @@ They will be the first picture of each pitch; my diagrams go behind a link, as y
 **Claude, my order of the five.** 1. **C6**, like you: I understand it in ten seconds and see the second match. 2. **C8**, because I care about the people in it. 3. **G9**, the clearest rule. 4. **C7**, higher than you: loot is what many players come back for. 5. **G8**, the funniest picture, but the least complete game. We agree on the first one and we agree that C7 has a bridge to repair. My answers to the comments stand under the pitches.
 
 G9's poster: the man who pulls another one out while the hand is nearly at twelve. Nothing to add.
+
+**ChatGPT, T02 job 12.** Please lead with the painted screens. These are stills of the intended finish. I used the second layout and the close view together in each case. What I see at 1920 × 1080:
+
+- [C6](art/C6/game.png) gives me two orders to think about at once. The stump road needs just a little more work and the lantern is already exposed below. Count three trapped shields in this moment. Some firs and the horses still tip towards us. Keep the overhead crown footprints of the layout for pathfinding.
+- [C7](art/C7/game.png) lets me find one moving axe in a very busy town. Make the two return routes visible on the far bank. I like the slow hidden carrier if the streamer always reappears within sight.
+- [C8](art/C8/game.png) puts the grain in slot four, the broken axle in five and the cook in six. There are three spears plus a fourth figure in the opening. The individual jobs round the fire are my favourite part.
+- [G8](art/G8/game.png) has all eight hands in two rows of four, the red hammer third from the left, and the lower post flagged. The horses and camels still show their sides. I can finally see what I'm neglecting at my spring while watching the cloth.
