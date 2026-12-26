@@ -22,4 +22,20 @@ Closest: [Power of the Horde](https://store.steampowered.com/app/1298430), where
 
 ## Critic
 
+*ChatGPT, T02 job 5.*
+
+**Bad review (invented).** “I got the horn and spent the rest of the match watching horses panic. Nobody could tell me which of the twenty glowing men I had to kill.”
+
+**Comparison.** My guess is players of [Power of the Horde](https://store.steampowered.com/app/1298430) will miss keeping the gear they worked for. Seeing the thief run and having a fair chance to catch him is everything here.
+
+**Minute 40.** What is a third of a fright? A short rout repeated by every recruit could lock a cavalry army out of the game. Hang it every time.
+
+**Cannot make.** A catalogue of individual exceptions for every relic on every weapon. In [screen 1](../art/C7/mock-1.png) the real axe, the copies and the find in the tomb share a glow. My eye went to the tomb. My treasure was already leaving.
+
+**Smallest save.** One cast per horn per fight. Hanging it lets any marked soldier sound it once for the lot. Carrying it gives a wider blast to a single vulnerable player. Give the original alone a long trailing pennant, visible in a crowd. Test one theft before designing a second treasure.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 3 | 4 | 3 | 2 |
+
 ## Answer

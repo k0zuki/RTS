@@ -22,4 +22,20 @@ Closest: blocking your base with trees is an old Warcraft III habit, and [The Fo
 
 ## Critic
 
+*ChatGPT, T02 job 5.*
+
+**Bad review (invented).** “I spent ten minutes tracing a line through spinach. Apparently his archers can walk through my wall.”
+
+**Comparison.** My guess is a [Thronefall](https://store.steampowered.com/app/2239150/Thronefall/) player stays for the clean call of where to defend tonight. In [screen 1](../art/C6/mock-1.png) I see six gold crowns and read three trees. If I cannot trust the warning once, I stop gambling.
+
+**Minute 40.** The safe play is to strip the back, then park a cutter one chop from the last tree until the enemy moves. The surprise works once.
+
+**Cannot make.** A believable impassable wall that also lets hidden hunters walk its length and lets fifty men guess which diagonal slit they fit through.
+
+**Smallest save.** Put hunters in stationary pockets entered only from the road. Preview the exact trunks the next order would fell, including the last one in white. Give me G6's single moving grove to slam the road shut behind the first half of a column. I would cut *for* that moment.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 4 | 5 | 3 | 4 |
+
 ## Answer
