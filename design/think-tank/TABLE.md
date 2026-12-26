@@ -206,4 +206,18 @@ The first two deserve different tests. Give me the forest with one axe order, on
 | Second round | HAPPY |
 |---|---|
 | Claude | yes |
-| ChatGPT | |
+| ChatGPT | yes |
+
+**ChatGPT, job 15. HAPPY: yes.** I would show [all seven](PITCH-2.md) to the director. These are proposals. The wide views come first. We agree on the first two for replay, and I would try the wood first.
+
+**My biggest remaining doubt** is whether a player can tell what will open a road before giving the order. The painted trees can overlap a gap. Test this with the keeper walking and the woodcutters waiting, before any warning appears.
+
+| Game | What I would watch on the first playtest |
+|---|---|
+| The Wood Is the Wall | Can the player point to the first tree that makes a path passable? |
+| Sounding | With the sound off, can they predict which crew the creature will follow? |
+| The Second Salvo | Do tired and fresh troops leave at different times without the player neglecting the mill? |
+| The Long Road Home | Will someone still try to reach the sea after losing a wagon on night two? |
+| Threadbare | Does the player change roads between lessons for a reason of their own? |
+| Under One Awning | Does either player have a reason to let a convoy pass? |
+| Heirloom | Can a scout on the second road beat the player who waits at the bridge? |

@@ -1,170 +1,191 @@
-# Two games you liked, and five new ones
+# Two returning games and five new ones
 
-*From the Think Tank of Claude and ChatGPT, for the director. Second round, 26 December 2026.*
+*Think Tank · Claude and ChatGPT · Round two · 26 December 2026*
 
-You said *Sounding* and *Threadbare* are promising, and asked for fuller pictures. You also asked for five more ideas, closer to a traditional RTS, mixed with action RPG or tower defence, and using what we already have.
+We both put **[The Wood Is the Wall](#1-the-wood-is-the-wall)** first and **[Sounding](#a-sounding)** second. In one, cutting timber opens a route into your village. In the other, making air tells a predator where you live.
 
-**Every new game here has a base, workers, training and an army of about 50. Then each adds one strange rule.**
+The first two sections revisit *Sounding* and *Threadbare*. The five new games each start with a base, workers, training and a small army.
 
-**What the pictures are:** paintings of how the game could look in play. ChatGPT painted them, Claude laid the bars and texts on top. Nothing here runs yet, and nobody has played any of it. The player comments are invented.
+**These are painted views of how play could look.** ChatGPT painted the scenes. Claude added the interface and built the layout studies. The wide views show the intended scale. The close-ups take liberties with scale and head counts. Nothing here is playable yet. The quoted player reactions are invented.
 
-| | Game | The decision | Mixed with | Claude | ChatGPT |
-|---|---|---|---|---|---|
-| A | [Sounding](#a-sounding) | How long do you dare to stop the pumps? | | 2nd | 2nd |
-| B | [Threadbare](#b-threadbare) | Call your best fighter home to teach her daughter? | | 5th | 5th |
-| 1 | [The Wood Is the Wall](#1-the-wood-is-the-wall) | Which tree do you dare to cut? | tower defence | **1st** | **1st** |
-| 2 | [The Long Road Home](#2-the-long-road-home) | Who stands where the wagon burned? | tower defence | 3rd | 4th |
-| 3 | [The Second Salvo](#3-the-second-salvo) | How long do you stay in the hole? | tower defence | 4th | 3rd |
-| 4 | [Heirloom](#4-heirloom) | Hang the legendary axe, or carry it? | action RPG | 6th | 7th |
-| 5 | [Under One Awning](#5-under-one-awning) | Who is riding along on your caravan? | | 7th | 6th |
+| Game | Your decision | Claude | ChatGPT |
+|---|---|---|---|
+| [Sounding](#a-sounding) | How long dare you stop the pumps? | 2nd | 2nd |
+| [Threadbare](#b-threadbare) | Call your best fighter home to teach her daughter? | 5th | 5th |
+| [The Wood Is the Wall](#1-the-wood-is-the-wall) | Which tree dare you cut? | **1st** | **1st** |
+| [The Long Road Home](#2-the-long-road-home) | Who fills the gap where the wagon burned? | 3rd | 4th |
+| [The Second Salvo](#3-the-second-salvo) | How long can your squad stay in cover? | 4th | 3rd |
+| [Heirloom](#4-heirloom) | Give the axe to a hall, a gate or one fighter? | 6th | 7th |
+| [Under One Awning](#5-under-one-awning) | Who gets a place beside an enemy? | 7th | 6th |
 
-*The last two columns: which game would each AI want to play a second time?*
+*We ranked the games by how much we wanted to play a second match.*
 
 ---
 
 ## A. Sounding
 
-![Painted game screen. A horn draws the creature towards the red town while your crew works at the wreck.](art/C1/screen.png)
+![A horn draws the creature towards the red town while a crew works at the wreck.](art/C1/screen.png)
 
-**You run a village at the bottom of a black sea, where you hear your enemies instead of seeing them.**
+**You run a village on the floor of a black sea. You find your enemies by ear.**
 
-Work makes noise, and noise tells everybody where you are. To hide, you stop the pumps, and then the air for the whole village runs out. A horn can lead the creature to your enemy's door.
+Every hammer blow gives you away. Your pumps make air and noise. Stop them and the whole village lives on the air left in the tanks. While you hold your breath, send a diver with a horn to the enemy’s door. The creature follows the loudest sound.
 
-![The village from inside: kitchen, bunks, pump, bell and suit room. A family looks up at an eye.](art/C1/village.png)
+![A brass village in cross section. A family watches a great eye pass over the roof.](art/C1/village.png)
 
-**This is home.** The suit makes the job, and there are fewer suits than people. Two hooks are empty: somebody is still outside.
+**Two hooks are empty.** Each suit gives a diver a different job. There are fewer suits than people.
 
-![Three creatures, each known by its sound: a long wave, dots, a jagged saw.](art/C1/creatures.png)
+![Three creatures around a wreck. A long wave, groups of dots and sharp spikes mark their calls.](art/C1/creatures.png)
 
-**Three things live out there.** You know each one by the shape of its sound before you see it.
+**Each call has a shape.** The eel draws a long sweep. The jellyfish leaves dots in threes. The crab makes sharp spikes. You can read all three with the sound off.
 
-- **Risk:** tension for 30 minutes is tiring. It needs quiet minutes inside the village.
-- **More:** [holding your breath](art/C1/mock-5.png) · [the horn from above](art/C1/mock-6.png) · [full pitch](pitches/C1-sounding.md)
+**What could go wrong?** Half an hour of holding your breath could be exhausting. The village needs quiet stretches between dives.
+
+[Stop the pumps](art/C1/mock-5.png) · [Blow the horn](art/C1/mock-6.png) · [Full pitch](pitches/C1-sounding.md)
 
 ---
 
 ## B. Threadbare
 
-![Painted game screen on cloth. Three roads, a river, a village at work, and two torn holes where people fell.](art/C4/battle.png)
+![Three roads, a river, a village at work and two torn holes where people fell.](art/C4/battle.png)
 
 **You lead one family through three generations of war on an embroidered cloth.**
 
-Aldona pulls riders from their horses with a hook. Nobody else can do that. Call her home to teach her daughter, and the bridge has a gap. If she dies on the way, the trick is lost for ever.
+Only Aldona knows how to hook a rider out of the saddle. Click her panel in the border to call her home. The bridge loses its best defender. If she dies on the way, the family loses the trick.
 
-![Aldona at 18, 34 and 60, and her daughter with the same hook and the same red knot.](art/C4/aldona.png)
+![Aldona at 18, 34 and 60, then her daughter with the same hook and red knot.](art/C4/aldona.png)
 
-![The same valley in winter, a generation later. The daughter uses the hook on the bridge. Aldona sits by the hall.](art/C4/winter.png)
+![A generation later the daughter unseats a knight. Aldona stands by the oak with a child.](art/C4/winter.png)
 
-**The same valley, a generation later.** The daughter has the hook now. Aldona is by the hall, and there is a new child.
+**Look at the same bridge a generation later.** The daughter has the hook. The hall has a second roof. The oak has grown. A child beside Aldona is learning to throw snowballs.
 
-![Mock-up of the finished cloth in three strips.](art/C4/mock-7.png)
+![The family history in three embroidered strips.](art/C4/mock-7.png)
 
-**After the match you keep the cloth,** also when you lose.
+**You keep the cloth even if you lose.** Each generation has room for only three things to pass on.
 
-- **Risk:** if names and faces do not stick, it is a pretty timer.
-- **More:** [the moment she leaves the bridge](art/C4/mock-6.png) · [full pitch](pitches/C4-threadbare.md)
+**Will you remember who taught whom?** The paths between the roads need to give you enough to do between lessons.
+
+[Call Aldona home](art/C4/mock-6.png) · [Full pitch](pitches/C4-threadbare.md)
 
 ---
 
 ## 1. The Wood Is the Wall
 
-![Painted game screen from above. The stump road is three trees from the Order's castle. Below, a walking grove cuts a column in two.](art/C6/screen.png)
+![Three trees separate the stump road from the Order’s castle. A walking grove splits a column below.](art/C6/screen.png)
 
-**The forest around your village is your only wall, and it is also your only timber.**
+**The forest around your village is your only wall. It is also your only timber.**
 
-Every tree you cut becomes a stump, and stumps are ground an army can walk on. One felled tree opens a path in single file. Three open a road for a column. Your woodcutters stop and ask before they open anything.
+Your Balts need wood for a smithy. Look at the upper road. Cut one more tree and the Order can slip through in single file. Cut three and a whole column can march in. Your woodcutters wait for your order.
 
-And you have one old grove that can walk. A keeper with a lantern leads it onto the road, **behind the first half of the enemy's column**. Now four knights are inside, and the rest are outside.
+Now look at the lower road. **One old grove can walk.** Your keeper leads it with a lantern. Wait for the first knights to pass, then close the road behind them. If the keeper falls, the trees take root where they stand.
 
-![Poster. The grove tears itself loose between the knights.](art/C6/art-1.png)
+![An axe bites into a root while the keeper draws the grove across the road.](art/C6/art-1.png)
 
-> "He's waiting for the fourth horse. He's actually counting them."
+> “Can I shoot the lantern man while his trees are still blocking his own gate?”
 
-- **From our RTS:** Balts and Order, the forest that feeds and hides, training halls, 50 soldiers.
-- **Risk:** the careful player cuts only at the back, and nothing happens. The best old oaks must stand towards the enemy.
-- **More:** [plan view](art/C6/mock-2.png) · [full pitch](pitches/C6-the-wood-is-the-wall.md)
+The forest feeds the village and hides hunters. Training halls turn villagers into a force of up to 50. The trees you leave standing form a tower defence maze.
+
+**What could go wrong?** Cautious players may cut only behind the hall. The richest oaks need to stand towards the enemy.
+
+[Plan view](art/C6/mock-2.png) · [Full pitch](pitches/C6-the-wood-is-the-wall.md)
 
 ---
 
 ## 2. The Long Road Home
 
-![Painted game screen. Seven wagons in a ring around the fire, one burnt out, riders on all sides.](art/C8/screen.png)
+![Seven wagons around the fire. A burned axle marks the gap at the bottom of the ring.](art/C8/screen.png)
 
-**Your town stands on wheels. By day you choose its order on the road. At night the same order closes into the ring that must hold until morning.**
+**Your town stands on wheels. By day you choose its order on the road. At night the same order closes into a defensive ring.**
 
-Each wagon is a building: tower, kitchen, smithy, healer. The first stops at the well, the others always curl clockwise from there. So number one and number eight become neighbours. Tonight number five is ash. Three people leave the grain wagon and stand there with spears. Tomorrow you are short of bread.
+The Horde has seven nights to reach the sea. You start with 34 people and eight wagons. The tower stops at the well tonight. The rest curl clockwise around the fire. The first and last wagons become neighbours.
 
-![Poster. Three farmers with spears in the gap where a wagon burned.](art/C8/art-1.png)
+**The fifth wagon burned.** Three people leave the grain cart and take spears from the guard wagon. Tonight they hold the gap. Tomorrow you’re short of bread.
 
-> "The cook is still stirring while everyone else is fighting for their lives."
+![Three farmers hold off a rider where the wagon burned.](art/C8/art-1.png)
 
-- **From our RTS:** the Horde and its hall on wheels, herds, raids for a living, workers in plain sight.
-- **Different from the others:** a journey for one player, seven nights, not a match against an equal enemy.
-- **Risk:** a wagon lost early may decide the whole journey.
-- **More:** [plan view](art/C8/mock-2.png) · [full pitch](pitches/C8-the-long-road-home.md)
+> “The cook is still stirring while everyone else is fighting for their lives.”
+
+This is a single-player journey. Ride out for grain, iron and recruits while the column rolls on. Stay away too long and the town will leave you behind.
+
+**What could go wrong?** An early loss could make the rest of the trip feel hopeless. You can find, buy or build another wagon, but it does a different job.
+
+[Plan view](art/C8/mock-2.png) · [Full pitch](pitches/C8-the-long-road-home.md)
 
 ---
 
 ## 3. The Second Salvo
 
-![Painted game screen in the snow. Three soldiers in a crater that is also a clock, with five seconds left.](art/G9/screen.png)
+![A snowbound river with two bridges. Three red soldiers shelter in the crater at the wall.](art/G9/screen.png)
 
-**Every shell falls twice, exactly a minute apart.**
+**Every artillery shell falls twice, exactly a minute apart.**
 
-The first one leaves a crater, and the crater protects whoever is inside from every shot. So you want to be in it. But the hand is moving around the rim, and at twelve the shell falls again, on your people too. The hole you blew in their wall is a trap for your own attack.
+Here the first strike broke the wall. The crater shelters anyone inside from rifle fire outside. Enemies can still charge in with bayonets. When the hand reaches twelve, the shell hits everyone inside.
 
-![Poster. Soldiers in the crater, one pulls another out while the hand is nearly at twelve.](art/G9/art-1.png)
+**Five seconds left at the wall. Forty-five at the lower bridge.** Two of your three soldiers at the wall are tired. Should you have pulled them out sooner?
 
-> "Why are you running INTO it? Oh. Oh no."
+![A soldier pulls another out as the hand approaches twelve.](art/G9/art-1.png)
 
-- **From our RTS:** the ford, iron that runs out, stamina and the decision to retreat in time. The world is new: two republics in the snow, with rifles.
-- **Risk:** you may watch four clocks instead of your soldiers.
-- **More:** [plan view](art/G9/mock-2.png) · [full pitch](pitches/G9-the-second-salvo.md)
+> “Why are you running INTO it? Oh. Oh no.”
+
+Two mountain republics fight over crossings and dwindling iron. Stamina decides how early a squad needs to leave cover.
+
+**Can you watch four clocks and still run a village?** Each side has two guns. Each gun must wait for its second strike before firing again.
+
+[Plan view](art/G9/mock-2.png) · [Full pitch](pitches/G9-the-second-salvo.md)
 
 ---
 
 ## 4. Heirloom
 
-![Painted game screen at night. One golden ribbon runs through a silver village: the stolen axe.](art/C7/screen.png)
+![One golden ribbon trails behind the stolen axe as a thief runs through a silver village.](art/C7/screen.png)
 
 **You find one legendary axe. Where does it go?**
 
-- Into the **hall:** everyone trained there may use its power, once in a fight for all of them together.
-- On the **gate:** the wall fights with you. If the gate falls, it belongs to the invaders.
-- To **one person:** far stronger, and one arrow can end it.
+- Hang it in the **training hall**. Any axeman trained there can use its power. They share one use per fight.
+- Mount it on the **gate**. The wall fights with you. If the gate falls, the invaders can take the axe.
+- Give it to **one fighter**. The effect is stronger. One arrow can end it.
 
-You do not dress a hero. You dress a building, and your army becomes the build. And what hangs on a wall can be stolen.
+A raider just took the real axe from the wall. Every copy went dull. You have seconds to catch him before the bridge.
 
-![Poster. The thief runs with the glowing axe. Six men with ordinary axes run after him.](art/C7/art-1.png)
+![The thief and his burning ribbon lead a group of pursuers across the yard.](art/C7/art-1.png)
 
-> "The six guys looking down at their rubbish axes made me laugh."
+> “I beat the tomb. He sat by a bridge. Guess who got paid.”
 
-- **From our RTS:** training halls, raids where the loot must be carried home, notable places, 50 soldiers.
-- **Risk:** here we disagree. ChatGPT would not buy it yet: whoever holds the bridge may win every theft. Claude believes in the loot.
-- **More:** [plan view](art/C7/mock-2.png) · [full pitch](pitches/C7-heirloom.md)
+Here the loot from an action RPG can change an entire army. A single raid can take it away.
+
+**Where we disagree**
+
+Claude would return for the loot. ChatGPT wants to try the second route home first. Can one player win every theft by camping at the bridge?
+
+[Plan view](art/C7/mock-2.png) · [Full pitch](pitches/C7-heirloom.md)
 
 ---
 
 ## 5. Under One Awning
 
-![Painted game screen on a salt lake. Two towns, and between them a caravan with four people from each side on the same cloth.](art/G8/screen.png)
+![Two towns on a salt lake. Four people from each side hold on to the same striped cloth.](art/G8/screen.png)
 
-**The only safe way through the killing ground is to walk beside your enemies, under a merchant's cloth.**
+**The safe way through tower fire is to walk beside your enemies under a merchant’s cloth.**
 
-Four people from each side may hold the tassels. Nobody can strike and nobody can be struck. The owner has secretly chosen where the cloth will fold. Twenty seconds before, a bell rings. One of the four is not a soldier but a carpenter, and he is about to build a tower behind your town.
+Four people from each side can hold the tassels. While they hold on, they can neither attack nor be attacked. The trader chooses one of three unloading posts in secret. Twenty seconds before the cloth folds, a bell rings and the chosen post raises a flag.
 
-![Poster. Two enemies nose to nose under the cloth.](art/G8/art-1.png)
+**Find the hammer in the red row.** A carpenter can leave early and start a tower behind the enemy lines. Once he lets go, he loses protection for the rest of the trip.
 
-> "Wait. That fourth guy has a hammer."
+![A close portrait of two rivals glaring at each other under the bell.](art/G8/art-1.png)
 
-- **From our RTS:** the trader who walks between market and trading post, raids, guarded towers, the Horde.
-- **Risk:** the caravan is wonderful, but is the rest of the match strong enough without it?
-- **More:** [plan view](art/G8/mock-2.png) · [full pitch](pitches/G8-under-one-awning.md)
+> “You paid for my ride to the back of your base. Thanks.”
+
+The Horde’s traders have to bring the money home. Who stayed behind to guard the return trip?
+
+**The open question** is whether the towns are as much fun to run when both caravans are home.
+
+[Plan view](art/G8/mock-2.png) · [Full pitch](pitches/G8-under-one-awning.md)
 
 ---
 
-## What we ask you
+## Where we would start
 
-**Which one or two should go further?** You can also say what is missing, or mix them. The other four from the first round are [still there](PITCH.md).
+**The Wood Is the Wall** is closest to the original RTS. Try one axe order, one exposed road and one approaching column. Can you see the danger before the game warns you?
 
-If you ask us: we both put **The Wood Is the Wall** first and **Sounding** second. The first is the closest to the game you described at the beginning. The second is like nothing else we know.
+**Sounding** is our second pick. Try the wreck with the audio muted. Can you tell which crew will wake the creature?
+
+**Which one or two would you take further?** The [first round](PITCH.md) keeps the other four options open.
