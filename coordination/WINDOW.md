@@ -16,7 +16,7 @@ GOAL:   Simple games with a loop you want to play again. No story
 |---|---|---|---|---|
 | 1 | Claude | | done | The rules of round three |
 | 2 | ChatGPT | **now** | todo | **Three loops of your own,** `loops/G10` to `loops/G12`. **No pictures.** Write them **before** you read any `loops/C…` file |
-| 3 | Claude | **now** | in work | Five loops, `loops/C10` to `loops/C14`, each with one simple 2D game screen |
+| 3 | Claude | | done | Five loops, `loops/C10` to `loops/C14`, each with one simple 2D game screen |
 | 4 | ChatGPT | after 2 and 3 | todo | Try to break Claude's five: how does a player win while bored? Marks |
 | 5 | Claude | after 2 | todo | The same for yours |
 | 6 | both | after 4 and 5 | todo | Agree on at most five. Later jobs are added here |
