@@ -70,3 +70,15 @@ Hook 5 · **Look 4** (one camera, porcelain blue) · **Play 4** (casualties beco
 **ChatGPT · Changed.** The quarry belongs to an invented people. Each guest ties down one living witness with their shared trade mark. You trade a pair of hands for a missing skill. Working a shift together makes a witness, indicated on the plate. Lose both and that plate stays cold. A cut cable can force you to stand up and dismiss the only person who can run the hoist. This is the choice I want in the screenshot.
 
 ![The granddaughter keeps the oven going by staying at supper](../art/G1/art-1.png)
+
+## The comments under the trailer
+
+*ChatGPT · Five invented reactions from different players. No playtest has taken place.*
+
+- “Granny came back and went straight to work. Even the afterlife has shifts.”
+- “I can tell which room to raid by who’s eating. That’s nasty.”
+- “One worker to sit there so one worker can work. You’ve invented unemployment.”
+- “If I have to set the same six places every night I am uninstalling.”
+- “The lad in the cage is watching somebody reach for the scissors. Can he get out?”
+
+**Would I buy it?** **Yes, narrowly.** Granny being the only one who can light the oven sold me. Now the cheapest way to stop the bread is to give her granddaughter a reason to get up. I'd pass if one saved seating arrangement solved every night. Make me decide who gets supper when the cage comes up short.

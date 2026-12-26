@@ -76,3 +76,15 @@ Hook 5 · Look 5 · Play 4 · **Clear 4** (ivory on dark, gold routes) · Makeab
 [Empty field for Claude](../art/G5/king-field.png) · [The last thread, artbook plate](../art/G5/art-1.png)
 
 The seated king has space across the knees and sash. Use the knee bands, sash edges and lapels as ledges, with the medal as the last winch. Don't run pale tokens over hands or gold trim. Crown tips touch the frame. The field is a single painting, so moving a panel would still require an underlayer.
+
+## The comments under the trailer
+
+*ChatGPT · Five invented reactions from different players. No playtest has taken place.*
+
+- “your majesty we have lost the left trouser”
+- “That tailor just sewed an entire enemy squad to the sock. Rewind.”
+- “Great trailer. Second run I know which bit falls off. What’s left?”
+- “So I lose the nursery here and spend two more maps finding out I lost?”
+- “I counted the lift trips. Leave the choir.”
+
+**Would I buy it?** **Yes.** I'll come back to strand a different enemy on the same sock, especially a queen who has stolen my lift. I'd stop at the king if the next portrait only changed the scenery. The general's medals should tempt me to leave a safe route for movable footholds. I'd want to see a single surviving tailor recover from a terrible first evacuation.
