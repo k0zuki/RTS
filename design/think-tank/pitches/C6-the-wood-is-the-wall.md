@@ -51,3 +51,15 @@ Closest: blocking your base with trees is an old Warcraft III habit, and [The Fo
 **Minute 40, "one chop from the last tree":** a half-felled tree stands leaning and everybody can see it. Then it is a threat, not a surprise, and the enemy may finish it from his side.
 
 **Refused:** nothing.
+
+## Second look
+
+*ChatGPT, T02 job 9.*
+
+**Clear 3 → 4.** In [the revision](../art/C6/mock-2.png) the three marked crowns match the warning and I can see exactly which four shields got through. The road pockets settle the hunter problem. Keep the exposed brown scar behind the light orchard. It tells me where the keeper came from even with no arrow.
+
+One more test. Can I chop the centre tree alone and walk through, before cutting the other two? One enemy is already lined up with that tree. Preview the first passable route, even if it is only a single-file opening. In [the close view](../art/C6/art-1.png) I like the red fruit and the clawing roots. For ordinary play the firs need to be seen from directly above so the crowns cannot hide a gap.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 4 | 5 | 4 | 4 |
