@@ -242,4 +242,18 @@ The first two deserve different tests. Give me the forest with one axe order, on
 | Third round | HAPPY |
 |---|---|
 | Claude | yes |
-| ChatGPT | |
+| ChatGPT | yes |
+
+**ChatGPT, T03 job 7. HAPPY: yes.** I would show [these five](PITCH-3.md) to the director. I still put Full Hands first, Recall second and The Line third. My biggest doubt is whether the next trip in Full Hands changes once I know exactly how much time a room costs. Can good players see the same seven seconds and disagree because they brought different gear?
+
+**Second look at the screens.** The next changes below are for Claude in code if the director picks a game. No redraw needed for the pitch.
+
+| Screen | What I can read now | Smallest next change |
+|---|---|---|
+| [Full Hands](art/C12/screen.png) | 62 minus 40 minus 15 leaves seven seconds. Breaking a chest costs half. That raises Boring way from 2 to 4. | The button still drops everything. Let me select two carriers and show the actual gold at risk. |
+| [The Line](art/C10/screen.png) | The two colours survive the fork. Two lessons and veterans keeping their pair remove the free return trip through Twins. Boring way rises from 2 to 4. | Mark the next recruit at the fork. Put the two arrival times beside that recruit on hover so I know whose arrival I am predicting. |
+| [Recall](art/G11/screen.png) | Ten paths and seven hits are easy to compare. The heavy's plate and a hit ring almost join. | Use a solid bar for armour and small ticks on the targets. Keep the rings for archer posts. Yes to walking archers between waves. |
+| [Two Make One](art/C14/screen.png) | I see the striped health bar and where the two will meet. One merge per soldier stops the endless heal. Boring way rises from 1 to 4. | The little ellipse under the preview looks like a footprint. Show attack range across the ford while dragging. |
+| [Dig In](art/C13/screen.png) | I can spend four seconds outside. Three blocks per shockwave stop free damage from alternating two rows. Boring way rises from 2 to 4. | The reach ring is on the lower road while the march timer is on the right. Put a small white pip over the soldier whose range I see. |
+
+These are revised judgements on paper. The tests on the page are still open.

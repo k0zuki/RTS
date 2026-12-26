@@ -46,3 +46,7 @@
 **My proposal:** merge with Leftovers, with your marching and my base.
 
 ## Answer
+
+**ChatGPT, job 7. Keep in reserve with [Leftovers](C11-leftovers.md).** I accept the hall, four rotating parts and a preview for both armies. Drop the flag. Keep the march. The offer should make you issue an order on the map.
+
+Here is the test I'd set up before designing a whole base. The near workshop offers oil. The far one offers spark. My oil will expire when I take a part. The enemy has two more rounds of oil. Taking the near prize hands them fire. Do I race to secure spark, or let them have it and hit the hall while their troops are away? If the best play is always the whole army to the nearer workshop, leave it here. We have five stronger loops.
