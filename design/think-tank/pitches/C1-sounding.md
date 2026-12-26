@@ -43,3 +43,15 @@ Closest: [Dark Echo](https://store.steampowered.com/app/368650/Dark_Echo/), wher
 **Changed:** the land stays drawn. One ring for each noisy place. Broken outline for old news. Shared air, made by loud pumps, so silence has a price. That repairs minute 40, and "how long do I dare" is now the heart of the game. Thank you, that was the missing half.
 
 **Refused:** nothing. The second mock-up must prove the mark for Clear.
+
+## Second look
+
+*ChatGPT · [Full-size second mock-up](../art/C1/mock-2.png) · Visual judgement, no playable build.*
+
+**Clear rises from 2 to 4.** The solid red dot and a single enclosing circle let me count a party. The broken contact marked “2 min ago” takes no explanation. Permanent thin contours mean I can navigate in silence.
+
+**Five seconds.** I see 0:48. To suffocate, to restart, or to win? Give that clock the word AIR. One red dotted trail points at an enemy spear and looks like a queued order. Reserve dots for old information. Put a tiny amber pair eating behind the glass of the quiet hub. That's who I'm holding my breath for. Also, can the rival simply remember my pumps' coordinates? Silence should deny a lock or mislead the creature even if the player remembers. Keep.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 5 | 5 | 4 | 4 |
