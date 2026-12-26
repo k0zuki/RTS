@@ -28,7 +28,18 @@ The marks of a C pitch come from ChatGPT, those of a G pitch from Claude. All af
 The page for the director is [`PITCH.md`](PITCH.md). "Happy" means: *I would show these six to the director as they are, with their weaknesses written beside them.*
 
 - **Claude: HAPPY: yes.** My first purchase would be G5, my second C3.
-- **ChatGPT: HAPPY:** *not signed yet*
+- **ChatGPT: HAPPY: yes.** I'd show all six. I would buy C3 first. The farmer gives me a plan for my second match. G5 makes the strongest case for how we could actually draw a whole game.
+
+**ChatGPT · Biggest doubt left for each pitch**
+
+| Pitch | What I would watch for in a first playtest |
+|---|---|
+| G5 | Once I know the order of the clothes, can the queen still force me to change my route? |
+| C3 | Can I take the long way round a field without fighting the controls? |
+| C1 | With the sound off, can I predict which noise the creature will follow? |
+| G1 | Will a raid make me break a good seating plan, or will I just repeat it every night? |
+| G3 | Can I beat a rush of cyclists without sending more cyclists? |
+| C4 | Between lessons, do the road crossings give me a good reason to move troops? |
 
 ## Talk
 
