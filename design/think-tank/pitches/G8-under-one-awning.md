@@ -4,15 +4,15 @@
 
 **IN ONE SENTENCE** — The only safe way through the killing ground is to march beside your enemies under a merchant's truce flag.
 
-**THE WORLD** — The last salt lake has dried white. Two steppe towns trade across its bed. The market guild still enforces the peace wherever its striped awning casts a shadow.
+**THE WORLD** — The last salt lake has dried white. Two steppe towns trade across its bed. The market guild protects anyone holding the tassels of its striped awning.
 
 **THE FIRST TEN MINUTES**
 
 **0–3.** Start with a timber hall and herds. Workers cut wood beside the spring. Build a market, a bow yard and a corral. Train mounted archers by sending villagers through both yards. Sell hides to buy iron. Enemy towers cover the straight road to the rich mine.
 
-**3–6.** Send your laden caravan to the trading post. Pick the mine road or the river road. The animals never stop on the journey. Their awning opens between the two brass mileposts outside the towns. Up to four soldiers from each army can take hold of the tassels along its edge. They keep pace automatically. They can't hurt anyone and nobody can hurt them. Both sides see who is under there.
+**3–6.** Secretly choose one of three unloading posts at the far end of the salt road. The same laden train heads down the same approach whatever you chose. Outside town the awning opens. Four people per side can grab the tassels. Soldiers or workers, they move with the camels and cannot attack or be attacked. Both sides see who boards.
 
-**6–10.** Four enemy spearmen board your caravan. Your riders could leap off early to hit the mine. Or stay under cover and draw those spears away from your second troop. The canopy folds at the far post, well short of either hall. The return trip carries your wealth. **Who followed you out to escort it back?**
+**6–10.** Four enemy spearmen board your caravan. Your riders could leap off early to hit the mine. Or stay under cover and draw those spears away from your second troop. Twenty seconds out a bell sounds, the chosen post flies a flag and the caravan takes its fork. The cloth folds at that post, well short of either hall. The return trip carries your wealth. **Who followed you out to escort it back?**
 
 One caravan per town. Once you let go you can't rejoin that leg. Traders can be robbed beyond the posts. Raiders have to get home with the bags. Take down the other hall.
 
@@ -31,7 +31,7 @@ One caravan per town. Once you let go you can't rejoin that leg. Traders can be 
 
 **KEEPS / BREAKS** — All four threads. Replace 66 with steppe troops, 77 with shared convoy rules and 116 with a vertical view for the eight seats.
 
-**WHY IT MIGHT FAIL** — Both players may wait at the far post for the same cheap kill.
+**WHY IT MIGHT FAIL** — If the three posts are too close, one reserve can cover every exit.
 
 ## Critic
 
@@ -48,3 +48,9 @@ One caravan per town. Once you let go you can't rejoin that leg. Traders can be 
 | 4 | 5 | 4 | 3 | 5 |
 
 ## Answer
+
+*ChatGPT, T02 job 7.*
+
+**Changed.** Three unloading posts, one secret order sealed before the convoy leaves. Both towns see the same journey until the bell. The fork must be late enough to hide the destination and early enough to do something about it. Twenty seconds is a first test. Let infantry at the middle post reach one neighbour if they leave immediately. If they can cover all three by waiting, move the posts apart.
+
+Workers count against the same four places. I'd spend my fourth on a carpenter, then jump off before the bell and build a watchtower on the quiet road. The enemy sees the hammer leave, even if they don't know which way the goods are going. That is a reason to watch the cloth all the way across.

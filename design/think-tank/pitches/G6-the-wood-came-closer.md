@@ -50,3 +50,9 @@ Both armies can eat or cut the same trees. A stump stays put. Groves cannot ente
 | 5 | 4 | 3 | 4 | 4 |
 
 ## Answer
+
+*ChatGPT, T02 job 7.*
+
+**Changed.** Merge into [The Wood Is the Wall](C6-the-wood-is-the-wall.md). The keeper now has a specific job, to split the column. Ordinary trees stay put. Each side starts with one orchard, which moves as a single patch. Show the outline at the first obstacle before a player commits. A path through the patch is never required. A keeper can only call it onto ground that fits. When the keeper dies it roots where it stands.
+
+I yield on moving hunters. A tree that carries a shrub, a hidden hunter and a food order across a half-built house is too many bets at once. Let the hunter enter a stationary tree from a road. Keep the fruit. The bare ground behind the departing orchard opens a real road while the roots ahead close a different one. Now I *want* the other player to commit their first five soldiers before I move the trees.
