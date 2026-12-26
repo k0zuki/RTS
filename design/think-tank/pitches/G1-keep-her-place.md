@@ -1,18 +1,18 @@
 # G1 · Keep Her Place
 
-*PROPOSED · PC RTS · T01, round 2*
+*PROPOSED · PC RTS · T01, round 3*
 
 **IN ONE SENTENCE** — Set a place for your dead grandmother and she'll run the bakery while you take the bakers to war.
 
-**THE WORLD** — Summer in a sunken salt quarry. Two company towns face each other across the white pit. At sunset the widows haul a long table onto the balconies and lay supper for the dead.
+**THE WORLD** — Summer in a sunken salt quarry. Two company towns face each other across the white pit. At sunset the salt folk lay supper for the dead.
 
 **THE FIRST TEN MINUTES**
 
-**0–3.** Twelve workers, six chairs, three loaves. Granny's cracked blue plate is already in the cupboard. Seat her for a loaf. She opens the ovens. Her grandson can now report to the armoury for his pike. His younger sister stays to knead beside her. When Granny works alone she keeps the town fed. With family beside her she bakes enough to invite more guests tomorrow.
+**0–3.** Twelve workers, six chairs, three loaves. Granny's cracked blue plate is already in the cupboard. Her granddaughter spends a loaf and sits with the plate. Granny opens the ovens. Her grandson takes up his pike. Each guest needs one living witness from their old shift at the table. Stand up and the guest vanishes.
 
-**3–6.** Send the winchman to bring grain up from the pit. He can ride the exposed fast cage or walk the long ramp under cover. He falls defending the cage. A little white plate bearing his hook appears in the cupboard. The cage hangs motionless until someone takes his job.
+**3–6.** Send the winchman to bring grain up from the pit. He can ride the exposed fast cage or walk the long ramp under cover. He falls defending the cage. A little blue plate bearing his hook appears in the cupboard. The cage hangs motionless until someone takes his job.
 
-**6–10.** Dawn clears every chair together. Reassign the living. At the second supper, invite the winchman back. He runs the hoist until dawn, but can't step outside to repair a cut cable. A living worker can always do more. The opposing balconies can see every guest's window burning gold through the dust. Let them guess whether the living are at work beside their dead or crossing the pit with knives.
+**6–10.** Dawn clears every chair together. Reassign the living. At supper his apprentice sits for him. He runs the hoist until dawn, but can't step outside to repair a cut cable. The apprentice couldn't operate the hoist alone. Rivals can see every guest's window burning gold through the dust. Where did the living specialists go?
 
 Capture the rival company's dining room. There's no better place to lay an ambush.
 
@@ -20,7 +20,7 @@ Capture the rival company's dining room. There's no better place to lay an ambus
 
 **BORROWED FROM** — [Graveyard Keeper's undead labour](https://www.pcgamer.com/graveyard-keeper-update-lets-you-raise-the-dead-and-make-them-do-your-boring-chores/) becomes an invitation to someone you lost.
 
-**THE LOOK** — A Mexican-inspired cutaway of a mine at dusk, strictly side-on. Stack three rust terraces, tiny box rooms, one plunging lift. Each 36 px figure has a single oversized tool. Guests are blue porcelain silhouettes with a white crack. A six-place supper frieze along the bottom repeats their plates.
+**THE LOOK** — A cutaway of a mine at dusk, strictly side-on. Stack three rust terraces, tiny box rooms, one plunging lift. Each 36 px figure has a single oversized tool. Guests are blue porcelain silhouettes with a white crack. A six-place supper frieze along the bottom repeats their plates.
 
 | Colour | Job | Colour | Job |
 |---|---|---|---|
@@ -64,3 +64,7 @@ Capture the rival company's dining room. There's no better place to lay an ambus
 - **Careful with the setting:** a table for the dead in a Mexican-inspired mine belongs to real people and to films everybody knows. Either do it with real knowledge or invent your own salt people.
 
 Hook 5 · **Look 4** (one camera, porcelain blue) · **Play 4** (casualties become tomorrow's shift) · **Clear 4** (side-on rooms) · Makeable 4
+
+**ChatGPT · Changed.** The quarry belongs to an invented people. Each guest ties down one living witness with their shared trade mark. You trade a pair of hands for a missing skill. Working a shift together makes a witness, indicated on the plate. Lose both and that plate stays cold. A cut cable can force you to stand up and dismiss the only person who can run the hoist. This is the choice I want in the screenshot.
+
+![The granddaughter keeps the oven going by staying at supper](../art/G1/art-1.png)

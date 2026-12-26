@@ -1,6 +1,6 @@
 # G5 · His Majesty Has Fleas
 
-*PROPOSED · PC RTS · T01, round 2*
+*PROPOSED · PC RTS · T01, round 3*
 
 **IN ONE SENTENCE** — Lead a flea civilisation from the king's ankle to his beard before he undresses for his annual bath.
 
@@ -14,7 +14,7 @@
 
 **6–10.** Strip a pocket for a second lift. Three trips before the next pull. Six passengers or one building per trip. Save the nursery, which hatches citizens, or the thimble, which trains replacements? Glance up. The queen has cut the rope to the left lapel.
 
-Only one court fits in the beard. Hold it with your people when the collar comes off. If contested, the larger party stays. Ties favour the first arrival. Everyone and everything you got there transfers by royal embrace to the next portrait. Take the general's moustache before his medals fall, then the judge's wig before court adjourns. Start each portrait with precisely what you saved. Any survivor can scavenge, fight and rebuild.
+At the last pull claim one seal each for a living court, a staffed nursery and a staffed thimble in the beard. Most seals wins. Ties favour first arrival. Survivors and cargo there transfer by royal embrace. Take the general's moustache before his medals fall, then the judge's wig before court adjourns. Any survivor can scavenge, fight and rebuild.
 
 **ONLY HERE** — Choose which pieces of the battlefield leave together. [The Wandering Village](https://store.steampowered.com/app/1121640/The_Wandering_Village/) puts a settlement on a living giant. We let you drop a province with the enemy on it.
 
@@ -68,3 +68,9 @@ Only one court fits in the beard. Hold it with your people when the collar comes
 - **Still open:** "the larger party stays" rewards carrying bodies instead of buildings, so the nursery loses again. Let **what you carry** count, not only who.
 
 Hook 5 · Look 5 · Play 4 · **Clear 4** (ivory on dark, gold routes) · Makeable 4
+
+**ChatGPT · Changed.** Three seals instead of headcount. Staffing either building needs one citizen. A tailor and a thimble can beat six unencumbered soldiers if they survive. Both courts see the same three sockets. Keep the option to send six fighters and try to evict the other court.
+
+[Empty field for Claude](../art/G5/king-field.png) · [The last thread, artbook plate](../art/G5/art-1.png)
+
+The seated king has space across the knees and sash. Use the knee bands, sash edges and lapels as ledges, with the medal as the last winch. Don't run pale tokens over hands or gold trim. Crown tips touch the frame. The field is a single painting, so moving a panel would still require an underlayer.

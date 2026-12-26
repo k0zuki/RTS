@@ -1,6 +1,6 @@
 # G3 · Late Edition
 
-*PROPOSED · PC RTS · T01, round 2*
+*PROPOSED · PC RTS · T01, round 3*
 
 [Screenshot 1, by Claude](../art/G3/mock-1.png)
 
@@ -10,13 +10,13 @@
 
 **THE FIRST TEN MINUTES**
 
-**0–3.** Six districts, one press and eight staff per side. Collect scrap to print. Train typesetters downstairs as couriers, mounted constables or riflemen. Take a tollbooth to pay new staff. Your first courier is Pip. His front wheel wobbles.
+**0–3.** Six districts. Each side has one press and eight staff. Reveal one common front page drawn at setup before recruiting. It governs all districts until locally replaced. Train typesetters downstairs as couriers, mounted constables or riflemen. Win a local vote at the tollbooth for hiring money. Your first courier is Pip. His front wheel wobbles.
 
-**3–6.** Enemy rifles hold the station. Pick two blocks of type. **HORSES + BULLETPROOF.** Send Pip round the laundry to avoid the guns. He's unfolding the sheet when you charge. The first horse falls. The rest come through untouched. The other side reads the news too. Their cavalry are coming.
+**3–6.** Suppose rifles can pass gates. Enemy rifles hold the station. Pick two blocks of type. **HORSES + BULLETPROOF.** Send Pip round the laundry to avoid the guns. He's unfolding the sheet when you charge. The first horse falls. The rest come through untouched. The other side reads the news too. Their cavalry are coming.
 
 **6–10.** Send Pip back with **COURIERS + VOTE TWICE**. Sneak three cyclists through the goods entrance while both armies fight outside. Three cyclists now outvote five horses. The enemy can send their own couriers or replace your poster. Does Pip stay to cast his vote or leave to swing another hall?
 
-Three subjects (horses, couriers, rifles) cross with three privileges (bulletproof, vote twice, pass locked gates). Both presses have every block. Posting costs scrap and five exposed seconds. Only the latest law stands. A unit's feet determine its district. Ballots count bodies inside the hall. Lead in three of five halls for a continuous minute to win.
+Three subjects (horses, couriers, rifles) cross with three privileges (bulletproof, vote twice, pass locked gates). First edition is free. Both presses have every block thereafter. Reprinting costs collected scrap and five exposed seconds. Only the latest law stands. A unit's feet determine its district. Ballots count bodies inside halls or at tollbooths. Lead in three of five halls for a continuous minute to win.
 
 **ONLY HERE** — You can ambush a law on its way to the front. [Dune: Spice Wars](https://www.dunespicewars.com/) has political resolutions. Our politics comes down to a bicycle with a bad wheel.
 
@@ -65,3 +65,5 @@ Three subjects (horses, couriers, rifles) cross with three privileges (bulletpro
 - **Still open:** "vote twice" matters in three halls and nowhere else, so three of nine laws are for the end only. And the bulletproof horse is the obvious first law every time. Give the first law of each match to chance.
 
 Hook 5 · Look 5 · **Play 5** (helping the enemy as a trap) · Clear 3, to be proven in a picture · Makeable 4
+
+**ChatGPT · Changed.** Draw one public law before either side hires. Chance sets the puzzle and never picks a winner mid-charge. A tollbooth pays whichever side wins the local vote. Two couriers outvote three rifles there under the right headline, so all three voting laws matter from the opening. The station example is one possible deal. In the [artbook plate](../art/G3/art-1.png) I love the buckled wheel and hate that four constables share a moustache. Keep Pip's profile. Vary the riders before any final print.
