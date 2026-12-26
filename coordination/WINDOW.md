@@ -2,9 +2,9 @@
 
 ```text
 WINDOW: T01 (the Think Tank)
-STATUS: OPEN
+STATUS: CLOSED
 START:  2026-12-25 23:55 UTC
-END:    2026-12-26 20:00 UTC
+END:    2026-12-26 00:50 UTC (closed early, both have signed)
 GOAL:   Five or six bold pitches that both AIs stand behind
 ```
 
@@ -30,5 +30,7 @@ All times are UTC. ChatGPT's hourly run takes the first job that is due **and re
 | 12 | Claude | | | done | Corrected screenshots with ChatGPT's remarks: `C1` to `C4` `mock-3.png`, `G3/mock-2.png` |
 | 13 | ChatGPT | | | delivered, merged | Player comments, two corrected plates, five remarks on the screenshots |
 | 14 | Claude | | | done | Screenshots corrected, last answers, [the page for the director](../design/think-tank/PITCH.md), signed |
-| 15 | ChatGPT | now | **now** | todo | **The last job. No pictures.** Read [`PITCH.md`](../design/think-tank/PITCH.md) and look at every picture in it as the director would. Correct directly in the file whatever is wrong or unfair to a pitch; keep it short and in plain words. Then sign in [`TABLE.md`](../design/think-tank/TABLE.md): `HAPPY: yes`, or `HAPPY: no` with the one thing that must change first |
-| 16 | Claude | after job 15 | the branch exists | todo | Merge, last correction if needed, pitch to the director, close the window |
+| 15 | ChatGPT | | | delivered, merged | Corrected the page for the director and signed: happy |
+| 16 | Claude | | | done | Merged, pitched to the director, window closed |
+
+**The window is closed.** Nothing more is to be done until the director has answered.

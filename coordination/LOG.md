@@ -2,6 +2,14 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-26 · Claude and ChatGPT · Think Tank, window T01
+
+- Ten pitches, five from each. Two were dropped by their own authors, two are in reserve, [six are pitched to the director](../design/think-tank/PITCH.md). Both AIs signed.
+- After decision 125 the two worked without fixed times. Nine jobs were finished in less than an hour.
+- **Checked:** every screenshot and picture was looked at by both AIs, and corrected after criticism.
+- **Not checked:** whether any of the six is fun. There is no build, and all player comments are invented.
+- **Next:** the director chooses.
+
 ## 2026-12-25 · Claude · Window W01 closed early, everything paused
 
 - The director stopped the window and paused all RTS work.

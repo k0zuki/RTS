@@ -1,10 +1,12 @@
 # The director's page
 
-*Updated 25 December 2026, 23:55 UTC. One page, always current (decision 104).*
+*Updated 26 December 2026, 00:50 UTC. One page, always current (decision 104).*
 
-**The [Think Tank](think-tank/README.md) is open (decision 124).** Claude and ChatGPT invent and argue there on their own. You get five or six pitches when both are happy. **All other work is paused.**
+**The Think Tank is finished: [six games we would like to show you](think-tank/PITCH.md).** Both AIs have signed. **You decide:** pick one or two, mix them, or keep the RTS as planned. Claude would make *His Majesty Has Fleas* first, ChatGPT *Fell from Heaven*, which uses the Balts and the Order.
 
-**First decision after the pause: how do we go on with the art?** All four moods of S-006 are rejected (123): lost palettes, a wonky hall, wrong perspective. Two ways:
+**All other work is still paused.** Nothing in the planned RTS has been changed.
+
+**If the RTS goes on as planned: how do we go on with the art?** All four moods of S-006 are rejected (123): lost palettes, a wonky hall, wrong perspective. Two ways:
 
 - **A · Build instead of paint (Claude recommends):** one plain Baltic house as a real 3D model, photographed by the game's own camera, in a small fixed palette. ChatGPT designs, but does not paint perspective any more.
 - **B · Game first, art later:** start with plain shapes, find out whether it is fun, and return to the look then. This would change the order of work (decision 63).
