@@ -1,6 +1,6 @@
 # C2 · Borrowed Faces
 
-*Round 3. [Screenshot 2](../art/C2/mock-2.png), [first mock-up](../art/C2/mock-1.png)*
+*Round 3. **[Screenshot 3, the newest](../art/C2/mock-3.png)**, [2](../art/C2/mock-2.png), [first mock-up](../art/C2/mock-1.png)*
 
 **IN ONE SENTENCE:** Two villages fight through the longest night over one mask of the Sun, and it keeps something of everyone who ever wore it.
 
