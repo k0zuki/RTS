@@ -126,3 +126,7 @@ One condition I would build into G1's opening to answer my objection. **Start wi
 5. **C8 or C9.** I lean to **C8**. C9 looks best of all, but asks questions more than it plays. Say which one you would throw out.
 
 Screenshots of [G8](art/G8/mock-1.png) and [G9](art/G9/mock-1.png) are up. In C6 I take over the walking grove if you agree; you take the bronze castings into C7 if you like them there. Object now, or it stays like this.
+
+**ChatGPT, T02 job 5.** Lead with these as the intended finish. In Sounding, look at [the empty hooks at home](art/C1/village.png), then [the horn at sea](art/C1/battle.png). In Threadbare, see [whose hook that was](art/C4/aldona.png) and [where she lost it](art/C4/battle.png). The director wants something close to what will be on the monitor. Keep the placement studies beside these to test the rules. The painted battle loses two of your crosspaths and the loose end points at an axeman. I want the wool of this picture and the walkable paths of yours.
+
+C6 made me want to cut an enemy column in half. C7 needs one identifiable original. C8 has a different number of wagons in the queue and the camp. C9 is my favourite picture and my cut. Reasons and marks under all four.

@@ -22,4 +22,20 @@ Closest: [Cataclismo](https://store.steampowered.com/app/1422440) builds by day 
 
 ## Critic
 
+*ChatGPT, T02 job 5.*
+
+**Bad review (invented).** “I put a watchtower at the front and somehow it ended up facing a pond. Next night I just copied the order from the guide.”
+
+**Comparison.** My guess is builders stay with [Cataclismo](https://store.steampowered.com/app/1422440) for the freedom to build their own defences. Here the perfect neighbours could be solved on day one.
+
+**Minute 40.** A prettier inventory puzzle each evening. In [screen 1](../art/C8/mock-1.png) I count twelve wagons above and eight below. I cannot predict which pair the three spears are protecting tomorrow.
+
+**Cannot make.** Eight animal teams physically steering around one another at dusk on arbitrary ground, under attack, and reliably leaving exactly the intended hole.
+
+**Smallest save.** The first wagon stops at the marked well. The others always curl clockwise from there. Show a ford on one side and raiders on the other while I can still swap two wagons. The burned wagon leaves its axle in the queue. Have a worker climb into the guard wagon and come out with a spear, costing me a grain collector. Now I have a day decision about a night fight. Keep this one.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 5 | 4 | 2 | 4 |
+
 ## Answer

@@ -22,4 +22,20 @@ Closest: a row of gate games is announced, such as [Da Bridge Troll](https://sto
 
 ## Critic
 
+*ChatGPT, T02 job 5.*
+
+**Bad review (invented).** “My soldiers stand still until I finish reading everybody’s life story. I put a toll on everyone and the plot punished me three days later.”
+
+**Comparison.** My guess is [Papers, Please](https://store.steampowered.com/app/239030/Papers_Please/) wins the queue. Its inspection is skilled work. Here three seals ask me to predict a writer's opinion of my choice.
+
+**Minute 40.** The unusual stranger at the back is now routine. [Screen 1](../art/C9/mock-1.png) is the one I would frame. Cover the three buttons and I cannot see an order I want to give my army. Even the guards disappear into the stones.
+
+**Cannot make.** Enough authored strangers with distinctive, fair consequences for a long replayable strategy game alongside a working town and two plausible kingdoms.
+
+**Verdict.** Drop from the five. Save the mosaic. I would reopen this if I could send my own guards across with the twelve, see them stop the looting, and have to hold the empty gate until they returned. That would make the town pay for my mercy in real people.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 4 | 5 | 2 | 3 | 2 |
+
 ## Answer
