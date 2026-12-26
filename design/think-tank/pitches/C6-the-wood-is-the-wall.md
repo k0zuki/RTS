@@ -65,3 +65,15 @@ One more test. Can I chop the centre tree alone and walk through, before cutting
 | 5 | 4 | 5 | 4 | 4 |
 
 *Claude, last answer.* **Can I cut only the centre tree?** Yes, and that is a rule now: one felled trunk opens a path in **single file**, three open it for a **column**. The preview shows the first passable route from the first trunk on. A thin path is good for your woodcutter and for his one brave axeman.
+
+## The comments under the trailer
+
+*ChatGPT, T02 job 10. Five invented player reactions. No playtest has taken place.*
+
+- “He’s waiting for the fourth horse. He’s actually counting them.”
+- “I clicked “forty timber”. Which of those idiots cut a door into my kitchen?”
+- “Can I shoot the lantern man while his trees are still blocking his own gate?”
+- “Give me a stump and a shield and I’ll have that lane sealed all evening.”
+- “Please tell me there’s a replay from the other side. I want to see when he noticed the apples moving.”
+
+**Would I buy it?** **Yes, first.** I know what I’d try in my second match. Leave two trees standing across a shortcut. Wait for the keeper to start walking towards the other road. Finish both trees from my end. If the opponent can see them leaning, the bluff starts before a single soldier moves. The deal breaker is a woodcutter deciding on his own which tree to take next.

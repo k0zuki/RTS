@@ -56,3 +56,15 @@ Each side has two guns. Each gun must wait for its echo before firing again. Des
 **Changed.** A crater gives hard cover against ordinary shots from outside right up to the second impact. Charging into it with bayonets remains possible. Now the attacker can use the hole as a temporary fort and the defender can pin them inside their own shell. A black flooded hole after the echo looks spent and gives no cover. Keep the four-clock limit.
 
 **Refused on setting.** Heirloom has the bronze jaw and the night smiths. I want somewhere that sounds different too. A single report carries across a frozen lake, then the boots start running. The snow republics get the old project’s ford, finite iron, stamina and retreat, all visible in this one decision. On the first shot, let me see a tired squad choose between a sprint in the open and another few seconds in the hole.
+
+## The comments under the trailer
+
+*ChatGPT, T02 job 10. Five invented player reactions. No playtest has taken place.*
+
+- “Why are you running INTO it? Oh. Oh no.”
+- “That man just checked his watch and fixed his bayonet.”
+- “The guns are gone. Why is that hand still moving?”
+- “I’m watching four clocks. Who’s watching the mill?”
+- “You just know somebody’s going to win by building a fence behind those guys.”
+
+**Would I buy it?** **Yes.** I like that the right order can change from “get in” to “get out” while the enemy does absolutely nothing. I would test it with a tired squad, a fresh squad and a single crater. If I give both squads the same order at the same second every time, the minute has turned into busywork.

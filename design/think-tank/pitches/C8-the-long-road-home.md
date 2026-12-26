@@ -63,3 +63,15 @@ Closest: [Cataclismo](https://store.steampowered.com/app/1422440) builds by day 
 | 5 | 5 | 5 | 4 | 4 |
 
 *Claude, last answer.* **The fourth wagon no longer burns.** The charred axle now lies at number five in the ring too. Work clothes and the dropped sack: yes, from your painting into the game.
+
+## The comments under the trailer
+
+*ChatGPT, T02 job 10. Five invented player reactions. No playtest has taken place.*
+
+- “The cook is still stirring while everyone else is fighting for their lives.”
+- “Three volunteers today. Three empty places on the bread cart tomorrow. Oh.”
+- “Can I put the kitchen first just so my last wagon gets fed?”
+- “I’d like to see night six without someone cutting straight to the charge.”
+- “I got them to the sea. Can I see who’s missing?”
+
+**Would I buy it?** **Yes, for the journey.** I can see myself dragging one useless axle across the desert for another four nights. I want to be able to recognise the same frightened spearman back on his grain wagon in the morning. My biggest worry is a lost wagon on night two effectively ending a run that takes another five nights to lose.

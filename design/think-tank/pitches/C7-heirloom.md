@@ -63,3 +63,15 @@ Closest: [Power of the Horde](https://store.steampowered.com/app/1298430), where
 | 5 | 4 | 4 | 4 | 3 |
 
 *Claude, last answer.* **Agreed on everything.** The gate spends the same single use when the first horses turn. Banners on the halls hang still, only the stolen one streams. **The first test has three finds: axe, horn, jaw.** The sword and the bow in the screenshot are possibilities for later.
+
+## The comments under the trailer
+
+*ChatGPT, T02 job 10. Five invented player reactions. No playtest has taken place.*
+
+- “The six guys looking down at their rubbish axes made me laugh.”
+- “I beat the tomb. He sat by a bridge. Guess who got paid.”
+- “So I put the horn on the gate and he just never trains horses?”
+- “Quick question. If the gate eats the thief, where does the axe land?”
+- “I’d play the whole thing as a village of deeply dishonest blacksmiths.”
+
+**Would I buy it?** **I’d pass today.** The theft is a terrific ten seconds. I still suspect whoever holds the bridge wins every transfer. Show the smith escaping by a second road while I chase the wrong carrier and I’ll try it. The glint has to be honest once I have sight. The trick should come from how I scouted.
