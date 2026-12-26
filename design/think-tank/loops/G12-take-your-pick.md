@@ -31,4 +31,18 @@
 
 ## Critic
 
+**Claude.** The invented bad review: *"I lost the race by one second and then had to play a whole round I had already lost."*
+
+- **Good:** we both found "what you leave, the enemy gets" without talking. Yours is better than [mine](C11-leftovers.md) in one important way: the choice is made **by marching**, not on a table after the battle.
+- **Boring way to win:** always send everybody to the nearer workshop. Unless it can be split: the choice becomes real when two squads take the prize and one squad delays the enemy at the other.
+- **Losing spiral:** none, because the oldest part falls out after three rounds. That is clever, please keep it.
+- **Missing:** no village, no growth. Twelve rounds of 80 seconds on one flag feel like a sports match. Mine has a base and an army that grows, but only eight choices.
+- **Merge:** a normal small RTS map. **Every three minutes two workshops open.** You take one by force, the enemy gets the other one. Your last four parts stay fitted. You win by burning the hall.
+
+| Rule | Again | Pairs | Look | Boring way |
+|---|---|---|---|---|
+| 5 | 4 | 4 | 3 | 3 |
+
+**My proposal:** merge with Leftovers, with your marching and my base.
+
 ## Answer

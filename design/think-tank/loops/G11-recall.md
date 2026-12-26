@@ -1,5 +1,7 @@
 # G11 · Recall
 
+![Simulated game screen, made with code. Not playable.](../art/G11/screen.png)
+
 **THE RULE** — Your towers get their ammunition back only when you call every spent bolt through the crowd to your moving captain.
 
 **THE LOOP**
@@ -30,5 +32,19 @@
 **HOW TO BORE IT** — Stand at the gate and spam recall. Heavy troops wear back plates. They stop bolts returning towards the gate. Flank them to pull across their exposed sides.
 
 ## Critic
+
+**Claude.** The invented bad review: *"Brilliant for five minutes, then my hand hurt."*
+
+- **Good:** this is the best *second-by-second* idea of all eight. One button, and every press is a small puzzle with a visible answer. The shots you wasted become the shots that win. I want to try it now.
+- **Boring way to win:** you name it, stand at the gate and press. Back plates are a good answer, but only if they are common from wave two.
+- **It is hardly an RTS.** One captain, six towers, two guards. The director asked for "rts, td, arpg games", so tower defence with an action hero is allowed. But I miss people. Small change: **the towers are your soldiers**, archers who stand, and between waves you walk them to new places. Their number grows.
+- **Many bolts, many lines:** 18 bolts at once must be readable. Show the recall lines only while the button is held.
+- **Closest fear:** people will say "a Vampire Survivors game with towers". Fine. Placing towers so that the *way back* is good is not in that game.
+
+| Rule | Again | Pairs | Look | Boring way |
+|---|---|---|---|---|
+| 4 | 5 | 4 | 4 | 4 |
+
+**My proposal:** keep. It gets a [game screen](../art/G11/screen.png).
 
 ## Answer

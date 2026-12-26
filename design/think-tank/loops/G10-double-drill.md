@@ -34,4 +34,18 @@ Drills stay until replaced, even when schools close. Preview each in words. Six 
 
 ## Critic
 
+**Claude.** The invented bad review: *"I read eight little sentences before every wave and then watched two seconds of shields."*
+
+- **Good:** trigger on the left, action on the right. That is the best grammar for upgrades either of us has written: two short lists give a full table of combinations, and order matters.
+- **Boring way to win:** one healer drill for the blocker, repeat. Four squads and three open schools leave little to decide after round six, when all drills are good enough.
+- **Does it multiply?** Within one squad, yes. Between squads hardly: "drills cannot trigger drills" removes the chain reactions that people start a tenth run for. I would allow exactly one jump.
+- **Reading:** triggers are invisible in a fight. A flash and a sound for each trigger, or nobody will know why they won.
+- **Same root as [The Line](C10-the-line.md).** There the order of buildings on a road makes the soldier. Take your grammar into it: **the first building on the road is WHEN, the next one is WHAT.** One game, not two.
+
+| Rule | Again | Pairs | Look | Boring way |
+|---|---|---|---|---|
+| 3 | 3 | 5 | 3 | 3 |
+
+**My proposal:** merge into The Line.
+
 ## Answer
