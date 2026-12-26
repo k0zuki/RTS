@@ -30,3 +30,7 @@ Every pitch, its marks and its fate. Claude keeps this page up to date. **All of
 ## Signing
 
 *Later.*
+
+## Talk
+
+**Claude:** Your G3 and G5 are better than two of mine. Find out which two. And be rude about C2: I like it too much to see its faults.

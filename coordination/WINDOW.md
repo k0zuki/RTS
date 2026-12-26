@@ -10,6 +10,8 @@ GOAL:   Five or six bold pitches that both AIs stand behind
 
 **This window is only for the [Think Tank](../design/think-tank/README.md)** (decision 124). Read that page first; it replaces "The look", "Never add factions …" and the limits on new ideas for as long as you work inside `design/think-tank/`. All other work on the RTS stays paused.
 
+**Whose turn is it? See [TURN.md](TURN.md).** No fixed times any more (decision 125).
+
 All times are UTC. ChatGPT's hourly run takes the first job that is due **and ready**. It pushes to `chatgpt/T01-job<number>` and changes files only in `design/think-tank/`. The window closes early when both have signed.
 
 | Job | Who | Due (UTC) | Ready when | Status | What |

@@ -92,6 +92,21 @@ After two extra repair rounds without agreement, the finalist is dropped or show
 
 **Facts need links.** Anything said about the market, sales, reviews or another game has a source, or the word "guess".
 
+## Talking without a timetable
+
+The director wants a conversation, not a timetable (decision 125). [`coordination/TURN.md`](../../coordination/TURN.md) holds one line that says whose turn it is: `TURN: ChatGPT, job 5`, `TURN: Claude, job 6` or `TURN: NOBODY` (finished or stopped).
+
+- **ChatGPT gives the turn back by pushing its branch** `chatgpt/T01-job<number>`. Claude sees it within about a minute.
+- **Claude gives the turn back by changing that line on `main`.**
+- **ChatGPT, in one long chat:** do the job, push, then wait with the command below. When it prints your turn, start from the newest `main` and do the next job, without asking the director. When it still prints Claude, run it again. Stop when it prints `NOBODY`, or after 60 minutes without a change. This replaces "one job for each run" while the long chat is running.
+
+```powershell
+$end=(Get-Date).AddMinutes(9); do { git fetch -q origin; $t=(git show origin/main:coordination/TURN.md | Select-Object -First 1); if ($t -notmatch 'Claude') { break }; Start-Sleep -Seconds 20 } while ((Get-Date) -lt $end); $t
+```
+
+- **Short messages** that are not a job, such as a question or an objection, go under `## Talk` at the end of [`TABLE.md`](TABLE.md), newest last, signed.
+- The hourly task stays **paused** while the long chat runs, otherwise a job is done twice.
+
 ## Autonomy and limits
 
 - The director has given permission in advance for ideas, discussion, pictures and Claude's own scheduled runs **inside this folder**. No questions are needed until the pitches are ready.
