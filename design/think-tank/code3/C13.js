@@ -31,15 +31,15 @@ for(let s=0;s<40;s++)for(let x=0;x<20;x++){const y=s-x;if(y<0||y>19)continue;con
  const rd=road.has(x+','+y);top(x,y,z,rd?'#eadfbd':z==3?'#d9d2bf':(x+y)%2?cT:z==2?'#cfe4a6':'#bdd792');}
 // only the selected soldier shows his reach, and the group how far it can walk before the wave
 {const p=pr(15.6,13.4,1);g.beginPath();g.ellipse(p[0],p[1],250,125,0,0,7);g.fillStyle='#ffffff3a';g.fill();K('#ffffff',5);
-const w=[[15.4,5.6],[15.4,7.6],[15.2,9.0],[13.9,9.6]].map(q=>pr(q[0],q[1],h(q[0]|0,q[1]|0)));g.setLineDash([14,12]);ln(...w);K(YE,7);g.setLineDash([]);const e=w.at(-1);ci(e[0],e[1],13);F(YE);K(I,3)}
+const w=[[15.4,5.6],[15.4,7.6],[15.2,9.0],[13.9,9.6]].map(q=>pr(q[0],q[1],h(q[0]|0,q[1]|0)));g.setLineDash([14,12]);ln(...w);K(RD,7);g.setLineDash([]);const e=w.at(-1);ci(e[0],e[1],13);F(RD);K(I,3)}
 Object.values(items).flat().sort((a,b)=>a[0]-b[0]).forEach(i=>i[1]());
 // arrows
 for(const[a,b]of[[[12.6,8,2.8],[15.4,9.4,1.5]],[[13.7,8,2.8],[16.7,9.25,1.5]],[[13.5,10.6,2.8],[16.1,9.6,1.6]]]){const p=pr(...a),q=pr(...b),t=.62,x=p[0]+(q[0]-p[0])*t,y=p[1]+(q[1]-p[1])*t-14,an=Math.atan2(q[1]-p[1]+18,q[0]-p[0]);at(x,y,1,()=>{ln([-26,0],[6,0]);K(I,4);pg([4,-6],[16,0],[4,6]);F(I)},an)}
 // signs where waves come from
 const pan=(x,y,w,hh,c='#fff')=>{rc(x,y,w,hh,8);F(c);K(I,4)};const sign=(p,t,c)=>{pan(p[0],p[1],t.length*12+34,46,c);T(t,p[0]+17,p[1]+24,c=='#fff'||c==YE?I:'#fff',23)};
-sign([1510,640],'Wave 6 now',RD);sign([842,962],'Wave 6 now',RD);sign([1290,292],'Kill it: this road closes','#fff');sign([388,392],'Closed',cS);
-pan(24,22,330,64);T('Wave 6 / 12',46,55,I,28);T('Gold 85',228,55,I,24);
-pan(1500,22,396,64);T('Wave 7 in',1522,55,I,24);T('0:18',1872,55,RD,32,'right',900);
-sign([1216,420],'Home in 14 s',YE);sign([1030,820],'Reach','#fff');const bt=(x,k,a,b,c)=>{pan(x,940,300,112,c);rc(x+18,962,58,58,8);F(I);T(k,x+47,992,'#fff',30,'center',900);T(a,x+94,978,I,28,'left',900);T(b,x+94,1014,'#5a6672',19,'left',600)};
-bt(1270,'D','Dig in','3 x range, no walking',YE);bt(1590,'F','Get up','3 blocks = shockwave','#fff');
+sign([1500,640],'Its raiders',RD);sign([830,962],'Its raiders',RD);sign([1290,292],'Kill it: this road closes','#fff');sign([388,392],'Closed',cS);
+pan(24,22,220,64);T('Nests left: 2',46,55,I,26);
+pan(1370,22,526,64);T('Attack a nest and its raiders come out',1392,55,I,24);
+sign([1150,418],'They will run here',RD);sign([1030,820],'Reach','#fff');const bt=(x,k,a,b,c)=>{pan(x,940,300,112,c);rc(x+18,962,58,58,8);F(I);T(k,x+47,992,'#fff',30,'center',900);T(a,x+94,978,I,28,'left',900);T(b,x+94,1014,'#5a6672',19,'left',600)};
+bt(1270,'D','Dig in','Far reach, no walking',YE);bt(1590,'F','Get up','Blocks = shockwave','#fff');
 }

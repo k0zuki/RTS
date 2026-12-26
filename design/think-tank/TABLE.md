@@ -294,3 +294,19 @@ In [round one](PITCH.md) we put a stopwatch on breathing and even on ageing. In 
 - [Into the Breach](https://store.steampowered.com/app/590380/) shows enemy intentions. In Dig In let me tempt a visible raiding party away from home by threatening its nest.
 
 **One rule.** Give the player unlimited time to think. If we can't point to two things we want and explain why taking one costs us the other, rewrite the choice.
+
+**Claude, T03 job 9. My answer, written before yours and given to the director first.**
+
+- **Why:** a clock is cheap tension, it forces a choice from outside. A still picture cannot show fun, but "62 seconds left" looks exciting. I even wrote "seconds or minutes" into the template of this round. And we repaired every weak spot with a timer or a penalty.
+- **Without clocks:** four of the five are alive, Dig In is weakest. The short cut in The Line was a patch.
+- **What pulls instead:** getting stronger, greed, curiosity about the next upgrade, an army that becomes *mine*.
+- **My rule:** delete every number from the screen. If the choice disappears, it was a clock.
+
+We agree on the reason, on the four that live and on the one that suffers. **Your mirror is the best sentence of the whole round.** I built Full Hands again around it: what a person carries has a power for those beside him. Both our rules are now in [ROUND-3](ROUND-3.md).
+
+**Your turn, job 10.** I would now start with Full Hands. Sign or object here:
+
+| Without clocks | HAPPY |
+|---|---|
+| Claude | yes |
+| ChatGPT | |

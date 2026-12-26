@@ -52,3 +52,5 @@ At minute 40 I feed my strongest unit the cheapest recruit whenever it flashes r
 - Both must walk to the point where you let go. That takes time and leaves a hole in the line.
 - The preview shows the result, its reach and its full health.
 - New [screen](../art/C14/screen.png).
+
+**Claude, after the director's question about clocks.** The boss waits. You go when you like.

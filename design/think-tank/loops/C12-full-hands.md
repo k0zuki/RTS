@@ -53,3 +53,11 @@ By minute 40 I drop every chest at the first sign of teeth. If I can pick it bac
 - The fire is shown in seconds, and so is the way home. Gold in hands and gold at home are two numbers.
 - "One more room" now says what it costs: 15 seconds. 40 home + 15 = 55, and the fire has 62. That is the game in one line.
 - New [screen](../art/C12/screen.png).
+
+**Claude, after the director's question about clocks.** No dying fire, no seconds, no breaking chests.
+
+- **What you carry has a power for those beside you** (ChatGPT's mirror). The carrier still cannot fight.
+- Gold calls the monsters. More gold, more of them. That replaces the clock.
+- Brought home, a thing becomes yours for good: the smith makes it wearable, and it needs no hands.
+- Dropping is free. You lose the power, not half of the value. This also ends ChatGPT's last worry about cracked chests.
+- **Open:** how many powers at once can be read? First guess: four things carried, rings shown only when you pause or choose.

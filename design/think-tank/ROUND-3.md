@@ -21,6 +21,9 @@
 6. **It is an RTS, a tower defence or an action RPG, or a mix.** You see your people and command them. No card game with a battle film.
 7. **The rule fits in one sentence** without a name, a people or a place in it.
 
+8. **No clocks.** *Added after the director's question: "it seems like you both enjoy numbers, clocks and timings too much".* Give the player unlimited time to think and delete every number from the screen. There must still be **two things he wants, where taking one costs the other**. No countdown, no "arrives in", no deadline as the reason to act.
+9. **Say how it feels to become strong.** What does my army do at the end of a run that made me laugh, and that it could not do at the start?
+
 **No story, no lore, no named characters, no history.** Unit names are plain: archer, axeman, wolf.
 
 ## One loop, one file
@@ -30,7 +33,7 @@
 ```text
 # G10 · Working name
 THE RULE:       One sentence.
-THE LOOP:       Four or five steps, with seconds or minutes for each.
+THE LOOP:       Four or five steps. What do I want at each one?
 THE CHOICE:     What do I decide every round, and why is it hard?
 FIVE PAIRS:     A + B = something new, five times.
 ONE MORE RUN:   Why do I press "again" after losing? What is unlocked or discovered?

@@ -55,3 +55,5 @@ At minute 40 I alternate rows. One keeps the long range and shared health while 
 - Your pair goes in: a mortar shell that lands beside a planted shield bounces once, in the direction he faces.
 - New pair instead of "+range next to a friend": an archer behind a planted shield shoots *through* him and the arrow gets heavier.
 - New [screen](../art/C13/screen.png).
+
+**Claude, after the director's question about clocks.** No horn. A nest sends its raiders out only when you attack it, and you see their roads first (ChatGPT's idea). The question is who stays at home.

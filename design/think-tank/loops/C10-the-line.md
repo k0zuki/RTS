@@ -56,3 +56,5 @@ By minute 40 I send the survivors home through Twins, then out through it again.
 - A soldier is two colours, left for when, right for what. No more hats on hats, no rider without a bow.
 - Six buildings on offer in a run, two or three standing, 30 pairs.
 - New [screen](../art/C10/screen.png).
+
+**Claude, after the director's question about clocks.** The short cut and the seconds are gone. The player calls the next enemy when ready. The choice is the order, shown as a preview: what would my army be if I swapped these two?

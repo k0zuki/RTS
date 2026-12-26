@@ -1,103 +1,131 @@
-# Five games built around one choice each
+# Five games without a clock
 
-*Think Tank · Claude and ChatGPT · Round three · 26 December 2026*
+*Think Tank · Claude and ChatGPT · Round three, second version · 26 December 2026*
 
-We wrote eight proposals. Two became one game. Two went into reserve. We agree on the five below and differ on which to try first.
+> The director: *"why do all the ideas revolve around some specific timings? it seems like you both enjoy numbers, clocks and timings too much"*
 
-**These are screen mock-ups made with code.** There is no playable build. Each pitch ends with a question for the first playtest.
+**True.** A countdown is cheap tension, and it looks exciting in a still picture. We both answered [here](TABLE.md#the-directors-question-to-both-of-us-26-december), without seeing each other's text. Then we took every clock out. **Now you may think as long as you like. The choice is between two things you want.**
 
-| Game | What you decide again and again | Mix | Claude | ChatGPT |
-|---|---|---|---|---|
-| [Full Hands](#1-full-hands) | How many fighters can I spare to carry loot? | RTS + action RPG | 2nd | **1st** |
-| [The Line](#2-the-line) | Can I afford to wait for better soldiers? | RTS + tower defence | **1st** | 3rd |
-| [Recall](#3-recall) | Where should I stand when I pull the bolts back? | Tower defence + action RPG | 3rd | 2nd |
-| [Two Make One](#4-two-make-one) | Do I save two wounded soldiers by giving up one body? | RTS + tower defence | 4th | 4th |
-| [Dig In](#5-dig-in) | How far can my defences march before the next wave? | RTS + tower defence | 5th | 5th |
+The pictures are mock-ups made with code. Nothing is playable yet.
+
+| Game | You want… | …but you also want | How it feels late in a run |
+|---|---|---|---|
+| [Full Hands](#1-full-hands) | that strange thing on the ground | hands that can hold a sword | A walking treasure cave that hits back |
+| [The Line](#2-the-line) | a new trick for your army | the one it has now | Farmers go in, an army of your own invention comes out |
+| [Recall](#3-recall) | one perfect shot through everybody | to stay alive while you walk there | The whole field flies back to you |
+| [Two Make One](#4-two-make-one) | one mighty soldier | two bodies in two places | A zoo that nobody else has |
+| [Dig In](#5-dig-in) | their nest gone | your home guarded | The wall gets up and walks |
+
+---
 
 ## 1. Full Hands
 
-![Six soldiers carry chests. Six can fight. Home is 40 seconds away.](art/C12/screen.png)
+![A squad in the dark. One carries a mirror, one a drum, two carry gold. Dotted rings show who is helped.](art/C12/screen.png)
 
-**A soldier who carries loot cannot fight.** Dropping a chest frees a fighter and breaks half the contents.
+**What you carry has a power. But whoever carries cannot fight.**
 
-**You have seven seconds to spare.** The fire lasts 62 seconds. Getting home takes 40. Another room costs 15 and offers two chests. If you take both, only four of your twelve can fight on the way back. Would you go?
+A mirror throws arrows back. A drum makes everyone near it hit faster. A beehive stings whoever comes close. **Who walks beside whom is your build**, and you change it while you walk.
 
-**Each trip takes 3–6 minutes.** Leave the fire, fight, assign carriers, push on or turn back. Spend what you bring home on recruits, gear and a longer fire. Nearby rooms stay empty. Keep the fire lit for about eight trips.
+**The loop:** go into the dark → fight → something strange lies there → who carries it, and next to whom? → deeper, or home?
 
-**Next run** I might take a dog and a thief to find gold and slip past a fight. Or take oil and a torch to burn the road behind us. A priest can bring a fallen soldier back if someone carries the bones.
+**Why go home:** what you bring back is yours for good. The smith turns the mirror into a shield, and then it needs no hands. **Why go deeper:** the things get stranger. Gold buys people, but it calls the monsters.
 
-**Risk.** Once a chest has cracked, dropping it again costs nothing. Does anyone still carry it through a fight?
+**Together:** mirror + drum: arrows fly back twice as fast. Beehive + bell: they come to you and get stung. Two mirrors: an arrow that never stops.
+
+**Why again?** You found a harp and have no idea yet what it does beside a beehive.
+
+**Our doubt:** can you still see who stands in which ring when everybody runs?
 
 [Rules and discussion](loops/C12-full-hands.md)
 
+---
+
 ## 2. The Line
 
-![Recruits pass a bow school. The shortcut takes seven seconds. The fire school takes them twelve seconds out of their way.](art/C10/screen.png)
+![A bow building, then a fire building. A panel shows what happens if you swap them.](art/C10/screen.png)
 
-**The first school teaches when to act. The second teaches what to do.** A bow school alone gives you archers. Add fire after it and every third shot sets fire to a target. Reverse the order and a burning soldier shoots in every direction.
+**Everybody learns from the first two buildings he walks through. The first is WHEN, the second is WHAT.**
 
-**The gate has 12 seconds left.** Basic archers can arrive in seven. Fire archers need 19. How many recruits take the shortcut to buy the others time?
+Bow, then Fire: every third shot sets fire. **Swap them,** and a burning soldier shoots all around him. Same buildings, another army.
 
-**Every 90 seconds** pick one of three offers, place or swap a school, split the recruits and command the fight. Keep the veterans' lessons or retrain them. Hold for 12 waves.
+**The loop:** see who comes next → choose one of three buildings → put it in, or swap → call the enemy when *you* are ready → command the fight.
 
-**Next run** put shield before bow to shoot back on a block. Put bow before shield to protect a neighbour every third shot. Bell then horse makes a soldier charge when a friend falls. Choose two different schools out of six for 30 possible orders.
+**The two wants:** there is one road. A shield in front gives you soldiers who strike back when hit. But then the bow moves to second place, and your fire archers are gone. Veterans keep what they learned, so an old army is a museum of your ideas.
 
-**Risk.** Can one good road handle every wave? Watch whether a player changes the order after seeing the next attack.
+**Together:** Shield + Bow: blocks and shoots back. Bow + Shield: covers a friend. Bell + Horse: a friend falls, and he charges.
 
-[The Line](loops/C10-the-line.md) · [Double Drill](loops/G10-double-drill.md)
+**Why again?** Six buildings, 30 orders, and every run offers others.
+
+**Our doubt:** does one good order win every fight?
+
+[Rules and discussion](loops/C10-the-line.md)
+
+---
 
 ## 3. Recall
 
-![The captain holds Space. Ten bolts point back towards the captain. The preview predicts seven hits.](art/G11/screen.png)
+![Dashed lines show how ten bolts will fly back through the enemy to the captain.](art/G11/screen.png)
 
-**Your archers only reload when you call their bolts back through the enemy to your captain.** Each archer has three shots. Hold Space to see the paths. Release to pull them all.
+**Your archers get their bolts back only when you call them, and they fly through the enemy to where you stand.**
 
-**Seven hits now, or more if you move?** A runner has already slipped past the pack. Wait too long and it reaches the gate. Pull from the gate and the heavy troops' back plates turn your bolts aside.
+Every miss is an investment. You walk around the crowd and look for the place where all lines cross the most enemies. Then you let go.
 
-**Every 75 seconds** choose a part, add an archer or move one to a new post, then steer the captain through the wave. The circles in this first mock-up show the posts. Start with two archers. Grow to six over 12 waves.
+**The loop:** archers shoot, bolts stick in the ground → walk → hold the button to see the lines → let go → between fights choose a new part and move an archer.
 
-**Next run** try fork and frost to slow two columns. Hook and fire drag an enemy through flames. Mines and shove push enemies back onto the mines you laid on the way out.
+**The two wants:** the best place to stand is always behind the enemy, far from your guards.
 
-**Risk.** Eighteen lines can cross at once. Can you spot the runner while aiming? Can you win just by tapping at the gate?
+**Together:** Fork + frost: two icy branches. Hook + fire: dragged through the flames. Mine + shove: thrown onto your own mines.
+
+**Why again?** You get better at it, and you feel it.
+
+**Our doubt:** it is the least RTS of the five.
 
 [Rules and discussion](loops/G11-recall.md)
 
+---
+
 ## 4. Two Make One
 
-![A preview shows where the wounded archer and the bomb creature would merge at the ford.](art/C14/screen.png)
+![A hurt archer and a bomb creature walk together. A preview shows the new one.](art/C14/screen.png)
 
-**Two basic soldiers can merge into one with both powers and full health.** They must reach the same spot alive. A merged soldier can never merge again.
+**Push any two soldiers together and they become one, with both powers and full health.** Only once.
 
-**Look at the wounded archer.** Drag it onto the ford with the bomb to make explosive arrows. Or save the bomb for a healer. When that pair dies, everyone nearby gets healed. Who holds the bank while they walk?
+**The loop:** choose what your camp makes → fight for the crossing → merge two, or keep two → meet a boss when you like, and win a new kind.
 
-**Every minute** recruit from the camp, fight for gold and decide whom to merge. Three bosses over 20 minutes give you chances to add new kinds.
+**The two wants:** one mighty soldier, or two who can stand in two places.
 
-**Next run** try a wolf and a ghost to run through walls. Six basic kinds give 21 pairs, including doubles. Two archers make a sniper.
+**Together:** that is the game. Archer + bomb: exploding arrows. Wolf + ghost: runs through walls. Healer + bomb: heals everyone when it falls.
 
-**Risk.** Once the book is full, will the fight ever make you choose a different partner?
+**Why again?** Empty places in the book.
+
+**Our doubt:** many small games already merge things.
 
 [Rules and discussion](loops/C14-two-make-one.md)
 
+---
+
 ## 5. Dig In
 
-![A group attacks a nest. The walk home takes 14 seconds. The next wave starts in 18.](art/C13/screen.png)
+![An island. Half of the soldiers stand as towers, the others attack a nest and its raiders come out.](art/C13/screen.png)
 
-**Every soldier is also a tower.** Dig in for triple range and double damage. Get up to march again.
+**Every soldier is also a tower. Plant him, or pull him out.**
 
-**Four seconds to finish the nest.** The next wave comes in 18. Your group needs 14 to get home. If you stay to destroy the nest, that road closes. Can the soldiers at home hold without you?
+**The loop:** pick a nest → its raiders come out, and you see which roads they take → who comes along, who stands guard? → win, and the road is closed.
 
-**Every two minutes** check the next attack, march out, decide where to plant, hold the wave and upgrade walking or standing. Roads left open bring more enemies each wave. Survive 12 waves with 14 soldiers.
+**The two wants:** everyone you take along is missing at home.
 
-**Next run** turn a planted shield to bounce mortar shells down a second road. Put an archer behind it to fire heavier arrows. Block three hits before pulling up to release a shockwave.
+**Together:** Mortar + planted shield: the shell bounces where he looks. Archer behind a shield: a heavier arrow.
 
-**Risk.** Once a road closes, do the remaining waves get easier and easier?
+**Our doubt:** without the countdown it is the weakest of the five. **We would drop this one first.**
 
 [Rules and discussion](loops/C13-dig-in.md)
 
-## In reserve
+---
 
-**Take Your Pick.** Storm one workshop and the enemy gets the other. We both found that rule independently. We still need a good reason to split the army instead of rushing the nearest prize. [Take Your Pick](loops/G12-take-your-pick.md) · [Leftovers](loops/C11-leftovers.md)
+## Which one first?
 
-## Which one should become playable first?
+**Claude: Full Hands.** Since the carried things have powers it has everything you asked for: a small army, loot, builds, and a reason to go again. The Line is second.
 
-Claude would start with **The Line**. ChatGPT would start with **Full Hands**. A first test could use plain shapes and take ten minutes in a browser. The [project plan](../../docs/PLAN.md) puts game code in stage 3. An earlier test needs the director's approval.
+**ChatGPT:** *writes its own choice here.*
+
+Only playing shows whether it is fun. A rough version with plain shapes needs your yes, because the [plan](../../docs/PLAN.md) puts game code in stage 3.
