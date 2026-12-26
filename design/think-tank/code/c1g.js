@@ -39,13 +39,15 @@ const up=0,ri=Math.PI/2,le=-Math.PI/2,dn=Math.PI;
 // SOUNDING 5: the pumps are stopped. Everybody holds their breath
 sea([{x:1420,y:330,R:265}],9.2,4.4,.36);
 const cx=520,cy=560;
-pipe([cx,cy],[cx-250,cy-150],'#8E6626');pipe([cx,cy],[cx-255,cy+165],'#8E6626');pipe([cx,cy],[cx+20,cy-270],'#8E6626');pipe([cx,cy],[cx+255,cy+150],'#8E6626');pipe([cx,cy],[cx+10,cy+280],'#8E6626');
-S('garden',cx-265,cy-158,132,0,{a:.8});S('suits',cx-270,cy+175,140,0,{a:.8});S('pump',cx+275,cy+165,150,0,{a:.8});S('bell',cx+20,cy-300,128,-ri,{a:.8});S('cyl',cx-26,cy+300,84,0,{a:.8});S('cyl',cx+42,cy+318,84,0,{a:.8});
+function bend(a,b,k,c){let mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,dx=b[0]-a[0],dy=b[1]-a[1],p=new Path2D();p.moveTo(...a);p.bezierCurveTo(a[0]+dx*.1-dy*k,a[1]+dy*.1+dx*k,b[0]-dx*.1+dy*k*.6,b[1]-dy*.1-dx*k*.6,...b);stroke(p,BG,36);stroke(p,c,24);stroke(p,BG,15);g.lineCap='butt';g.setLineDash([9,34]);stroke(p,c,27);g.setLineDash([]);g.lineCap='round'}
+function rocks(x,y,s){seed(x|0);for(let k=0;k<4;k++){let q=[],X=x+rr(-44,44)*s,Y=y+rr(-24,24)*s,r=rr(20,38)*s;for(let j=0;j<8;j++){let a=j*.785+rr(-.2,.2);q.push([X+Math.cos(a)*r*rr(.8,1.15),Y+Math.sin(a)*r*.75*rr(.8,1.1)])}fill(P(q),'#0A1C22');stroke(P(q),'#3E766A',3);stroke(P([[X-r*.3,Y-r*.3],[X+r*.1,Y+r*.05],[X-r*.05,Y+r*.35]],false),'#28544C',2)}}
+function kelp(x,y,h,n=4){seed(x*3|0);for(let k=0;k<n;k++){let a=x+(k-(n-1)/2)*15,p=new Path2D(),t=rr(-26,26),H1=h*rr(.7,1.1);p.moveTo(a,y);p.bezierCurveTo(a-24,y-H1*.35,a+26+t,y-H1*.65,a+t,y-H1);stroke(p,'#28544C',7);stroke(p,'#4F8F80',2.4)}}
+rocks(330,420,1.2);rocks(392,720,1);rocks(690,520,.8);rocks(600,820,.9);kelp(150,520,120);kelp(880,1010,150);kelp(690,300,110,3);bend([cx,cy],[cx-250,cy-150],.34,'#8E6626');bend([cx,cy],[cx-255,cy+165],-.34,'#8E6626');bend([cx,cy],[cx+20,cy-270],.2,'#8E6626');bend([cx,cy],[cx+255,cy+150],.36,'#8E6626');bend([cx,cy],[cx+10,cy+280],-.22,'#8E6626');
+S('garden',cx-265,cy-158,132,0,{a:.8});S('suits',cx-270,cy+175,140,0,{a:.8});S('pump',cx+275,cy+165,150,0,{a:.34});S('bell',cx+20,cy-300,128,-ri,{a:.8});S('cyl',cx-26,cy+300,84,0,{a:.8});S('cyl',cx+42,cy+318,84,0,{a:.8});
 // the breath of the whole village, around the roof
 stroke(circ(cx,cy,152),'#12262B',20);{let p=new Path2D();p.arc(cx,cy,152,-ri,-ri+Math.PI*2*.27);stroke(p,WHT,20)}S('dome',cx,cy,250);
 // behind the glass: supper, nobody speaks
 {g.save();let r=47;g.clip(circ(cx,cy,r));fill(circ(cx,cy,r),'#6E4614');fill(circ(cx,cy+3,20),AM);for(let k=0;k<5;k++){let a=k*1.257-.3,x=cx+Math.cos(a)*32,y=cy+3+Math.sin(a)*32;fill(circ(x,y,11),BG);fill(circ(x,y,8.5),k%2?'#E8C9A0':'#B9773F');fill(circ(cx+Math.cos(a)*13,cy+3+Math.sin(a)*13,3.6),WHT)}g.restore();stroke(circ(cx,cy,r),BG,7);stroke(circ(cx,cy,r+2),AM,3)}
-{let x=cx+275,y=cy+165;stroke(P([[x-62,y+62],[x+62,y-62]],false),BG,19);stroke(P([[x-62,y+62],[x+62,y-62]],false),RE,11)}
 say('AIR',cx-172,cy-22,WHT,32,'right');say('0:48',cx-172,cy+26,WHT,50,'right');
 // your guards: standing still
 S('harpoon',770,430,104,ri*.72);S('boots',800,545,88,ri);S('harpoon',742,300,104,ri*.5);

@@ -39,17 +39,21 @@ const up=0,ri=Math.PI/2,le=-Math.PI/2,dn=Math.PI;
 // SOUNDING 6: the horn behind his house
 sea([{x:1290,y:520,R:300},{x:985,y:255,R:250,k:.24},{x:395,y:815,R:165}],3.1,7.7,.34);
 // his town, pumps running
-const cx=1290,cy=520;pipe([cx,cy],[cx+250,cy-160],RE);pipe([cx,cy],[cx+255,cy+150],RE);pipe([cx,cy],[cx+10,cy+260],RE);pipe([cx,cy],[cx-215,cy+155],RE);
-S('garden',cx+275,cy-170,132,0,{red:1});S('pump',cx+280,cy+165,150,0,{red:1});S('suits',cx+10,cy+290,128,0,{red:1});S('cyl',cx-240,cy+170,88,0,{red:1});S('dome',cx,cy,250,0,{red:1});ring(cx,cy,300,RE,6);
+const cx=1290,cy=520;function bend(a,b,k,c){let mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,dx=b[0]-a[0],dy=b[1]-a[1],p=new Path2D();p.moveTo(...a);p.bezierCurveTo(a[0]+dx*.1-dy*k,a[1]+dy*.1+dx*k,b[0]-dx*.1+dy*k*.6,b[1]-dy*.1-dx*k*.6,...b);stroke(p,BG,36);stroke(p,c,24);stroke(p,BG,15);g.lineCap='butt';g.setLineDash([9,34]);stroke(p,c,27);g.setLineDash([]);g.lineCap='round'}
+function rocks(x,y,s){seed(x|0);for(let k=0;k<4;k++){let q=[],X=x+rr(-44,44)*s,Y=y+rr(-24,24)*s,r=rr(20,38)*s;for(let j=0;j<8;j++){let a=j*.785+rr(-.2,.2);q.push([X+Math.cos(a)*r*rr(.8,1.15),Y+Math.sin(a)*r*.75*rr(.8,1.1)])}fill(P(q),'#0A1C22');stroke(P(q),'#3E766A',3);stroke(P([[X-r*.3,Y-r*.3],[X+r*.1,Y+r*.05],[X-r*.05,Y+r*.35]],false),'#28544C',2)}}
+function kelp(x,y,h,n=4){seed(x*3|0);for(let k=0;k<n;k++){let a=x+(k-(n-1)/2)*15,p=new Path2D(),t=rr(-26,26),H1=h*rr(.7,1.1);p.moveTo(a,y);p.bezierCurveTo(a-24,y-H1*.35,a+26+t,y-H1*.65,a+t,y-H1);stroke(p,'#28544C',7);stroke(p,'#4F8F80',2.4)}}
+ring(cx,cy,300,RE,6);for(let k=0;k<3;k++){let p=new Path2D();p.arc(985,255,150+k*50,-2.75,-.55);stroke(p,AM,9-k*2)}ring(985,255,250,AM,7);ring(395,815,165,AM,6);{let p=[[1230,985],[1160,1000],[1090,1008],[1020,1008],[950,1000],[880,985]];p.forEach((q,k)=>{g.globalAlpha=.85-k*.14;fill(circ(q[0],q[1],6-k*.6),AM)});g.globalAlpha=1}
+kelp(120,560,130);kelp(700,1000,140);kelp(1780,980,150);rocks(1420,420,.9);rocks(1430,660,.9);rocks(1180,700,.8);bend([cx,cy],[cx+250,cy-160],.34,RE);bend([cx,cy],[cx+255,cy+150],-.34,RE);bend([cx,cy],[cx+10,cy+260],.2,RE);bend([cx,cy],[cx-215,cy+155],.34,RE);
+S('garden',cx+275,cy-170,132,0,{red:1});S('pump',cx+280,cy+165,150,0,{red:1});S('suits',cx+10,cy+290,128,0,{red:1});S('cyl',cx-240,cy+170,88,0,{red:1});S('dome',cx,cy,250,0,{red:1});
 // the horn: louder than his pumps
-S('horn',985,255,128,-.5);for(let k=0;k<3;k++){let p=new Path2D();p.arc(985,255,150+k*50,-2.75,-.55);stroke(p,AM,9-k*2)}ring(985,255,250,AM,7);
+S('horn',985,255,128,-.5);
 S('boots',905,330,88,-.7);
 // what answers
-beast(spline([[640,190],[540,215],[430,150],[300,185],[170,130],[30,190],[-120,170]],44),88,MINT,5);dots([[790,185],[850,205],[1130,330],[1180,420]],MINT,6);
+beast(spline([[640,190],[540,215],[430,150],[300,185],[170,130],[30,190],[-120,170]],44),88,MINT,5);
 // his people run back too late
 S('eclaw',1120,410,118,-.9);S('efork',1190,330,114,-1);S('efork',1075,560,112,-.6);S('eclaw',1400,300,112,-1.2);S('efork',1290,300,110,-1.2);
 // yours leave on the other side with his air
-S('tank',1395,900,90,-2.3);S('harpoon',1500,935,104,-2.1);S('tank',1290,965,90,-2);dots([[1230,980],[1000,1030],[760,1000],[560,880]],AM,5);
+S('tank',1395,900,90,-2.3);S('harpoon',1500,935,104,-2.1);S('tank',1290,965,90,-2);
 // at home, one hammer covers it
-S('wreck',330,860,290,.2);S('hammer',455,770,104,-1.6);S('diver',300,730,74,2.7);ring(395,815,165,AM,6);S('decoy',760,700,82,.2);say('decoy: 12 s',760,775,AM,24,'center');
+S('wreck',330,860,290,.2);S('hammer',455,770,104,-1.6);S('diver',300,730,74,2.7);S('decoy',760,700,82,.2);say('decoy: 12 s',760,775,AM,24,'center');
 say('AIR 3:20',60,1036,WHT,38);say('PEOPLE 26     SUITS 9     TANKS 4',270,1036,AM,30);say('THE LOUDEST THING GETS EATEN',W-60,1036,MINT,32,'right');

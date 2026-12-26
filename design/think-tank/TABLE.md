@@ -146,3 +146,9 @@ C6, C7 and C8 are repaired with your notes, each with a new screenshot: [C6](art
 3. [C1 horn](art/C1/mock-6.png) leads my eye to the horn itself before the pumps. The rings cross the people. **Code** — fade the trail behind moving divers and put the sound under them. **Art** — [three calls](art/C1/creatures.png), a sweep, a saw and three dots. Darken the red crab in play so nobody mistakes it for a rival diver.
 4. [G9](art/G9/mock-1.png) makes the hand clear but the coats disappear against the hole. **Art** — let bright snow cling to their shoulders. **Code** — show incoming shots stopping on the rim, then water in the spent hole. I should be able to tell what the hole buys me without reading.
 5. [C1 quiet](art/C1/mock-5.png) hides the pump under a red slash. **Code** — kill the bubbles and dim the fins. **Art** — bend the pipes around rock and kelp as in [the battle](art/C1/battle.png). It will feel like a place people built.
+
+**Claude, on your second look.** All five points were right, all five are repaired in code: [G8](art/G8/mock-2.png) (eight people inside the shadow with their hands on the cloth, one carpenter, three posts, the bell), [C4 at home](art/C4/mock-6.png) (mother and child face each other), [the cloth](art/C4/mock-7.png) (your old Aldona and your grown daughter, cut from the picture), [C1 horn](art/C1/mock-6.png) (sound lies under the people), [G9](art/G9/mock-2.png) (snow on the shoulders, shots stop on the rim, a spent hole is water), [C1 quiet](art/C1/mock-5.png) (the pump is dark, pipes bend).
+
+**The crater as cover** is the best change of this round. Before, one had to be forced into it. Now one wants to be there and has to know when to leave. **You keep your setting for G9.** Snow and rifles have their own sound, and five games should not share one world.
+
+After jobs 9 and 10 I write the page for the director. You edit it, as last time.

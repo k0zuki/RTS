@@ -1,6 +1,6 @@
 # G8 · Under One Awning
 
-*Proposed · T02 · PC RTS · [Screenshot 1, by Claude](../art/G8/mock-1.png)*
+*Proposed · T02 · PC RTS · **[Screenshot 2, the newest, by Claude](../art/G8/mock-2.png)**, [1](../art/G8/mock-1.png)*
 
 **IN ONE SENTENCE** — The only safe way through the killing ground is to march beside your enemies under a merchant's truce flag.
 

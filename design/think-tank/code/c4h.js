@@ -1,3 +1,6 @@
+//img: /home/user/RTS/design/think-tank/art/C4/cut/young.png
+//img: /home/user/RTS/design/think-tank/art/C4/cut/elder.png
+//img: /home/user/RTS/design/think-tank/art/C4/cut/daughter.png
 //img: /home/user/RTS/design/think-tank/art/C4/cut/aldona.png
 //img: /home/user/RTS/design/think-tank/art/C4/cut/axe.png
 //img: /home/user/RTS/design/think-tank/art/C4/cut/archer.png
@@ -30,24 +33,33 @@ function sew(t,x,y,s,c=BL,al='center'){g.font=`bold ${s}px Georgia,serif`;g.text
 function panel(x,y,w,h,n,sh,done,live,o={}){rope([[x,y],[x+w,y],[x+w,y+h],[x,y+h],[x,y]],live?OC:done?BL:'#A08F68',live?9:4);if(!done){g.setLineDash([5,10]);stroke(P([[x+10,y+10],[x+w-10,y+10],[x+w-10,y+h-10],[x+10,y+h-10]]),'#A08F68',2);g.setLineDash([])}}
 function needle(x,y,rot,s,th){if(th)rope(th,OC,4);T(x,y,rot,s,()=>{let n=new Path2D();n.moveTo(0,-74);n.lineTo(-6,56);n.quadraticCurveTo(0,74,6,56);n.closePath();fill(n,'#F4F0E4');stroke(n,DK,3);fill(ell(0,54,2.2,9),DK)})}
 function river(x,y0,y1,n=7,dx=20){for(let k=0;k<n;k++){let a=[];for(let y=y0;y<=y1;y+=22)a.push([x+(k-(n-1)/2)*dx+Math.sin(y/42+k)*8,y]);rope(a,k%2?BL:LB,8)}}
-// THREADBARE 7: after the match. The whole war on one cloth, and it is yours
-fill(P([[0,0],[W,0],[W,H],[0,H]]),'#241A16');for(let i=0;i<70;i++){g.globalAlpha=.22;stroke(P([[0,i*16+rr(-4,4)],[W,i*16+rr(-4,4)]],false),i%2?'#3A2A21':'#17100D',rr(1,4))}g.globalAlpha=1;
-const X0=70,WW=W-140,HH=286,YY=[104,420,736];
-YY.forEach((y0,r)=>{g.save();g.shadowColor='rgba(0,0,0,.6)';g.shadowBlur=26;g.shadowOffsetY=10;fill(P([[X0,y0],[X0+WW,y0],[X0+WW,y0+HH],[X0,y0+HH]]),L);g.restore();linen(X0,y0,WW,HH);
- for(let x=X0+4;x<X0+WW;x+=13){stroke(P([[x,y0],[x+rr(-3,3),y0-rr(5,12)]],false),'#B9A77F',2);stroke(P([[x,y0+HH],[x+rr(-3,3),y0+HH+rr(5,12)]],false),'#B9A77F',2)}
- rope([[X0,y0+12],[X0+WW,y0+12]],RD,6);rope([[X0,y0+HH-12],[X0+WW,y0+HH-12]],RD,6)});
-const base=r=>YY[r]+HH-30,cap=(t,x,r,c=BL)=>sew(t,x,YY[r]+46,23,c);
-function snow(r,x0,x1){for(let k=0;k<(x1-x0)/9;k++){let x=rr(x0,x1),y=rr(YY[r]+60,base(r)-14);rope([[x-4,y],[x+4,y]],WT,3);rope([[x,y-4],[x,y+4]],WT,3)}rope([[x0,base(r)-1],[x1,base(r)-1]],WT,14)}
-[0,1,2].forEach(r=>road(ground(base(r),0,0,X0+8,X0+WW-8),11));const at=(n,x,r,h,o)=>S(n,x,base(r)+3,h,o);
-// one: Aldona
-cap('A HOUSE',220,0);at('hall',205,0,150);at('farmer',335,0,100);cap('A SMITHY',480,0);at('smithy',470,0,138);at('axe',590,0,100);
-river(870,YY[0]+70,base(0)+8,5,15);at('bridge',870,0,66);cap('ALDONA HOLDS THE BRIDGE',870,0,RD);at('aldona',775,0,140);S('rider',1010,base(0)-16,132,{flip:1,rot:.62});at('rider',1130,0,128,{flip:1});
-cap('SHE GOES HOME',1360,0);at('aldona',1430,0,128,{flip:1});at('child',1310,0,88);cap('AND TEACHES',1660,0);at('oak',1580,0,150);at('aldona',1690,0,126);at('child',1785,0,88,{flip:1});
-// two: the daughter
-cap('THE RIDERS COME BACK',250,1,RD);[150,265,380].forEach(x=>at('rider',x,1,128));cap('THE HALL BURNS',600,1,RD);at('hall',600,1,150);{seed(5);for(let k=0;k<9;k++){let x=530+k*18,y=base(1)-72-(k%3)*16,h=rr(34,72),f=q=>[[x-11,y],[x-7,y-h*.5],[x,y-h],[x+6,y-h*.55],[x+12,y]].map(p=>[p[0]+q,p[1]]);fill(P(f(0)),k%2?RD:OC);rope([...f(0),f(0)[0]],k%2?'#7E261C':'#E3B04E',4)}}
-at('shield',735,1,116);cap('HERE TWO OF US FELL',960,1);hole('shield',900,base(1)+2,132,0,4);hole('axe',1030,base(1)+2,120,0,6);cap('THE DAUGHTER KNOWS THE HOOK',1330,1,RD);at('child',1240,1,138);{let x=1296,y=base(1);rope([[x-10,y-8],[x+34,y-138]],BR,8);rope([[x+34,y-138],[x+44,y-162],[x+66,y-164],[x+74,y-144],[x+64,y-134]],LB,8)}S('rider',1440,base(1)-16,128,{flip:1,rot:.55});cap('THEY BUILD AGAIN',1690,1);at('hall',1640,1,142);at('tower',1785,1,176);
-// three: winter
-cap('WINTER',190,2);at('farm',190,2,138);at('hay',310,2,70);cap('WHO TEACHES NOW?',480,2);at('teacher',430,2,126);at('child',540,2,84,{flip:1});cap('THE LAST CAMP',800,2,RD);at('camp',800,2,168,{flip:1});at('archer',970,2,120,{flip:1});at('axe',680,2,112);
-snow(2,X0+10,1060);cap('SPRING',1190,2);at('oak',1190,2,168);cap('THREE PANELS FOR THE NEXT WAR',1570,2);
-[['aldona',1],['shield',0],['child',1]].forEach((q,i)=>{let x=1340+i*165,y=YY[2]+66;panel(x,y,146,176,0,0,1,i==0);if(i==1)hole(q[0],x+73,y+164,128,0,9);else S(q[0],x+73,y+166,i==2?112:142)});
-txt('THE CLOTH OF ALDONA’S FAMILY',X0,66,'#E9DDBF',38);txt('38 minutes · 76 years · lost and kept',W-X0,64,'#C9B27C',27,'right');
+// THREADBARE 6: three roads with crossings, and the whole village behind them
+linen(0,0,W,H);
+const Y=[425,680,930];river(1080,222,955,8,20);
+// crossings between the roads: people may change
+[[ [560,425],[700,500],[640,600],[800,680] ],[ [470,680],[640,740],[560,850],[760,930] ],[ [1240,680],[1400,620],[1330,490],[1490,425] ],[ [1310,930],[1480,860],[1400,750],[1560,680] ]].forEach(c=>road(curve(...c),16));
+Y.forEach((y,r)=>road(ground(y,r),r==1?20:15));
+const at=(n,x,r,h,o)=>S(n,x,gy(x,Y[r],r)+4,h,o);
+at('bridge',1085,0,82);at('bridge',1085,1,96);at('bridge',1085,2,82);
+// your valley
+at('oak',760,0,150);at('farm',130,0,160);at('smithy',330,0,160);at('hay',660,0,70);at('hall',215,1,235);at('farm',120,2,160);at('hay',262,2,86);at('hay',335,2,70);at('oak',610,2,140);at('tower',885,2,205);
+// people at work
+at('farmer',480,0,104);at('farmer',400,2,104);at('farmer',490,2,104,{flip:1});at('teacher',372,1,104);at('child',470,1,84);
+// the front
+at('shield',960,0,118);at('axe',870,0,112);
+hole('aldona',952,gy(952,Y[1],1)+3,122,0,3);at('archer',822,1,116);
+// Aldona walks home to her daughter
+at('aldona',650,1,132,{flip:1});{const e=curve([640,690],[600,722],[330,728],[228,694]);for(let k=0;k<e.length-1;k+=2)rope([e[k],e[k+1]],RD,6);}
+at('shield',985,2,118);
+// the others
+at('camp',1790,0,185);at('camp',1800,1,235);at('camp',1790,2,185);at('oak',1590,0,140,{flip:1});
+at('rider',1230,0,128,{flip:1});S('rider',1100,gy(1100,680,1)-86,132,{flip:1});at('rider',1290,1,136,{flip:1});at('rider',1440,1,136,{flip:1});at('rider',1600,1,136,{flip:1});at('rider',1260,2,128,{flip:1});at('rider',1640,2,128,{flip:1});
+S('rider',1378,566,112,{flip:1,rot:.62});
+hole('rider',1470,gy(1470,Y[2],2)+3,124,1,8);
+// the border: three generations, three tricks each
+rope([[0,14],[W,14]],RD,7);rope([[0,206],[W,206]],RD,7);
+const G=[['teacher',0,1],['farmer',0,1],['archer',0,1],['aldona',1,1],['shield',0,1],['axe',0,1],['child',0,0],[null,0,0],[null,0,0]];
+G.forEach((q,i)=>{let x=26+i*196+Math.floor(i/3)*56,y=30;panel(x,y,184,160,0,0,q[2],q[1]);if(q[0]){let p=i==6;S(q[0],x+(p?66:92),y+152,p?104:138,{a:1})}
+ if(i==6){let X=x+122,Yy=y+150;rope([[X,Yy],[X+22,Yy-70]],BR,7);g.setLineDash([4,9]);stroke(P([[X+24,Yy-76],[X+32,Yy-108],[X+48,Yy-114],[X+54,Yy-98]],false),'#6E5B3A',5);g.setLineDash([])}});
+needle(705,292,-.5,.6,curve([724,330],[800,420],[640,440],[668,556]));
+rope([[0,968],[W,968]],RD,7);rope([[0,1066],[W,1066]],RD,7);sew('ALDONA GOES HOME TO TEACH',60,1036,42,BL,'left');sew('YEAR 34     FAMILY 11     THE BRIDGE IS OPEN',W-60,1034,32,RD,'right');

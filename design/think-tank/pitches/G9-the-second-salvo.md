@@ -1,6 +1,6 @@
 # G9 · The Second Salvo
 
-*Proposed · T02 · PC RTS · [Screenshot 1, by Claude](../art/G9/mock-1.png)*
+*Proposed · T02 · PC RTS · **[Screenshot 2, the newest, by Claude](../art/G9/mock-2.png)**, [1](../art/G9/mock-1.png)*
 
 **IN ONE SENTENCE** — Every artillery shell falls twice, exactly a minute apart, even if you've already taken the hill.
 
