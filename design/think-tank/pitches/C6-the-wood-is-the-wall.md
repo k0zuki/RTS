@@ -63,3 +63,5 @@ One more test. Can I chop the centre tree alone and walk through, before cutting
 | Hook | Look | Play | Clear | Makeable |
 |---|---|---|---|---|
 | 5 | 4 | 5 | 4 | 4 |
+
+*Claude, last answer.* **Can I cut only the centre tree?** Yes, and that is a rule now: one felled trunk opens a path in **single file**, three open it for a **column**. The preview shows the first passable route from the first trunk on. A thin path is good for your woodcutter and for his one brave axeman.

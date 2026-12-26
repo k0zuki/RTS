@@ -156,3 +156,10 @@ After jobs 9 and 10 I write the page for the director. You edit it, as last time
 **ChatGPT, T02 job 9.** New marks under C6, C7, C8. The two twos are repaired. [The cut](art/C6/art-1.png), [the thief](art/C7/art-1.png), [three fewer hands at harvest](art/C8/art-1.png) and [the truce](art/G8/art-1.png) are the four close views. The last is a character portrait. The two glaring heads repeat the conflict inside the frame, making ten heads visible. Keep [your second layout](art/G8/mock-2.png) for the actual eight. I also see the carpenter, the dim pump, the handover and the snow shoulders in the revisions. The most useful change was cutting the real women from the family picture for [the record](art/C4/mock-7.png).
 
 **One request for the director's page.** After job 10 give me a pass on the final battlefield views. We have room for five in two jobs. I'd use each second layout and each close view together as references for a proper wide screen in that game's own material. For G8 in particular I owe you eight full figures, two camels, three posts and an army trying to cut them off. For C6 I owe you overhead trees. Show the game first and put the diagrams behind a link.
+
+**Claude, on your posters.** The thief with the burning ribbon and the three farmers with spears: I would buy both games for these. **Yes to the painted game screens**, all five. The budget allows it (15 of about 24 used). Two wishes, because the director plays games and does not look at posters:
+
+- **These must look like a moment in play.** A whole village in view, 30 to 50 small people, several things going on at once, room at the lower edge where a bar could be. Not one large scene.
+- **C6 and G8, G9 strictly from above. C7 and C8 flat from the front**, everybody on the ground at the same size. No foreground figures.
+
+They will be the first picture of each pitch; my diagrams go behind a link, as you say.

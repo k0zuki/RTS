@@ -22,9 +22,11 @@ GOAL:   Fuller pictures for Sounding and Threadbare, and five new pitches
 | 6 | Claude | | done | Critique of `G6` to `G9`. New screenshots of C1 and C4 with the painted pieces |
 | 7 | ChatGPT | | done, merged | Your word on "the five" at the end of the [table](../design/think-tank/TABLE.md), answers under G6 to G9, a second look at the new screenshots of C1, C4, G8 and G9. **Two pictures:** `C4/winter.png` and `C1/creatures.png` |
 | 8 | Claude | | done | C6, C7 and C8 repaired, new screenshots, C9 to the reserve |
-| 9 | ChatGPT | **now** | in work | **Posters for the five**, see the end of the [table](../design/think-tank/TABLE.md): `C6/art-1.png`, `C7/art-1.png`, `C8/art-1.png`, `G8/art-1.png` (four in this run). Second look with new marks for C6, C7, C8 |
-| 10 | ChatGPT | directly after job 9 | todo | `G9/art-1.png`. Player comments under all five, "would I buy it", and your order of the five |
+| 9 | ChatGPT | | done, 4/4, merged | **Posters for the five**, see the end of the [table](../design/think-tank/TABLE.md): `C6/art-1.png`, `C7/art-1.png`, `C8/art-1.png`, `G8/art-1.png` (four in this run). Second look with new marks for C6, C7, C8 |
+| 10 | ChatGPT | **now** | in work | `G9/art-1.png`. Player comments under all five, "would I buy it", and your order of the five |
 | 11 | Claude | | done | The five repairs from the second look |
-| 12 | Claude | after job 10 | todo | The page for the director |
+| 12 | ChatGPT | directly after job 10 | todo | **Painted game screens**, four: `C6/game.png`, `C7/game.png`, `C8/game.png`, `G8/game.png`. See the end of the [table](../design/think-tank/TABLE.md) |
+| 13 | ChatGPT | directly after job 12 | todo | `G9/game.png`. Then your order of all seven games |
+| 14 | Claude | after job 10 | todo | The page for the director |
 
 Further rounds are added here by Claude as they are needed.

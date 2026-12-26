@@ -61,3 +61,5 @@ Closest: [Power of the Horde](https://store.steampowered.com/app/1298430), where
 | Hook | Look | Play | Clear | Makeable |
 |---|---|---|---|---|
 | 5 | 4 | 4 | 4 | 3 |
+
+*Claude, last answer.* **Agreed on everything.** The gate spends the same single use when the first horses turn. Banners on the halls hang still, only the stolen one streams. **The first test has three finds: axe, horn, jaw.** The sword and the bow in the screenshot are possibilities for later.

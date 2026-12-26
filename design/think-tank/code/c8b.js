@@ -34,7 +34,7 @@ ring.filter(w=>w.y<639).forEach(w=>{wagon(w.x,w.y,w.k,1.08);num(w.i+1,w.x-66,w.y
 {for(let k=0;k<9;k++){let a=k*.7;fill(P([[960-26+k*6,640],[950+k*5,560+Math.abs(k-4)*13],[960-10+k*6,640]]),k%2?OR:RD)}stroke(P([[925,646],[995,632]],false),BR,11);stroke(P([[925,632],[995,646]],false),BR,11)}
 foot(860,668,TU,'cook');foot(1050,672,'#7D6BA8',0,-1);foot(800,630,OR,'sack');foot(1100,628,GR,0,-1);foot(905,720,RD,0,1);foot(1015,722,TU,0,-1);
 for(let q of[[720,680],[765,705],[1180,690]]){fill(ell(q[0],q[1]-16,25,15),WH);stroke(ell(q[0],q[1]-16,25,15),IN,4);fill(circ(q[0]+24,q[1]-22,8),IN);stroke(P([[q[0]-12,q[1]-3],[q[0]-12,q[1]+6]],false),IN,4);stroke(P([[q[0]+12,q[1]-3],[q[0]+12,q[1]+6]],false),IN,4)}
-ring.filter(w=>w.y>=639).forEach(w=>{wagon(w.x,w.y,w.k,1.14,w.i==3);num(w.i+1,w.x-68,w.y-92)});num(5,960,752,RD);
+ring.filter(w=>w.y>=639).forEach(w=>{wagon(w.x,w.y,w.k,1.14);num(w.i+1,w.x-68,w.y-92)});{const x=1075,y=822;fill(ell(x,y+8,62,11),'rgba(28,26,43,.3)');stroke(P([[x-44,y-14],[x+40,y-8]],false),IN,13);stroke(P([[x-44,y-14],[x+40,y-8]],false),'#5B4436',7);fill(circ(x-46,y-14,21),'#6E6A78');stroke(circ(x-46,y-14,21),IN,5);for(let k=0;k<4;k++){let t=k*.785;stroke(P([[x-46-Math.cos(t)*18,y-14-Math.sin(t)*18],[x-46+Math.cos(t)*18,y-14+Math.sin(t)*18]],false),IN,3)}for(let k=0;k<4;k++)stroke(circ(x+20+k*6,y-34-k*18,6+k*2.5),'#8D8A96',4)}num(5,960,752,RD);
 // the gap where the smith's wagon was lost yesterday: three spears hold it
 foot(905,836,RD,'spear',1,1.1);foot(960,844,RD,'spear',1,1.1);foot(1015,836,RD,'spear',-1,1.1);
 // night riders

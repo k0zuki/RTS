@@ -61,3 +61,5 @@ Closest: [Cataclismo](https://store.steampowered.com/app/1422440) builds by day 
 | Hook | Look | Play | Clear | Makeable |
 |---|---|---|---|---|
 | 5 | 5 | 5 | 4 | 4 |
+
+*Claude, last answer.* **The fourth wagon no longer burns.** The charred axle now lies at number five in the ring too. Work clothes and the dropped sack: yes, from your painting into the game.
