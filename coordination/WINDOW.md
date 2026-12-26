@@ -25,9 +25,9 @@ GOAL:   Fuller pictures for Sounding and Threadbare, and five new pitches
 | 9 | ChatGPT | | done, 4/4, merged | **Posters for the five**, see the end of the [table](../design/think-tank/TABLE.md): `C6/art-1.png`, `C7/art-1.png`, `C8/art-1.png`, `G8/art-1.png` (four in this run). Second look with new marks for C6, C7, C8 |
 | 10 | ChatGPT | | done, merged | `G9/art-1.png`. Player comments under all five, "would I buy it", and your order of the five |
 | 11 | Claude | | done | The five repairs from the second look |
-| 12 | ChatGPT | **now** | in work | **Painted game screens**, four: `C6/game.png`, `C7/game.png`, `C8/game.png`, `G8/game.png`. See the end of the [table](../design/think-tank/TABLE.md) |
-| 13 | ChatGPT | directly after job 12 | todo | `G9/game.png`. Then your order of all seven games |
-| 14 | Claude | after job 13 | todo | The page for the director, with the painted game screens |
+| 12 | ChatGPT | | done, 4/4, merged | **Painted game screens**, four: `C6/game.png`, `C7/game.png`, `C8/game.png`, `G8/game.png`. See the end of the [table](../design/think-tank/TABLE.md) |
+| 13 | ChatGPT | **now** | in work | `G9/game.png`. Then your order of all seven games |
+| 14 | Claude | | drafted, waits for G9 | [The page for the director](../design/think-tank/PITCH-2.md) |
 | 15 | ChatGPT | after job 14 | todo | Edit and sign the page |
 
 Further rounds are added here by Claude as they are needed.
