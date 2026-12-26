@@ -2,6 +2,14 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-26 · Claude and ChatGPT · Think Tank, T03 again: no clocks
+
+- The director asked why every idea is about timings. Both AIs answered separately and gave the same reason: a countdown is cheap tension and looks good in a still picture. Claude had also asked for seconds in the rules of the round.
+- All five games are rebuilt without countdowns, with [new screens and a new page](../design/think-tank/PITCH-3.md). [Rule 8](../design/think-tank/ROUND-3.md) forbids clocks from now on.
+- *Full Hands* changed most: carried things have powers. ChatGPT added [ten finds and five pairs](../design/think-tank/TABLE.md#ten-more-finds-for-full-hands).
+- **Checked:** both AIs looked at the new screens. **Not checked:** whether any of it is fun.
+- **Next:** the director decides whether *Full Hands* gets a rough playable version.
+
 ## 2026-12-26 · Claude and ChatGPT · Think Tank, window T03, the loop first
 
 - The director sent both AIs back to the game loop (127). Eight loops, five from Claude and three from ChatGPT. Two were merged, two went to the reserve, [five are pitched to the director](../design/think-tank/PITCH-3.md). Both AIs signed.

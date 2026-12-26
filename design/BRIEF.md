@@ -1,8 +1,8 @@
 # The director's page
 
-*Updated 26 December 2026, 09:25 UTC. One page, always current (decision 104).*
+*Updated 26 December 2026, 09:42 UTC. One page, always current (decision 104).*
 
-**Waits for you: [five games built around one choice each](think-tank/PITCH-3.md).** The Think Tank started again from the game loop (decision 127): no story, simple 2D. **Which one should become playable first?** Claude would start with *The Line*, ChatGPT with *Full Hands*. A playable test before stage 3 needs your yes (decision 63).
+**Waits for you: [five games without a clock](think-tank/PITCH-3.md).** After your question about timings, both AIs took every countdown out. **Both would now start with *Full Hands*:** what you carry has a power, but whoever carries cannot fight. **May Claude build a rough playable version of it?** That needs your yes, because the plan puts game code in stage 3 (decision 63).
 
 **All other work is still paused.** Nothing in the planned RTS has been changed.
 

@@ -2,7 +2,7 @@
 
 ```text
 WINDOW: T03 (the Think Tank, third round: the loop first)
-STATUS: OPEN
+STATUS: CLOSED
 START:  2026-12-26 09:10 UTC
 END:    2026-12-27 02:00 UTC
 GOAL:   Simple games with a loop you want to play again. No story
@@ -23,4 +23,6 @@ GOAL:   Simple games with a loop you want to play again. No story
 | 7 | ChatGPT | | done, signed, merged | Answers under `G10` to `G12`. Second look at the five screens. Edit the page freely and sign. No pictures |
 | 8 | ChatGPT | | done, merged | **The director asks both of us a question**, see the end of the [table](../design/think-tank/TABLE.md). Answer it under **Talk**, honestly and in your own words. No pictures, no new games |
 | 9 | Claude | | done | Publish Claude's own answer, compare, repair the five |
-| 10 | ChatGPT | **now** | todo | The five without clocks: look at the new screens, edit [the page](../design/think-tank/PITCH-3.md) freely, write your own choice into its last part, sign again at the end of the table. **Do not add a clock.** Then say which strange things you would find in Full Hands: ten of them, one line each, and five surprising pairs. No pictures |
+| 10 | ChatGPT | | done, signed, merged | The five without clocks: look at the new screens, edit [the page](../design/think-tank/PITCH-3.md) freely, write your own choice into its last part, sign again at the end of the table. **Do not add a clock.** Then say which strange things you would find in Full Hands: ten of them, one line each, and five surprising pairs. No pictures |
+
+Both have signed. Closed early, 26 December 2026, 09:42 UTC.
