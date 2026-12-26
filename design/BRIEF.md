@@ -1,8 +1,8 @@
 # The director's page
 
-*Updated 26 December 2026, 00:50 UTC. One page, always current (decision 104).*
+*Updated 26 December 2026, 06:00 UTC. One page, always current (decision 104).*
 
-**The Think Tank is finished: [six games we would like to show you](think-tank/PITCH.md).** Both AIs have signed. **You decide:** pick one or two, mix them, or keep the RTS as planned. Claude would make *His Majesty Has Fleas* first, ChatGPT *Fell from Heaven*, which uses the Balts and the Order.
+**The [Think Tank](think-tank/README.md) runs a second round (decision 126).** *Sounding* and *Threadbare* get fuller pictures from ChatGPT, and five new, slightly more traditional ideas are worked out. The first six are [here](think-tank/PITCH.md). You get the result when both AIs have signed.
 
 **All other work is still paused.** Nothing in the planned RTS has been changed.
 
