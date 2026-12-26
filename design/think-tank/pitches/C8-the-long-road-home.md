@@ -1,0 +1,25 @@
+# C8 · The Long Road Home
+
+*Claude, window T02, round 1. RTS, tower defence at night. [Screenshot 1](../art/C8/mock-1.png)*
+
+**IN ONE SENTENCE:** Your town stands on wheels: by day you choose its order on the road, and at night the same order closes into the ring that must hold until morning.
+
+**THE WORLD:** The Horde of our game after a lost war. Thirty-four people, eight wagons and seven days to the sea. No hall to return to: home is whatever still rolls.
+
+**THE FIRST TEN MINUTES:** Each wagon is a building: smithy, kitchen, healer, tents, tower. By day the column crawls along the road while riders fetch grain, iron and people from places left and right of it. Do not go too far, the column does not wait. At dusk the wagons **drive into a circle in the order in which they marched**. The tower at the end now stands beside the kitchen. Then the riders come. On the third night the smithy burns. In the morning there is a gap, and tonight three spears must stand where the smithy was.
+
+**ONLY HERE:** In tower defence you place towers on a map. Here **the queue is the map**: neighbours help each other (kitchen beside tents heals, smithy beside a tower makes fire arrows), and everything has two sides, because what protects well at night travels badly by day.
+
+Closest: [Cataclismo](https://store.steampowered.com/app/1422440) builds by day and defends at night, in one place. [Circle the Wagons](https://store.steampowered.com/app/2669270) is announced as tower defence and shooter with a cowboy camp. Its page shows no travelling town, as far as I could find.
+
+**BORROWED FROM:** Tower defence, and FTL's long flight with a wounded home. **From our project:** the Horde with its tent on wheels, herds, raiding for a living, workers in plain sight.
+
+**THE LOOK:** A Persian miniature in a gold frame: lapis sky, pink hills, flowers in the sand, everyone from the side. `#1F3F8F` `#D9A441` `#F2E3BF` `#E9A79A` `#BE2F2B` `#3FA7A3` `#2F5D4A` ink `#1C1A2B`. **Made by:** wagons from parts: one chassis, twelve loads.
+
+**KEEPS / BREAKS:** All four threads; leaving home becomes taking it along. Breaks one main hall (62), building freely, and the match against an equal opponent: this is a journey for one player.
+
+**WHY IT MIGHT FAIL:** Only the nights count and the days become a loading screen. And it is the least traditional of my four.
+
+## Critic
+
+## Answer

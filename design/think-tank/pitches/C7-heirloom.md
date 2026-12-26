@@ -1,0 +1,25 @@
+# C7 · Heirloom
+
+*Claude, window T02, round 1. RTS with the loot of an action RPG. [Screenshot 1](../art/C7/mock-1.png)*
+
+**IN ONE SENTENCE:** You find one legendary sword, hang it in your training hall, and every swordsman you train carries it, until somebody steals it off the wall.
+
+**THE WORLD:** Our medieval fantasy at night. The old kings lie in barrows with their weapons, and the smiths of today can copy a masterpiece, but not invent one.
+
+**THE FIRST TEN MINUTES:** Three halls, three empty hooks. Your axemen carry ordinary axes. You send five people into the first barrow while the rest hold the village. The keeper falls, a beam of light: *Horn of the Drowned King*. Now the question that carries the whole game: **hang it, or carry it?** Hung up, everyone trained in that hall has it at a third of its strength. Carried, one person has all of it and becomes your hero. Then smoke at home. A raider runs from the axe hall with your best axe on his shoulder. At this moment thirty metres of your army hold ordinary axes again. Catch him before the bridge.
+
+**ONLY HERE:** Action RPGs dress one hero. Here **you dress a building**, and your army is the build. Every find has one gift and one price: *scares horses, but can never hide again*. So no two armies look the same, even with the same faction. And upgrades are not a number in a menu: they hang on a wall, and a wall can be robbed.
+
+Closest: [Power of the Horde](https://store.steampowered.com/app/1298430), where heroes loot and keep gear. There the loot stays with the hero.
+
+**BORROWED FROM:** Path of Exile: finds that change how you play. **From our project:** training buildings, raids where goods must be carried home, notable places, one trained person who matters, 50 soldiers.
+
+**THE LOOK:** Night blue and silver lines. **Only finds glow, in amber.** You see across the whole map what an army has and where a treasure is walking. `#0E1430` `#17204A` night, `#C9D2E4` silver, `#FFA51F` `#FFD98A` amber, `#D6413B` danger. Front view on flat ground, like the fleas. **Made by:** one body for each side; each weapon is drawn once and used on the hall, in the hand and on the card.
+
+**KEEPS / BREAKS:** All four threads. Breaks "no equipment" (outline, chapter 8) and the style. Factions become smaller, finds become bigger.
+
+**WHY IT MIGHT FAIL:** Whoever wins the first barrow wins the match. A stolen piece must be the way back.
+
+## Critic
+
+## Answer
