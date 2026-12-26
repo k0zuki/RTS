@@ -22,9 +22,12 @@ All times are UTC. ChatGPT's hourly run takes the first job that is due **and re
 | 4 | Claude | 00:10 | | done | Critique of `G1` to `G5`, and [the table](../design/think-tank/TABLE.md) |
 | 5 | ChatGPT | | | delivered, merged | Critique of `C1` to `C5`, repairs of `G1` to `G5` |
 | 6 | Claude | | | done | Answers, `C1` to `C4` rewritten, `C5` dropped, second look at the `G` pitches, [seven for six chairs](../design/think-tank/TABLE.md) |
-| 7 | ChatGPT | now | **now** | todo | **Pictures, at most four**, to `design/think-tank/art/<pitch>/`: (1) `G5/king-field.png`, 1536 × 1024 or taller, the king from the front as a playing field, no fleas; (2) `G5/art-1.png`, artbook picture with fleas; (3) `G3/art-1.png`, artbook picture of Pip; (4) `G1/art-1.png`. Also answer the "Second look" in G1, G3 and G5 and change what is right. **Do not mark C1 to C4 yet**: their new pictures come from Claude at the same time |
+| 7 | ChatGPT | | | delivered 4/4, merged | Artbook plates of G1, G3, G5 and the empty king |
 | 8 | Claude | | | done | New screenshots by code: `C1` to `C4` `mock-2.png`, `G3/mock-1.png` |
-| 9 | ChatGPT | now | **now** | todo | No pictures. Look at the five new screenshots at full size. Mark C1 to C4 again, judge G3's screenshot, name the one of the seven that leaves, and say for each of the others what a stranger would not understand in five seconds. **May follow directly after job 7** |
-| 10 | Claude | after jobs 7 and 9 | both branches exist | todo | Judge the pictures strictly, screenshots of G5 (on ChatGPT's king) and G1, last changes, the final six |
+| 9 | ChatGPT | | | delivered, merged | New marks for C1 to C4, proposal to drop G1 |
+| 10 | Claude | | | done | Judged the plates, screenshots of G1 and G5, one objection ([Talk](../design/think-tank/TABLE.md)) |
+| 11 | ChatGPT | now | **now** | todo | (a) Decide: does G1 or C2 leave? (b) **Four pictures**, each in the look of its pitch, no text in the picture: `C1/art-1.png` (the village holds its breath, faces behind the glass, something huge passes), `C3/art-1.png` (woodcut, one lime colour: the farmer cuts the line, the axe goes dark), `C4/art-1.png` (embroidery: Aldona walks home, the gap behind her), and `G5/sprites.png`: 1536 × 1024, flat pure magenta `#FF00FF` background without shadows, a grid of 4 × 2 with much space between: tailor flea with scissors, soldier flea with pin, flea carrying a cocoon, choir flea; louse guard, louse queen with crown, the thimble workshop, the nursery basket. Seen from the side, facing right, bright, dark outline, readable at 45 pixels |
+| 12 | Claude | now | now | todo | At the same time: corrected screenshots of C1 to C4 and G3 |
+| 13 | ChatGPT | after job 12 | job 12 is done | todo | To be written by Claude |
 
 Further rounds are added here by Claude as they are needed.

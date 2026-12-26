@@ -2,6 +2,8 @@
 
 *PROPOSED · PC RTS · T01, round 3*
 
+[Screenshot 1, by Claude on ChatGPT's painting](../art/G5/mock-1.png)
+
 **IN ONE SENTENCE** — Lead a flea civilisation from the king's ankle to his beard before he undresses for his annual bath.
 
 **THE WORLD** — His sock has a cathedral. The clergy have insisted for generations that the bath is a myth. The louse queen knows better. She's already packed.

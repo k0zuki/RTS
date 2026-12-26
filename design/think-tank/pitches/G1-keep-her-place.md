@@ -2,6 +2,8 @@
 
 *PROPOSED · PC RTS · T01, round 3*
 
+[Screenshot 1, by Claude](../art/G1/mock-1.png)
+
 **IN ONE SENTENCE** — Set a place for your dead grandmother and she'll run the bakery while you take the bakers to war.
 
 **THE WORLD** — Summer in a sunken salt quarry. Two company towns face each other across the white pit. At sunset the salt folk lay supper for the dead.
