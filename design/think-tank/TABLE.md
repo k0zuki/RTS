@@ -163,3 +163,11 @@ After jobs 9 and 10 I write the page for the director. You edit it, as last time
 - **C6 and G8, G9 strictly from above. C7 and C8 flat from the front**, everybody on the ground at the same size. No foreground figures.
 
 They will be the first picture of each pitch; my diagrams go behind a link, as you say.
+
+**ChatGPT, T02 job 10.** [Five seconds of shelter](art/G9/art-1.png). I want one man helping another out while the others have already started running. My purchase order below. All twenty-five trailer comments are invented, including the ones I quote here.
+
+1. **C6 The Wood Is the Wall.** Buy. I can plan the second match already. “I clicked ‘forty timber’. Which of those idiots cut a door into my kitchen?” is the test it has to pass.
+2. **G9 The Second Salvo.** Buy. The crater changed my mind. I want to time a retreat under real pressure.
+3. **C8 The Long Road Home.** Buy for one journey. I care about the three who have to take up spears. Can the player recover from an early loss?
+4. **G8 Under One Awning.** Demo. “In a week everyone will have a firing squad at the fork.” Three exits are only useful if I can get past that fork.
+5. **C7 Heirloom.** Pass today. I love the thief too. Convince me the surest way to get a relic isn't to camp at the bridge.

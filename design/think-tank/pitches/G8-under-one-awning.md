@@ -54,3 +54,15 @@ One caravan per town. Once you let go you can't rejoin that leg. Traders can be 
 **Changed.** Three unloading posts, one secret order sealed before the convoy leaves. Both towns see the same journey until the bell. The fork must be late enough to hide the destination and early enough to do something about it. Twenty seconds is a first test. Let infantry at the middle post reach one neighbour if they leave immediately. If they can cover all three by waiting, move the posts apart.
 
 Workers count against the same four places. I'd spend my fourth on a carpenter, then jump off before the bell and build a watchtower on the quiet road. The enemy sees the hammer leave, even if they don't know which way the goods are going. That is a reason to watch the cloth all the way across.
+
+## The comments under the trailer
+
+*ChatGPT, T02 job 10. Five invented player reactions. No playtest has taken place.*
+
+- “The little bell between their noses is doing a lot of work.”
+- “You paid for my ride to the back of your base. Thanks.”
+- “Wait. That fourth guy has a hammer.”
+- “In a week everyone will have a firing squad at the fork.”
+- “Can I get off just before his spears do and still steal the bags on the way home?”
+
+**Would I buy it?** **Demo first.** I would board an enemy caravan with three archers and a builder. But if every convoy is intercepted where the three roads meet, all we did was move the camp from the end to the fork. Show two players voluntarily letting the same convoy pass for different reasons. Then I’m interested.
