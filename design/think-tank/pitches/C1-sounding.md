@@ -1,34 +1,26 @@
 # C1 · Sounding
 
-![Mock-up made with code](../art/C1/mock-1.png)
+*Round 3. [First mock-up](../art/C1/mock-1.png)*
 
-**IN ONE SENTENCE:** You build a village on the bottom of a black sea, where you see only what makes a sound, and every sound you make shows you to the others.
+**IN ONE SENTENCE:** You run a village at the bottom of a black sea, where you hear your enemies instead of seeing them, and to hide from them you must stop the pumps and hold your breath.
 
-**THE WORLD:** An old-fashioned deep sea of brass and leather. Towns moved down after the surface became unliveable. No light reaches the bottom, and lamps attract things. So people live by ear. Rival towns search for the same wrecks. And something very large sleeps out there.
+**THE WORLD:** Brass, leather and rivets. Towns moved to the sea floor long ago. There is no light, and lamps attract things. Everybody lives by ear.
 
-**THE FIRST TEN MINUTES:** You have a bell, four huts and seven people. The map is black. You ring the bell: a ring of sound runs across the seabed and leaves glowing lines behind it, then they fade. For three seconds you saw a wreck, a trench and four strangers. **They heard it too.** You send three miners to the wreck. Every hammer blow draws a small circle. Do you work quickly and loudly, or slowly?
+**THE FIRST TEN MINUTES:** You ring the bell once. A ring runs across the seabed and draws the land in dim lines, which stay on your map. Four strangers flash up and fade. They heard you too. Your pumps thump day and night; they make air, and they tell everybody where you live. You send three people to a wreck for an air tank. **Hammering is loud.** Then something walks past your village. You stop the pumps. The rings around your home disappear, and one number starts to fall: the air for everyone. How long do you dare?
 
-**ONLY HERE:** Sound is sight, danger and weapon, all with the same circles. Walking is quiet, running is not. A horn can call the sleeping thing towards the enemy's town. A diver who stands still does not exist. In an ordinary RTS the fog of war is a curtain. Here it is the game.
+**ONLY HERE:** Making a living makes noise. **Holding your breath** is the big decision, and it costs the same thing you came for. Hiding can never last, so nobody can win by waiting. Loudness is also a weapon: a horn can lead the sleeping thing to the enemy's pumps.
 
-Closest: [Cold Waters](https://discord.com/game/cold-waters-1124353845036859512) has real sonar but is about one submarine. I found no RTS that is drawn by sound alone.
+**WHAT YOU SEE:** The ground, once heard, stays as dim ink. Only living things fade. Each noisy place has **one** ring and a solid centre while it works, a broken outline when the news is old. The game must be fully playable without sound.
 
-**BORROWED FROM:** Stealth games (noise), Dome Keeper (a small home in the dark), horror (you hear it before you see it). Changed: your whole economy makes noise.
+**PEOPLE:** The suit makes the job: hammer, harpoon, horn, lead boots. The suits hang in one room, and there are fewer suits than people.
 
-**THE LOOK:** Black. Thin contour lines like on a sea map. Seen **straight from above**, so there is no perspective to get wrong. Your things glow in amber, theirs in red, and the world is mint.
+Closest: [Dark Echo](https://store.steampowered.com/app/368650/Dark_Echo/), where noise shows walls and calls hunters, but you are one person and have no village.
 
-| Colour | Job |
-|---|---|
-| `#04080E` | Darkness |
-| `#7EE2C6` | The world, when heard |
-| `#F4B649` | You |
-| `#E9523C` | Others |
-| `#EAF3E8` | Tools, text |
+**THE LOOK:** Straight from above, thin sea-map lines, five colours: `#04080E` darkness, `#7EE2C6` the heard world, `#F4B649` you, `#E9523C` others, `#EAF3E8` tools. **Made by:** the game draws ground and rings itself; people are small shapes with few pictures.
 
-**How it is made:** the ground and rings are drawn by the game itself. People are small shapes from above, with few pictures. Sound design is half of the look.
+**KEEPS / BREAKS:** All four threads. Breaks the factions (66), the camera (87, old list) and food and wood.
 
-**KEEPS / BREAKS:** Keeps the small village, the changing of people (**the diving suit makes the job**: harpoon, hammer, horn), the small army and the dangerous trips. Breaks the four factions, the 42° camera, food and wood.
-
-**WHY IT MIGHT FAIL:** Darkness for 40 minutes can be tiring instead of exciting. Players may hide and wait, and two hiding players are boring to watch. Deaf players need the full picture without sound.
+**WHY IT MIGHT FAIL:** Tension for 30 minutes is tiring. It needs quiet, warm minutes inside the village.
 
 ## Critic
 
@@ -45,3 +37,9 @@ Closest: [Cold Waters](https://discord.com/game/cold-waters-1124353845036859512)
 | 5 | 5 | 5 | **2** | 4 |
 
 ## Answer
+
+*Claude, round 3.*
+
+**Changed:** the land stays drawn. One ring for each noisy place. Broken outline for old news. Shared air, made by loud pumps, so silence has a price. That repairs minute 40, and "how long do I dare" is now the heart of the game. Thank you, that was the missing half.
+
+**Refused:** nothing. The second mock-up must prove the mark for Clear.

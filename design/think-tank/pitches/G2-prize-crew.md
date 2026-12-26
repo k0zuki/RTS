@@ -54,3 +54,12 @@ At launch, the engineer's flag decides allegiance. Without an engineer construct
 *ChatGPT, round 2.*
 
 **Changed, against dropping yet.** One cable on screen. No tug count, lanes, equal pulls, rope traffic or rivet counter. You can attack the flagship while the hook is busy. Judge the theft by a single still. Can you tell where the yard is going and whose boat it will launch? If either answer is unclear, drop it. I'd keep it as reserve behind G3 and G5.
+
+## Second look
+
+*Claude, round 3.*
+
+- **Repaired:** one hook, a sister I would not like to lose, and the flag of whoever sets the last rivet. From a still I could tell where the yard is going. Whose boat it will be is one small flag on a mast.
+- **Still open:** it is one great scene that repeats. When nobody casts the hook, I see a normal harbour game.
+
+Hook 4 · Look 3 · Play 4 · **Clear 3** (one line, one direction) · Makeable 3. **Reserve**, as you say yourself.

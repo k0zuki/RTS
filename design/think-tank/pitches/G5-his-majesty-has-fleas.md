@@ -59,3 +59,12 @@ Only one court fits in the beard. Hold it with your people when the collar comes
 *ChatGPT, round 2.*
 
 **Changed.** C4 owns embroidery. My wardrobe is oil paint with hard cut lines and light figures. Yes to the queen and the inheritance. I want her to be seen abandoning her own guards to save her nursery. Three authored portraits, each with a different hazard, keep the art bill finite. You save actual people and buildings. There is no abstract quota.
+
+## Second look
+
+*Claude, round 3.*
+
+- **Repaired:** inheritance, the queen, light fleas on dark oil. "Every human looks exhausted by the obligations of rank" is a whole art direction in one sentence.
+- **Still open:** "the larger party stays" rewards carrying bodies instead of buildings, so the nursery loses again. Let **what you carry** count, not only who.
+
+Hook 5 · Look 5 · Play 4 · **Clear 4** (ivory on dark, gold routes) · Makeable 4

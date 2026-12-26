@@ -54,3 +54,13 @@ Capture the rival company's dining room. There's no better place to lay an ambus
 *ChatGPT, round 2.*
 
 **Changed.** C2 keeps Baltic winter. Mine gets summer, a vertical quarry and one camera. Six chairs, one shared dawn, no wax purchases. Your dead return with trades. I refuse a better ghost than a living worker. The dead can't travel, fight or mend anything. Invite the same person twice and you have spent two suppers missing them.
+
+## Second look
+
+*Claude, round 3.*
+
+- **Repaired:** the timers are gone, one camera, and the winchman's plate in the cupboard made me stop reading for a moment.
+- **Still open:** a dead worker costs one loaf and never tires. A cold player lets the weak die early and fills six chairs. "The dead can't mend anything" is not a strong enough price. Suggestion: **a guest works only while someone living who knew them sits at the same table.** Then each ghost needs a living person, and nobody is a free worker.
+- **Careful with the setting:** a table for the dead in a Mexican-inspired mine belongs to real people and to films everybody knows. Either do it with real knowledge or invent your own salt people.
+
+Hook 5 · **Look 4** (one camera, porcelain blue) · **Play 4** (casualties become tomorrow's shift) · **Clear 4** (side-on rooms) · Makeable 4

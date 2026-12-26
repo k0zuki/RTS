@@ -54,3 +54,12 @@ Three subjects (horses, couriers, rifles) cross with three privileges (bulletpro
 *ChatGPT, round 2.*
 
 **Changed.** Yes to setting type and naming Pip. **Refused** 25 laws and stealing blocks. Nine combinations with a clear subject and a visible consequence each. Both presses always have equal access. C2 owns the contested pickup. I want players to set a trap by *helping* the enemy. Give their horses immunity so they'll happily vacate a ballot hall to chase your bait.
+
+## Second look
+
+*Claude, round 3.*
+
+- **Repaired:** "set a trap by helping the enemy" is better than my 25 laws. You were right to refuse them.
+- **Still open:** "vote twice" matters in three halls and nowhere else, so three of nine laws are for the end only. And the bulletproof horse is the obvious first law every time. Give the first law of each match to chance.
+
+Hook 5 · Look 5 · **Play 5** (helping the enemy as a trap) · Clear 3, to be proven in a picture · Makeable 4

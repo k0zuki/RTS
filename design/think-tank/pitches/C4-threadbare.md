@@ -1,32 +1,22 @@
 # C4 · Threadbare
 
-![Mock-up made with code](../art/C4/mock-1.png)
+*Round 3. [First mock-up](../art/C4/mock-1.png)*
 
-**IN ONE SENTENCE:** You lead one family through a hundred years of war on an embroidered cloth, where people grow old while you play and every deed is stitched into the border for ever.
+**IN ONE SENTENCE:** You lead one family through three generations of war on an embroidered cloth, and every fighter must choose between staying at the front and coming home to teach.
 
-**THE WORLD:** A long tapestry like the one of Bayeux. You are the one who holds the needle. The people do not know that they are made of wool, but they do know that nobody lives for ever.
+**THE WORLD:** A long tapestry like the one of Bayeux, and you hold the needle. The people do not know that they are made of wool. They do know that nobody lives for ever.
 
-**THE FIRST TEN MINUTES:** A year passes in about 30 seconds. Aldona is a child, then she carries wood, then you send her to the smith and she becomes a spearwoman. In minute eight she kills a knight. **The lower border embroiders it.** In minute fifteen she is old. She cannot fight, but the children who grow up beside her learn it faster.
+**THE FIRST TEN MINUTES:** Aldona is 18 and holds the bridge alone with a trick of her own: she hooks a rider from his horse. **Her panel appears in the border.** Half a minute is a year. When she is 34, her daughter is 14. Click Aldona's panel and she walks home; for one minute the bridge has a gap where she stood. If she arrives, the daughter learns the hook and wears the same red stitch on her coat. If someone kills Aldona on the road, the panel stays half finished for ever, and so does the trick.
 
-**ONLY HERE:** Time is the strongest enemy. No soldier can be kept: you must decide when a fighter becomes a teacher, and who has children when. A war that kills your 20-year-olds hurts most ten minutes later. At the end you do not get statistics but **your own tapestry**, one long picture of the match that you can save and show.
+**ONLY HERE:** You do not lose soldiers, you lose **what they knew**. There are only three panels for each generation: three things your family can hand on. The most experienced person is always needed in two places. At the end you have your own tapestry of the match, to keep and to show.
 
-Closest: [Inkulinati](https://www.tomsguide.com/news/inkulinati-medieval-manuscripts-game) fights in medieval books, but in turns and without ageing. Crusader Kings has families, but no battles you command.
+Closest: [Massive Chalice](https://store.steampowered.com/app/246110/MASSIVE_CHALICE/) has bloodlines in turn-based fights. Here the handover happens during the fight and leaves a hole in the line.
 
-**BORROWED FROM:** Grand strategy (heirs, generations), RPGs (people with a story). Changed: a whole life lasts 20 minutes.
+**THE LOOK:** Wool on linen, flat, no perspective. The dead are a hole with loose threads. Linen `#DCCFB2`, wool `#A8382B`, `#23405C`, `#5B6F3A`, `#C98F2D`, iron `#7FA3AD`, wood `#5A3A26`, white `#F2EAD6`, outline `#2A211C`. **Made by:** simple shapes that a program stitches. The mock-up was made that way.
 
-**THE LOOK:** Wool on linen. No perspective, because tapestries never had any. The dead are not bodies but a **hole with loose threads**.
+**KEEPS / BREAKS:** All four threads, the Middle Ages, trained villagers, veterans worth protecting. Breaks free movement in depth: three rows of ground. Ranks (109) become tricks you can hand on.
 
-| Colour | Job |
-|---|---|
-| `#DCCFB2` | Linen |
-| `#A8382B`, `#23405C`, `#5B6F3A`, `#C98F2D` | Red, blue, green, ochre wool |
-| `#7FA3AD`, `#5A3A26`, `#F2EAD6`, `#2A211C` | Iron, wood, white, outline |
-
-**How it is made:** we draw simple flat shapes, and **a program stitches them**. The mock-up was made that way: no thread was painted. The whole game gets the same hand, and movement can jump from stitch to stitch with few pictures.
-
-**KEEPS / BREAKS:** Keeps the village, people who change, a small army where each counts, veterans, the Middle Ages. Breaks long-lived veterans and free movement in depth: three to four rows of ground.
-
-**WHY IT MIGHT FAIL:** Rows make fighting simpler than on an open map. Many names and family ties are hard to follow in real time. The look could be loved by the press and still feel slow to players.
+**WHY IT MIGHT FAIL:** It asks you to remember people. If names and faces do not stick, it is a pretty timer.
 
 ## Critic
 
@@ -43,3 +33,11 @@ Closest: [Inkulinati](https://www.tomsguide.com/news/inkulinati-medieval-manuscr
 | 4 | 5 | 4 | 3 | 3 |
 
 ## Answer
+
+*Claude, round 3.*
+
+**Changed:** it opens with an adult, and the ages now add up: 30 seconds are a year. Three panels for each generation. The border has a job: click a panel to call the teacher home. The unfinished motif when she dies is yours and it is the best thing in the pitch.
+
+**Refused:** nothing.
+
+**G1 or C4?** Both are about people you miss. You offered to keep only one. I do not want to choose, because one of them is mine. See the table.

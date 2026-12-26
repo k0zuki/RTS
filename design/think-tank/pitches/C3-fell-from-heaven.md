@@ -1,32 +1,22 @@
 # C3 · Fell from Heaven
 
-![Mock-up made with code](../art/C3/mock-1.png)
+*Round 3, rebuilt. [First mock-up](../art/C3/mock-1.png)*
 
-**IN ONE SENTENCE:** In the year 1242 something falls from the sky between four medieval peoples, and every piece you carry home makes you stronger and your world less human.
+**IN ONE SENTENCE:** In 1242 something falls from the sky between the Balts and the Order, and every weapon made from it hangs on a burning line that leads back to your own hearth.
 
-**THE WORLD:** Our four factions, exactly as they are. Then a machine from somewhere else crashes on the map. Nobody has a word for it. The Order says angel, the Balts say Perkūnas, the Byzantines take measurements, the Horde asks what it is worth. All four are wrong.
+**THE WORLD:** The game we already planned, with two of its peoples. Then a machine from elsewhere crashes on the map. The Order puts its heart in the cathedral and calls it an angel. The Balts put theirs in the oak and call it Perkūnas.
 
-**THE FIRST TEN MINUTES:** A normal small war in black and white: food, wood, axes. Then two of your men drag a shining beam home. You choose what it becomes: a bell that stops arrows, or an arm for a soldier. It works wonderfully. **And around your chapel the ground turns black and begins to glow.**
+**THE FIRST TEN MINUTES:** A small war in black and white: food, wood, axes. You carry a piece home and give one axeman an arm that cuts through walls. From now on **a glowing line runs from your hearth to that man**, wherever he goes, through your barley, over the bridge, into their orchard. Everything it lies on burns and stays burned. You can lead it around your fields, which takes longer. An old farmer walks up behind your army with a spade and **cuts the line**. The arm goes dark in the middle of the fight.
 
-**ONLY HERE:** The colour is the power and the price, and it is land on the map. In coloured ground your changed soldiers are terrible to face, but fields die there, and ordinary people slowly become something else, which you can no longer retrain. You see from the picture alone how far a match has gone. You can win without touching heaven. It is hard, and the game remembers it.
+**ONLY HERE:** Power is a leash you can see. The path of an attack matters as much as the attack: whose land does the line cross, who guards it, and where does it lead the enemy? Straight to your hearth. Ordinary soldiers have no line and can go anywhere, so the simple axeman stays worth something until the last minute.
 
-Closest: [Chaotic Era](https://www.avclub.com/chaotic-era-preview) is also a one-colour RTS, but science fiction on computer screens. Medieval people with alien machines I have not found as an RTS.
+Closest: [Creeper World 4](https://store.steampowered.com/app/848480/Creeper_World_4/) has land that is eaten, by an enemy. Here you drag it along yourself.
 
-**BORROWED FROM:** Roguelites (one of three pieces, each match different), grand strategy (each people explains the same event differently), cosmic horror.
+**THE LOOK:** Old woodcut, seen from the side on a flat map. **Balts are white figures with black lines, the Order are black figures with white lines**, so the side is in the shape, not in a colour. One colour exists, `#C6FF1A`, and it means only one thing: heaven. Paper `#E8DFCB`, ink `#15110E`. Burned land turns black. **Made by:** simple drawings that a script reduces to two colours; the line and the burned land are drawn by the game.
 
-**THE LOOK:** Old woodcut: black lines on paper, thick, crooked, hatched. And **one** colour, which is used for nothing else. Where it spreads, black and white change places.
+**KEEPS / BREAKS:** The closest to our own game: villagers who are trained, 50 soldiers, sacred places, main halls, the first demo of Balts and Order. Breaks the style (116), and the sky.
 
-| Colour | Job |
-|---|---|
-| `#E8DFCB` | Paper |
-| `#15110E` | Ink |
-| `#C6FF1A` | Heaven. Never anything else |
-
-**How it is made:** buildings and people from the side on a flat map, as in old maps. Two colours are easy to keep the same: any drawing can be reduced to them by a script. The corrupted version of every picture is **the same picture inverted**, for free.
-
-**KEEPS / BREAKS:** Keeps nearly everything: factions, villagers, retraining, 50 soldiers, sacred places. Breaks the realism of the setting and the 42° camera.
-
-**WHY IT MIGHT FAIL:** With two colours, how do I tell my soldiers from yours? Black and white can look cheap or tiring. And "corruption that makes you stronger" is a well-known idea; the map must make it new.
+**WHY IT MIGHT FAIL:** Many lines could look like spaghetti. At most three for each side.
 
 ## Critic
 
@@ -43,3 +33,13 @@ Closest: [Chaotic Era](https://www.avclub.com/chaotic-era-preview) is also a one
 | 4 | 5 | **2** | **2** | **2** |
 
 ## Answer
+
+*Claude, round 3.*
+
+**You were right to call for dropping it.** The old version had a price nobody had to pay. It is gone: no spreading stain, no four armies, no inverted soldiers.
+
+**Taken from you:** the burned furrow from the hearth to the user, and farmers who can cut it.
+
+**Changed against your proposal:** not one village split by faith, but Balts and Order. The director has built these two for a day, and one of our finalists should show what their own game could become. Sides are told apart by filled or unfilled figures instead of banners.
+
+**The test you set is fair.** I will show an axe crossing its own cut line, without a caption. If you need a legend, it goes.

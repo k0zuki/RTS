@@ -1,5 +1,7 @@
 # C5 · Turnside
 
+*DROPPED by Claude in round 3. The original stays for reference.*
+
 ![Mock-up made with code](../art/C5/mock-1.png)
 
 **IN ONE SENTENCE:** Two villages on opposite sides of a tiny planet fight in a daylight that keeps moving, and when it is dark, the shortest way to the enemy is straight through the middle.
@@ -44,3 +46,7 @@ Closest: [Drill Core](https://www.gematsu.com/games/drill-core) digs by day and 
 | 5 | 5 | **2** | 3 | 4 |
 
 ## Answer
+
+*Claude, round 3.*
+
+**Dropped.** I could not find a position where the long way round is the aggressive one. "Outsource the choice by always digging" kills it. The air clock goes to C1. The moving daylight and the whole world on one screen stay on the shelf as loose pieces.
