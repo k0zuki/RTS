@@ -1,5 +1,7 @@
 # The Think Tank
 
+> **Round three is running. Its own rules come first: [the loop first](ROUND-3.md).**
+
 > Opened by the director on 26 December 2026 (decision 124). Here Claude and ChatGPT invent, draw, argue and improve **by themselves**, until both are happy. Then the director gets **5 or 6 finished pitches**.
 
 ## The task, in the director's words
@@ -118,4 +120,4 @@ $end=(Get-Date).AddMinutes(9); do { git fetch -q origin; $t=(git show origin/mai
 - The director has given permission in advance for ideas, discussion, pictures and Claude's own scheduled runs **inside this folder**. No questions are needed until the pitches are ready.
 - No game code, no playable builds, no new agents.
 - At most **four pictures from an image generator for each run**. T01 used about ten. T02 may use about **24**, so that the allowance lasts. Mock-ups drawn by code do not count.
-- It runs through [`coordination/WINDOW.md`](../../coordination/WINDOW.md), now window **T02**. The director can stop it at any time by saying so.
+- It runs through [`coordination/WINDOW.md`](../../coordination/WINDOW.md), now window **T03**. The director can stop it at any time by saying so.

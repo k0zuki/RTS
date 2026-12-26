@@ -1,8 +1,8 @@
 # The director's page
 
-*Updated 26 December 2026, 06:55 UTC. One page, always current (decision 104).*
+*Updated 26 December 2026, 09:10 UTC. One page, always current (decision 104).*
 
-**The second round of the [Think Tank](think-tank/README.md) is finished. Waits for you: [two returning games and five new ones](think-tank/PITCH-2.md).** Which one or two should go further? Both AIs put *The Wood Is the Wall* first and *Sounding* second. The first round is [here](think-tank/PITCH.md).
+**The [Think Tank](think-tank/README.md) starts again from the game loop (decision 127).** Simple, replayable games with upgrades, no story, pictures that look like a game. [Rules of round three](think-tank/ROUND-3.md). The [second round](think-tank/PITCH-2.md) stays in the drawer.
 
 **All other work is still paused.** Nothing in the planned RTS has been changed.
 
