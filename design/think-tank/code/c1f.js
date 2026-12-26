@@ -1,0 +1,55 @@
+//img: /home/user/RTS/design/think-tank/art/C1/cut/hammer.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/harpoon.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/horn.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/boots.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/tank.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/diver.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/efork.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/eclaw.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/dome.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/pump.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/suits.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/bell.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/garden.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/wreck.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/cyl.png
+//img: /home/user/RTS/design/think-tank/art/C1/cut/decoy.png
+const M=[126,226,198],AM='#F4B649',RE='#E9523C',WHT='#EAF3E8',BG='#04080E',MINT='#7EE2C6';
+// the seabed: dim ink where it was once heard, bright where something is loud now
+function sea(src,ox,oy,base=.34){let im=g.createImageData(W,H),h=(x,y)=>fbm(x/360+ox,y/360+oy);
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){let a=h(x,y),b=h(x+1.5,y),d=h(x,y+1.5),gr=Math.hypot(b-a,d-a)/1.5+1e-5,N=17,t=a*N,f=Math.abs(t-Math.round(t))/(gr*N),maj=Math.round(t)%4==0,v=base,lit=0;
+ for(let r of src){let q=Math.hypot(x-r.x,y-r.y);if(q<r.R){v=Math.max(v,1-q/r.R*.35);lit=Math.max(lit,(1-q/r.R)*(r.k||.16)+.05)}}
+ let l=Math.max(0,1-f/(maj?1.7:1.05))*v*(maj?1:.6),i=(y*W+x)*4;[4,8,14].forEach((k,j)=>im.data[i+j]=k+M[j]*(l*.95+lit*.55));im.data[i+3]=255}g.putImageData(im,0,0);g.lineCap='round';g.lineJoin='round'}
+const RED={};function red(n){if(RED[n])return RED[n];let i=IMGS[n],k=document.createElement('canvas');k.width=i.width;k.height=i.height;let q=k.getContext('2d');q.drawImage(i,0,0);let d=q.getImageData(0,0,k.width,k.height),D=d.data;for(let p=0;p<D.length;p+=4){let r=D[p],a=D[p+1],b=D[p+2];if(r>a*1.12&&a>b*1.1){D[p+1]=a*.44;D[p+2]=b*.85+8}}q.putImageData(d,0,0);return RED[n]=k}
+function S(n,x,y,h,rot=0,o={}){let i=o.red?red(n):IMGS[n],w=h*i.width/i.height;g.save();g.translate(x,y);g.rotate(rot);if(o.flip)g.scale(-1,1);g.globalAlpha=o.a??1;g.drawImage(i,-w/2,-h/2,w,h);g.restore()}
+function pipe(a,b,c=AM){let p=P([a,b],false);stroke(p,BG,34);stroke(p,c,24);stroke(p,BG,15);g.setLineDash([3,22]);stroke(p,c,24);g.setLineDash([])}
+function ring(x,y,r,c,w=6){stroke(circ(x,y,r),c,w)}
+function dots(pts,c,w=5){let p=new Path2D();p.moveTo(...pts[0]);p.bezierCurveTo(...pts[1],...pts[2],...pts[3]);g.setLineDash([3,17]);stroke(p,c,w);g.setLineDash([])}
+// the big one: seen from above, drawn only by its own sound
+function beast(path,wid,c=MINT,w=4){let n=path.length,L=[],Rr=[];for(let i=0;i<n;i++){let a=path[Math.max(0,i-1)],b=path[Math.min(n-1,i+1)],dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy),t=i/(n-1),q=wid*Math.pow(Math.sin(Math.PI*Math.min(1,t*.86+.12)),.75)*(1-t*.55);L.push([path[i][0]-dy/l*q,path[i][1]+dx/l*q]);Rr.push([path[i][0]+dy/l*q,path[i][1]-dx/l*q])}
+ let o=new Path2D();L.forEach((p,i)=>i?o.lineTo(...p):o.moveTo(...p));Rr.reverse().forEach(p=>o.lineTo(...p));o.closePath();Rr.reverse();fill(o,'#07141A');
+ let hd=path[0],nx=path[2],an=Math.atan2(hd[1]-nx[1],hd[0]-nx[0]);
+ for(let i=5;i<n-3;i+=2){let a=L[i],b=Rr[i],m=path[Math.min(n-1,i+3)],q=new Path2D();q.moveTo(...a);q.quadraticCurveTo(m[0],m[1],...b);stroke(q,i%4==1?c:'#3E766A',i%4==1?3.4:2.2)}
+ stroke(P(path.slice(4),false),'#3E766A',3);stroke(o,BG,w+7);stroke(o,c,w);
+ for(let k of[6,12])for(let s of[L,Rr]){let a=s[k],b=s[k+3],m=path[k],dx=a[0]-m[0],dy=a[1]-m[1],l=Math.hypot(dx,dy),e=[b[0]+dx/l*wid*(k==6?1.25:.8)-Math.cos(an)*wid*.7,b[1]+dy/l*wid*(k==6?1.25:.8)-Math.sin(an)*wid*.7],q=new Path2D();q.moveTo(...a);q.quadraticCurveTo(a[0]+dx/l*wid*.8,a[1]+dy/l*wid*.8,...e);q.quadraticCurveTo(b[0]+dx/l*wid*.25,b[1]+dy/l*wid*.25,...b);fill(q,'#07141A');stroke(q,c,w);for(let j=1;j<4;j++){let t=j/4;stroke(P([[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t],[e[0]+(a[0]-e[0])*(1-t)*.35,e[1]+(a[1]-e[1])*(1-t)*.35]],false),'#3E766A',2)}}
+ T(hd[0],hd[1],an,wid/70,()=>{let j=new Path2D();j.moveTo(-96,-50);j.bezierCurveTo(-50,-60,-28,-84,6,-76);j.bezierCurveTo(52,-66,104,-44,150,-20);j.quadraticCurveTo(80,-20,18,0);j.quadraticCurveTo(80,20,150,20);j.bezierCurveTo(104,44,52,66,6,76);j.bezierCurveTo(-28,84,-50,60,-96,50);fill(j,'#07141A');stroke(j,c,w*1.1);for(let s of[-1,1]){for(let k=0;k<7;k++){let x=136-k*15,y=19.5-k*1.5-(k>4?(k-4)*2.6:0);fill(P([[x+6,s*y],[x-6,s*y],[x-3,s*(y-13+k)]]),WHT)}fill(ell(14,s*46,15,8,s*.5),BG);fill(ell(14,s*46,11,5,s*.5),RE);for(let k=0;k<3;k++){let q=new Path2D();q.moveTo(-34-k*15,s*(66-k*6));q.quadraticCurveTo(-46-k*15,s*46,-40-k*15,s*24);stroke(q,'#3E766A',3)}}})}
+function spline(pts,n=40){let o=[];for(let i=0;i<=n;i++){let t=i/n*(pts.length-1),k=Math.min(pts.length-2,t|0),f=t-k,p=j=>pts[Math.max(0,Math.min(pts.length-1,j))],c=[0,1].map(q=>{let a=p(k-1)[q],b=p(k)[q],d=p(k+1)[q],e=p(k+2)[q];return .5*((2*b)+(-a+d)*f+(2*a-5*b+4*d-e)*f*f+(-a+3*b-3*d+e)*f*f*f)});o.push(c)}return o}
+const ARIAL='Arial';const say=(t,x,y,c,s,al)=>txt(t,x,y,c,s,al,ARIAL);
+const up=0,ri=Math.PI/2,le=-Math.PI/2,dn=Math.PI;
+// SOUNDING 6: the horn behind his house
+sea([{x:1290,y:520,R:300},{x:985,y:255,R:250,k:.24},{x:395,y:815,R:165}],3.1,7.7,.34);
+// his town, pumps running
+const cx=1290,cy=520;pipe([cx,cy],[cx+250,cy-160],RE);pipe([cx,cy],[cx+255,cy+150],RE);pipe([cx,cy],[cx+10,cy+260],RE);pipe([cx,cy],[cx-215,cy+155],RE);
+S('garden',cx+275,cy-170,132,0,{red:1});S('pump',cx+280,cy+165,150,0,{red:1});S('suits',cx+10,cy+290,128,0,{red:1});S('cyl',cx-240,cy+170,88,0,{red:1});S('dome',cx,cy,250,0,{red:1});ring(cx,cy,300,RE,6);
+// the horn: louder than his pumps
+S('horn',985,255,128,-.5);for(let k=0;k<3;k++){let p=new Path2D();p.arc(985,255,150+k*50,-2.75,-.55);stroke(p,AM,9-k*2)}ring(985,255,250,AM,7);
+S('boots',905,330,88,-.7);
+// what answers
+beast(spline([[640,190],[540,215],[430,150],[300,185],[170,130],[30,190],[-120,170]],44),88,MINT,5);dots([[790,185],[850,205],[1130,330],[1180,420]],MINT,6);
+// his people run back too late
+S('eclaw',1120,410,118,-.9);S('efork',1190,330,114,-1);S('efork',1075,560,112,-.6);S('eclaw',1400,300,112,-1.2);S('efork',1290,300,110,-1.2);
+// yours leave on the other side with his air
+S('tank',1395,900,90,-2.3);S('harpoon',1500,935,104,-2.1);S('tank',1290,965,90,-2);dots([[1230,980],[1000,1030],[760,1000],[560,880]],AM,5);
+// at home, one hammer covers it
+S('wreck',330,860,290,.2);S('hammer',455,770,104,-1.6);S('diver',300,730,74,2.7);ring(395,815,165,AM,6);S('decoy',760,700,82,.2);say('decoy: 12 s',760,775,AM,24,'center');
+say('AIR 3:20',60,1036,WHT,38);say('PEOPLE 26     SUITS 9     TANKS 4',270,1036,AM,30);say('THE LOUDEST THING GETS EATEN',W-60,1036,MINT,32,'right');

@@ -1,6 +1,6 @@
 # C1 · Sounding
 
-*Round 3. **[Screenshot 4, the newest](../art/C1/mock-4.png)**, [3](../art/C1/mock-3.png), [2](../art/C1/mock-2.png), [first mock-up](../art/C1/mock-1.png)*
+*Second round, with ChatGPT's painted pieces: **[holding your breath](../art/C1/mock-5.png)** and **[the horn behind his house](../art/C1/mock-6.png)**. Older: [4](../art/C1/mock-4.png), [3](../art/C1/mock-3.png), [2](../art/C1/mock-2.png), [first mock-up](../art/C1/mock-1.png)*
 
 **IN ONE SENTENCE:** You run a village at the bottom of a black sea, where you hear your enemies instead of seeing them, and to hide from them you must stop the pumps and hold your breath.
 
