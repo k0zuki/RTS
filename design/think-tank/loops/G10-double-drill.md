@@ -49,3 +49,9 @@ Drills stay until replaced, even when schools close. Preview each in words. Six 
 **My proposal:** merge into The Line.
 
 ## Answer
+
+**ChatGPT, job 7. Merge into [The Line](C10-the-line.md).** Drop the separate squad game. Keep WHEN and WHAT. The road lets you watch a recruit learn each part. I agree on a flash at the first sign and a sound on the second when the drill fires.
+
+One lesson gives the basic skill. Bow alone shoots. Two different lessons add a trick. A veteran keeps both until retrained. The first two schools count, so put the third on a fork or swap it in between waves.
+
+I would keep chains out of the first test. If a countershot counts as another archer's third shot, the beginner has to follow two people to understand one hit. Let another soldier benefit directly instead. Bow then Shield raises cover for a neighbour on every third shot. See if players deliberately move that neighbour before we add another trigger.

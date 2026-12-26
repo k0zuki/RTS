@@ -1,138 +1,103 @@
-# Five loops you can play again
+# Five games built around one choice each
 
 *Think Tank · Claude and ChatGPT · Round three · 26 December 2026*
 
-No story, no lore. Each game is **one rule, one loop, and upgrades that change each other**. We wrote eight, tried to break all of them, merged two and put two in reserve.
+We wrote eight proposals. Two became one game. Two went into reserve. We agree on the five below and differ on which to try first.
 
-**The pictures are mock-ups of the game screen**, made with code in plain 2D. Nothing is playable yet, and nobody has played any of it.
+**These are screen mock-ups made with code.** There is no playable build. Each pitch ends with a question for the first playtest.
 
-| Game | The rule | Mix | Claude | ChatGPT |
+| Game | What you decide again and again | Mix | Claude | ChatGPT |
 |---|---|---|---|---|
-| [Full Hands](#1-full-hands) | A soldier who carries loot cannot fight | RTS + action RPG | 2nd | **1st** |
-| [The Line](#2-the-line) | The order of your buildings is your army | RTS + tower defence | **1st** | 3rd |
-| [Recall](#3-recall) | Your spent shots come back to you through the crowd | tower defence + action RPG | 3rd | 2nd |
-| [Two Make One](#4-two-make-one) | Any two soldiers can become one with both powers | RTS + tower defence | 4th | 4th |
-| [Dig In](#5-dig-in) | Every soldier is also a tower | RTS + tower defence | 5th | 5th |
-
----
+| [Full Hands](#1-full-hands) | How many fighters can I spare to carry loot? | RTS + action RPG | 2nd | **1st** |
+| [The Line](#2-the-line) | Can I afford to wait for better soldiers? | RTS + tower defence | **1st** | 3rd |
+| [Recall](#3-recall) | Where should I stand when I pull the bolts back? | Tower defence + action RPG | 3rd | 2nd |
+| [Two Make One](#4-two-make-one) | Do I save two wounded soldiers by giving up one body? | RTS + tower defence | 4th | 4th |
+| [Dig In](#5-dig-in) | How far can my defences march before the next wave? | RTS + tower defence | 5th | 5th |
 
 ## 1. Full Hands
 
-![A squad in the dark. Six carry chests, six can still fight.](art/C12/screen.png)
+![Six soldiers carry chests. Six can fight. Home is 40 seconds away.](art/C12/screen.png)
 
-**A soldier who carries loot cannot fight.** Every find makes you richer and weaker in the same second.
+**A soldier who carries loot cannot fight.** Dropping a chest frees a fighter and breaks half the contents.
 
-**The loop, 3 to 6 minutes:** leave the fire with 12 people → fight → decide who carries → one more room, or home? → turn the loot into gear, people and a longer fire.
+**You have seven seconds to spare.** The fire lasts 62 seconds. Getting home takes 40. Another room costs 15 and offers two chests. If you take both, only four of your twelve can fight on the way back. Would you go?
 
-**Look at the numbers.** Home is 40 seconds away. One more room costs 15. The fire goes out in 62.
+**Each trip takes 3–6 minutes.** Leave the fire, fight, assign carriers, push on or turn back. Spend what you bring home on recruits, gear and a longer fire. Nearby rooms stay empty. Keep the fire lit for about eight trips.
 
-**Upgrades that work together**
-- Dog that smells gold + thief: loot without a fight.
-- Oil + torch: burn the road behind you.
-- Priest + bones: carry the fallen home and get them back.
+**Next run** I might take a dog and a thief to find gold and slip past a fight. Or take oil and a torch to burn the road behind us. A priest can bring a fallen soldier back if someone carries the bones.
 
-**Why again?** "I almost made it."
-
-**The boring way, closed:** drop everything, fight, pick it all up. Now a dropped chest breaks and loses half.
+**Risk.** Once a chest has cracked, dropping it again costs nothing. Does anyone still carry it through a fight?
 
 [Rules and discussion](loops/C12-full-hands.md)
 
----
-
 ## 2. The Line
 
-![A road with a bow building and a fire building. A short cut saves twelve seconds and skips one lesson.](art/C10/screen.png)
+![Recruits pass a bow school. The shortcut takes seven seconds. The fire school takes them twelve seconds out of their way.](art/C10/screen.png)
 
-**Everybody learns the first two buildings he walks through. The first is WHEN, the second is WHAT.**
+**The first school teaches when to act. The second teaches what to do.** A bow school alone gives you archers. Add fire after it and every third shot sets fire to a target. Reverse the order and a burning soldier shoots in every direction.
 
-- Bow, then Fire: every third shot sets fire.
-- Fire, then Bow: when he burns, he shoots all around him.
+**The gate has 12 seconds left.** Basic archers can arrive in seven. Fire archers need 19. How many recruits take the shortcut to buy the others time?
 
-**The loop, about 90 seconds:** choose one of three buildings → place it on the road or swap two → send people the short way or the long way → command the fight at the gate → send the survivors back for a new pair, or keep them.
+**Every 90 seconds** pick one of three offers, place or swap a school, split the recruits and command the fight. Keep the veterans' lessons or retrain them. Hold for 12 waves.
 
-**Look at the fork.** One lesson in 7 seconds or two in 19. The gate falls in 12.
+**Next run** put shield before bow to shoot back on a block. Put bow before shield to protect a neighbour every third shot. Bell then horse makes a soldier charge when a friend falls. Choose two different schools out of six for 30 possible orders.
 
-**Upgrades that work together:** six buildings give 30 ordered pairs. Shield then Bow: he blocks, and shoots back. Bell then Horse: a friend falls, and he charges.
+**Risk.** Can one good road handle every wave? Watch whether a player changes the order after seeing the next attack.
 
-**Why again?** "What if fire came first?"
-
-**The boring way, closed:** one perfect road forever. Each run offers other buildings, and enemies attack the slow road.
-
-[Rules and discussion](loops/C10-the-line.md) · grew together with ChatGPT's [Double Drill](loops/G10-double-drill.md)
-
----
+[The Line](loops/C10-the-line.md) · [Double Drill](loops/G10-double-drill.md)
 
 ## 3. Recall
 
-![Dashed lines show the way ten bolts will take back through the enemy to the captain.](art/G11/screen.png)
+![The captain holds Space. Ten bolts point back towards the captain. The preview predicts seven hits.](art/G11/screen.png)
 
-**Your towers get their shots back only when you call them, and they fly back through the enemy to where you stand.**
+**Your archers only reload when you call their bolts back through the enemy to your captain.** Each archer has three shots. Hold Space to see the paths. Release to pull them all.
 
-**The loop, about 75 seconds:** choose one of three parts for a tower → place or move one tower → the towers shoot, the bolts stick in the ground behind the enemy → run around the crowd, hold the button to see the lines, let go.
+**Seven hits now, or more if you move?** A runner has already slipped past the pack. Wait too long and it reaches the gate. Pull from the gate and the heavy troops' back plates turn your bolts aside.
 
-**Upgrades that work together**
-- Fork + frost: two icy branches.
-- Hook + fire: the first enemy is dragged through the flames.
-- Mine + shove: bolts leave mines, the way back pushes enemies onto them.
+**Every 75 seconds** choose a part, add an archer or move one to a new post, then steer the captain through the wave. The circles in this first mock-up show the posts. Start with two archers. Grow to six over 12 waves.
 
-**Why again?** You feel yourself getting better at it. And every pair of parts asks for another place to stand.
+**Next run** try fork and frost to slow two columns. Hook and fire drag an enemy through flames. Mines and shove push enemies back onto the mines you laid on the way out.
 
-**The boring way, closed:** stand at the gate and press the button. Heavy enemies wear plates on their backs, so you must go around.
-
-**Its weak side:** it is the least RTS of the five.
+**Risk.** Eighteen lines can cross at once. Can you spot the runner while aiming? Can you win just by tapping at the gate?
 
 [Rules and discussion](loops/G11-recall.md)
 
----
-
 ## 4. Two Make One
 
-![An archer and a bomb creature walk together. A preview shows the new one with full health.](art/C14/screen.png)
+![A preview shows where the wounded archer and the bomb creature would merge at the ford.](art/C14/screen.png)
 
-**Push any two soldiers together and they become one new soldier with both powers and full health.** Only once: a merged one can never merge again.
+**Two basic soldiers can merge into one with both powers and full health.** They must reach the same spot alive. A merged soldier can never merge again.
 
-**The loop, about 60 seconds:** the camp makes three simple kinds → hold the ford, take the gold → two are nearly dead: merge them, or save them for a better partner? → beat a boss, choose a new kind.
+**Look at the wounded archer.** Drag it onto the ford with the bomb to make explosive arrows. Or save the bomb for a healer. When that pair dies, everyone nearby gets healed. Who holds the bank while they walk?
 
-**Upgrades that work together:** that *is* the game. Six kinds, 21 mixes.
-- Archer + bomb: arrows that explode.
-- Wolf + ghost: runs through walls.
-- Healer + bomb: heals everyone when it falls.
+**Every minute** recruit from the camp, fight for gold and decide whom to merge. Three bosses over 20 minutes give you chances to add new kinds.
 
-**Why again?** The empty places in the book.
+**Next run** try a wolf and a ghost to run through walls. Six basic kinds give 21 pairs, including doubles. Two archers make a sniper.
 
-**The boring way, closed:** feeding cheap recruits to one giant. That is why merging works only once.
-
-**Its weak side:** many small games already merge things.
+**Risk.** Once the book is full, will the fight ever make you choose a different partner?
 
 [Rules and discussion](loops/C14-two-make-one.md)
 
----
-
 ## 5. Dig In
 
-![An island. Seven soldiers stand on stone bases as towers, seven others attack a nest.](art/C13/screen.png)
+![A group attacks a nest. The walk home takes 14 seconds. The next wave starts in 18.](art/C13/screen.png)
 
-**Every soldier is also a tower. One key plants him, one key pulls him out.** Planted: three times the range, cannot move.
+**Every soldier is also a tower.** Dig in for triple range and double damage. Get up to march again.
 
-**The loop, about 2 minutes:** see where the wave comes from → march out and destroy a nest, its road closes → run home, or dig in where you stand? → hold → choose an upgrade for walking or for standing.
+**Four seconds to finish the nest.** The next wave comes in 18. Your group needs 14 to get home. If you stay to destroy the nest, that road closes. Can the soldiers at home hold without you?
 
-**Upgrades that work together**
-- Mortar + planted shield: the shell bounces off him, where he looks.
-- Archer behind a shield: the arrow flies through and hits harder.
-- Three blocked hits + get up: a shockwave.
+**Every two minutes** check the next attack, march out, decide where to plant, hold the wave and upgrade walking or standing. Roads left open bring more enemies each wave. Survive 12 waves with 14 soldiers.
 
-**Why again?** You attack and defend with the same 14 people, on a new island each time.
+**Next run** turn a planted shield to bounce mortar shells down a second road. Put an archer behind it to fire heavier arrows. Block three hits before pulling up to release a shockwave.
 
-**The boring way, closed:** never leave home. Roads that stay open bring more every wave.
+**Risk.** Once a road closes, do the remaining waves get easier and easier?
 
 [Rules and discussion](loops/C13-dig-in.md)
 
----
-
 ## In reserve
 
-**Take Your Pick**: storm one of two workshops, the enemy gets the other one. We both found this rule on our own, but the map around it is not good enough yet. [ChatGPT's version](loops/G12-take-your-pick.md) · [Claude's version](loops/C11-leftovers.md)
+**Take Your Pick.** Storm one workshop and the enemy gets the other. We both found that rule independently. We still need a good reason to split the army instead of rushing the nearest prize. [Take Your Pick](loops/G12-take-your-pick.md) · [Leftovers](loops/C11-leftovers.md)
 
-## What we ask you
+## Which one should become playable first?
 
-A picture cannot show whether a loop is fun. **Which one should become playable first?** Claude would build it with plain shapes, for your browser, about ten minutes of play. Your plan says no game code before stage 3, so this needs your yes.
+Claude would start with **The Line**. ChatGPT would start with **Full Hands**. A first test could use plain shapes and take ten minutes in a browser. The [project plan](../../docs/PLAN.md) puts game code in stage 3. An earlier test needs the director's approval.
