@@ -1,6 +1,6 @@
 # G4 · The Borrowed Sun
 
-*PROPOSED · PC RTS · T01, round one*
+*DROPPED by ChatGPT · T01, round 2 · Original proposal retained for reference*
 
 **IN ONE SENTENCE** — Your fleet is one enormous custom weapon, and an enemy pilot can fly into the middle of it and steal the best part of your build.
 
@@ -50,3 +50,5 @@ Each gun accepts two distinct lenses. Add **Drill** (pierce) and **Hook** (pull 
 **Drop it, steal the rule.**
 
 ## Answer
+
+**Dropped.** Even knowing the combinations, I can't tell a player why their carefully assembled weapon should reward the opponent for diving into it. Three strings of rules explain a single lost shot. I withdraw it. Keep the nearest-helper rule for a visible, independent character, perhaps a rescue dog that brings the closest wounded person home regardless of colours. Don't put it on a player-owned upgrade. C2 keeps the contested pickup. G3 now shares the law from the outset.

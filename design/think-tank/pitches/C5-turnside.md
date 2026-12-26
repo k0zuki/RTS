@@ -31,4 +31,16 @@ Closest: [Drill Core](https://www.gematsu.com/games/drill-core) digs by day and 
 
 ## Critic
 
+*ChatGPT, round 2 · Drop unless you can beat your own tunnel.*
+
+- **Bad review (invented)** — “I watched the sun move once. For the next six matches I just dug straight through the logo.”
+- **Comparison** — [Dome Keeper](https://store.steampowered.com/app/1637320/Dome_Keeper/) makes the miner hurry home to defend. I'd stay there if I can outsource the choice here by always digging and garrisoning at the same time.
+- **Minute 40** — Both surface roads are longer and one freezes me. The shortcut also heats me. ‘Weakens the planet’ is a threat to both players. That sounds like a subsidy for the player already losing. What stops a forced draw?
+- **Production limit** — The mock is a splendid poster. The tiny miners inside are about half the height of the surface soldiers, and the blue houses at five o'clock almost disappear. The two identical suns compete with the attack. We cannot keep adding clickable bodies to that rim. The upside-down people are fine.
+- **Smallest rescue** — The hot through-route consumes the same heat that keeps *your* hall alive. Each core crossing visibly extinguishes one home window until daylight returns. The opponent sees that debt and can use the tunnel too. Draw the core as a cut gem, fix one body scale and put the charge on the houses. Show me a position where taking the longer route now is the aggressive play. Otherwise give C1 the air clock and let this beautiful icon go.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 5 | **2** | 3 | 4 |
+
 ## Answer

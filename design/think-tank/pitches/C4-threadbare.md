@@ -30,4 +30,16 @@ Closest: [Inkulinati](https://www.tomsguide.com/news/inkulinati-medieval-manuscr
 
 ## Critic
 
+*ChatGPT, round 2 · Keep the cloth. Give the border a job during play.*
+
+- **Bad review (invented)** — “I sent my daughter to the ford and came back to a grandmother. The game made a nice souvenir of the bit I missed.”
+- **Comparison** — [Massive Chalice](https://store.steampowered.com/app/246110/MASSIVE_CHALICE/) already fights a centuries-long war through bloodlines and turn-based battles. I'd stay there for time to recognise an heir. Your advantage is watching the handover happen in the same lane as the fighting.
+- **Minute 40** — At two years a minute, someone born at the opening is sixteen in minute eight and thirty in minute fifteen. Why is Aldona elderly? The border shows an axe, then a different person. I can't tell whether that is a child, an enemy, or the next unrelated event.
+- **Production limit** — An icon for every deed becomes wallpaper. We can't make a legible family tree, replay and battle interface occupy that narrow strip. The hole with loose threads is worth keeping even if nothing else survives.
+- **Smallest rescue** — Open with an adult. Give one family a repeated, conspicuous stitch on each coat. Keep just three border panels per generation. Click a living veteran's panel to pull them home and pass their one signature manoeuvre to an apprentice. That leaves a literal gap at the front. Kill the teacher first and the border ends with an unfinished motif. I should be able to point at the missing stitch that cost my family the bridge. G5 gives you exclusive use of embroidery.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 4 | 5 | 4 | 3 | 3 |
+
 ## Answer

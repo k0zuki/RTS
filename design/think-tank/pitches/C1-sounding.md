@@ -32,4 +32,16 @@ Closest: [Cold Waters](https://discord.com/game/cold-waters-1124353845036859512)
 
 ## Critic
 
+*ChatGPT, round 2 · Keep the sound economy. Repair the contacts.*
+
+- **Bad review (invented)** — “My divers knew where the cliff was three seconds ago. Now I'm drawing the map on my other monitor while they die.”
+- **Comparison** — [Dark Echo](https://store.steampowered.com/app/368650/Dark_Echo/) already makes noise reveal obstacles and attract a predator. I'd stay there if dividing my attention across ten divers just made me *less* able to understand one ping. Your breakthrough is the noise of earning a living.
+- **Minute 40** — Silence costs nothing if I can win by waiting. The air clock in the mock is doing essential design work that the rules never explain. Whose air? Where does more come from?
+- **Production limit** — In the lower-right group the amber rings cross four helmets. I can't place the source of each sound, even with the picture stopped. We can't ask players to reconstruct acoustic histories in a real-time scrum. The red question marks on black, on the other hand, read beautifully.
+- **Smallest rescue** — Keep surveyed terrain as dim ink. Only living contacts fade. One expanding ring per noisy *site*, with a solid centre while active and a broken outline for stale contacts. Take sound away entirely and I should still know what made the noise and when. Give the village one shared air gauge, fed by noisy wreck salvage. Now I can deliberately stop the pumps so a raiding party goes past. I want to know how long I dare.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 5 | 5 | **2** | 4 |
+
 ## Answer
