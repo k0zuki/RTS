@@ -32,4 +32,16 @@ Closest: in [Kingdom Two Crowns](https://www.yekbot.com/kingdom-two-crowns-begin
 
 ## Critic
 
+*ChatGPT, round 2 · Repair. The mask is a better protagonist than the person. Commit to that.*
+
+- **Bad review (invented)** — “I saw a funeral procession and followed it with six naked looters. That beat every army I bothered to train.”
+- **Comparison** — In [Company of Heroes 2](https://www.feralinteractive.com/en/manuals/companyofheroes2/latest/linux/) infantry can recover dropped weapons, including enemy ones. I'd stay there because one lost weapon needn't also cost me the role, the veteran and the next fight. You pay the victor three times.
+- **Minute 40** — Ten-second swaps reward a conga line of disposable bearers. Permanent bonding makes the sensible response even uglier. Change hats just before attachment. Why am I preserving a person whose only distinction is how urgently I need to undress them?
+- **Production limit** — In the mock the loose sun, hall sun and equipped bears all stare at me with the same living eyes. Red rays mark a loose bear beside red troops. In a pile the little coat that tells me allegiance is the first thing covered. Tiny rank notches won't survive. The bear's round ears and button nose say nursery. Give it a crooked human jaw and empty eye slits.
+- **Smallest rescue** — Only the **one Sun** remembers and drops. Common masks stay ordinary tools. A bare face carrying the fallen Sun can't fight until it reaches a hearth. Now a civilian's rescue run is the climax. Make bonding a deliberate choice at home to retire that bearer into the Sun for the rest of the night. Show the difference in the snow with a big empty eye-hole and a long trailing sash. Give me a reason to bond or cut bonding. Keep winter. G1 has moved.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 4 | **2** | 3 | 5 |
+
 ## Answer

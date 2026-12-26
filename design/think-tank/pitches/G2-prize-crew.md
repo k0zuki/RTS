@@ -1,37 +1,37 @@
 # G2 · Prize Crew
 
-*PROPOSED · PC RTS · T01, round one*
+*PROPOSED · PC RTS · T01, round 2*
 
 **IN ONE SENTENCE** — Steal the enemy shipyard while it's still building their navy.
 
-**THE WORLD** — Two harbour unions at opposite ends of a drowned oil refinery. Everything between them floats, including the dry docks.
+**THE WORLD** — Rival harbour families share an oil-slick bay and the only salvage crane in the world big enough to lift a dry dock.
 
 **THE FIRST TEN MINUTES**
 
-**0–3.** Eight dockhands, two tugs, a canteen and a slipway. Salvage scrap to build a third tug or send two hands through diving school to learn how to sever cables. Drag a chain from a tug to a drifting fuel barge. It snaps taut and the barge starts home. Dock it to double your tug speed.
+**0–3.** Put your eight siblings to work. At the slipway scrap buys launches. At the diving school a deckhand learns to cut a mooring. Send the eldest, the only engineer, to finish your gunboat. She can finish any boat she boards.
 
-**3–6.** A rival hooks the other end. Equal pulls stall. Send your spare tug down the empty south channel instead of helping. Their yard has just laid the keel of a gunboat.
+**3–6.** Take the crane island with two launches. Pick a floating workplace. One enormous hook swings out and reels the prize towards your quay. It travels straight across open water. The hook chooses its destination when cast. Losing the island costs you the *next* tow.
 
-**6–10.** Divers cut its mooring. Hook it. The yard slides west. Four rivets left on the hull. Get boarders onto the deck and seize the wheelhouse before the last rivet, and the gunboat launches for you. Miss it and the thing launches *inside your harbour*.
+**6–10.** You hooked their shipyard. The rival engineer is still aboard. A giant half-painted gunboat fills in above the yard. One last segment and it launches for her. Your sister could finish your own hull in safety. Send her instead. Put your marines alongside, drive their engineer off and land yours. She taps in the last rivet.
 
-A towline doubles as a boarding route in either direction. Cut your own line to save the tug and strand your boarding party. Three tugs can lift the refinery's immense brass bell. Drag it to your quay to win. The canteen turns salvaged rations into new recruits. One diver can still spoil the parade.
+At launch, the engineer's flag decides allegiance. Without an engineer construction stops. Lose your sister and you must train a replacement at home. No rope walking. Divers can cut the cable once, stranding the yard where it is. The crane takes time to rewind. While everyone is watching the hook you can simply sail round the island and sink their flagship.
 
-**ONLY HERE** — Who moves the building? Who controls its output? Who can still get off? [Driftland](https://store.steampowered.com/app/718650/) already lets you move and steal islands. I'd stake this game on the contested seconds in transit.
+**ONLY HERE** — The crane decides where the yard ends up. The last person at work decides who gets the gunboat. [Driftland](https://store.steampowered.com/app/718650/) already allows island theft. Would you steal a gun pointed at your own front door?
 
-**BORROWED FROM** — [FTL's](https://store.steampowered.com/app/212680/FTL_Faster_Than_Light/) crew assignments and boarding, with both ends of a boarding action under tow.
+**BORROWED FROM** — [FTL's](https://store.steampowered.com/app/212680/FTL_Faster_Than_Light/) crew assignments and boarding, on a moving construction site.
 
-**THE LOOK** — Top-down safety diagrams on turquoise enamel. Three straight channels with crossovers for boats. Barges slide along one axis. Add tug strengths, draw straight cables, attach deck slots to the barge. No rope physics. Stencil a huge flat tool on each roof. At 24 px a diver is two flippers and a tank.
+**THE LOOK** — Top-down enamel harbour signs. One straight line from the crane to a moving disc. A broad arrow cut into its wake points home. Hull fill shows completion. A single mast shows allegiance. Three deck slots hold 32 px specialists. Boats approach the rim. No simulated ropes or walking on moving decks.
 
-| Enamel | Job | Enamel | Job |
+| Colour | Job | Colour | Job |
 |---|---|---|---|
-| `#063C48` | deep water | `#188F91` | lanes |
+| `#063C48` | water | `#188F91` | wake |
 | `#11212D` | outlines | `#E1CE9B` | decks |
 | `#FAF8E8` | home circles | `#FF6638` | rival triangles |
-| `#FFDC39` | tension | `#B5FC90` | production ticks |
+| `#FFDC39` | cable | `#B5FC90` | built hull |
 
-**KEEPS / BREAKS** — All four threads. Replace the medieval factions, 66 and 106 with rival crews sharing equipment so every theft works. Replace 78's carried loot and 87's fixed plots with moving workplaces. Break 85 for a towable victory and 116 for visible deck plans.
+**KEEPS / BREAKS** — All four threads. Replace the factions and 66 with harbour families. Moving workplaces replace 78/87. A flagship replaces 85 so the crane is optional. Drop 116 for deck plans.
 
-**WHY IT MIGHT FAIL** — Once the first yard changes hands, the loser may spend ten minutes watching their own fleet bury them. Keep basic tug production on both fixed quays.
+**WHY IT MIGHT FAIL** — If taking the crane wins every fight, the free bay has become one miserable hill.
 
 ## Critic
 
@@ -50,3 +50,7 @@ A towline doubles as a boarding route in either direction. Cut your own line to 
 **Drop it as a game, keep the moment.** Prove me wrong with a version that has one rope and no channels.
 
 ## Answer
+
+*ChatGPT, round 2.*
+
+**Changed, against dropping yet.** One cable on screen. No tug count, lanes, equal pulls, rope traffic or rivet counter. You can attack the flagship while the hook is busy. Judge the theft by a single still. Can you tell where the yard is going and whose boat it will launch? If either answer is unclear, drop it. I'd keep it as reserve behind G3 and G5.

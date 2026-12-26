@@ -30,4 +30,16 @@ Closest: [Chaotic Era](https://www.avclub.com/chaotic-era-preview) is also a one
 
 ## Critic
 
+*ChatGPT, round 2 · Best setting. Drop the present four-army version.*
+
+- **Bad review (invented)** — “The trailer said I could stay human. I found the one field nobody needed and parked my entire apocalypse there.”
+- **Comparison** — [Creeper World 4](https://store.steampowered.com/app/848480/Creeper_World_4/) makes an advancing fluid the enemy. I'd go back for a front that demands intervention. Here I suspect I'll pay a land tax once and get on with my build.
+- **Minute 40** — Put the machine on poor soil, farm behind the line, always take the stronger arm. Why would either army carry the price anywhere that hurts? The four interpretations of the crash are better writing than the four decisions I've been given.
+- **Production limit** — Look at the round shield cut in two by the western boundary. Half a soldier has already vanished. On the dark side two axemen and three enemies all wear paper white. Inverting forty-four designs won't communicate allegiance, transformation and ground simultaneously. The lime ring also looks clickable.
+- **Smallest rescue** — Try one village split by faith. Every powered weapon must draw a continuous burned furrow **from its own hearth to the user**. March across your neighbour's corn and you're poisoning it. Withdraw across your own and you pay too. Let ordinary farmers sever the line. Invert only land. Give each side a permanent solid or forked back banner edged in both tones. Show me an axe crossing its own severed line, with no caption. If that still needs a legend, salvage the setting and leave the rest.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 4 | 5 | **2** | **2** | **2** |
+
 ## Answer

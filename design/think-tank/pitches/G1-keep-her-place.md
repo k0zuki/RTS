@@ -1,37 +1,37 @@
 # G1 · Keep Her Place
 
-*PROPOSED · PC RTS · T01, round one*
+*PROPOSED · PC RTS · T01, round 2*
 
 **IN ONE SENTENCE** — Set a place for your dead grandmother and she'll run the bakery while you take the bakers to war.
 
-**THE WORLD** — Two Baltic villages face each other across a frozen lake. It's the longest night of an imaginary thirteenth century. The dead have come for supper.
+**THE WORLD** — Summer in a sunken salt quarry. Two company towns face each other across the white pit. At sunset the widows haul a long table onto the balconies and lay supper for the dead.
 
 **THE FIRST TEN MINUTES**
 
-**0–3.** Twelve living people, two spare chairs, six bowls marked by trade. Set down the baker's bowl with a loaf. A crooked little woman shakes the snow off her shawl, takes the peel from her grandson and starts baking. Send him through the armoury. He comes out carrying a pike.
+**0–3.** Twelve workers, six chairs, three loaves. Granny's cracked blue plate is already in the cupboard. Seat her for a loaf. She opens the ovens. Her grandson can now report to the armoury for his pike. His younger sister stays to knead beside her. When Granny works alone she keeps the town fed. With family beside her she bakes enough to invite more guests tomorrow.
 
-**3–6.** Any worker can enlist, leaving a silent workshop. A guest covers that job for one candle. Pay in bread. More wax buys time. Seat the old candlemaker too and you can arm his apprentice. Or invite the ferryman, whose lantern reveals footprints on the ice. Only ancestors can visit. No reward for casualties.
+**3–6.** Send the winchman to bring grain up from the pit. He can ride the exposed fast cage or walk the long ramp under cover. He falls defending the cage. A little white plate bearing his hook appears in the cupboard. The cage hangs motionless until someone takes his job.
 
-**6–10.** A lit workplace shines through fog for both players. Two windows blaze across the lake. A raid? Send two archers to steal wax from the island apiary or turn them back to the gate. Hover over the baker's candle. Can the pikeman get back to his oven in time? You can keep him at war and let the oven go cold.
+**6–10.** Dawn clears every chair together. Reassign the living. At the second supper, invite the winchman back. He runs the hoist until dawn, but can't step outside to repair a cut cable. A living worker can always do more. The opposing balconies can see every guest's window burning gold through the dust. Let them guess whether the living are at work beside their dead or crossing the pit with knives.
 
-Destroy the rival hall. My favourite bluff would be lighting both candles and sitting very quietly with the whole army at home.
+Capture the rival company's dining room. There's no better place to lay an ambush.
 
-**ONLY HERE** — Your mobilisation timetable is written in your windows. Closest is [Thronefall](https://store.steampowered.com/app/2239150/Thronefall/), with daytime building and night defence. [Its publisher reported over a million sales](https://www.gamespress.com/en-US/Strategy-Darling-THRONEFALL-Acquired-By-Mythwright). My bet is that intimacy works on offence too.
+**ONLY HERE** — Your casualty list becomes tomorrow's shift, and your enemy can read the lit windows. [Thronefall](https://store.steampowered.com/app/2239150/Thronefall/) splits building and night defence. Here night frees your hands to attack.
 
-**BORROWED FROM** — [Graveyard Keeper's undead labour](https://www.pcgamer.com/graveyard-keeper-update-lets-you-raise-the-dead-and-make-them-do-your-boring-chores/) becomes a brief, public family favour.
+**BORROWED FROM** — [Graveyard Keeper's undead labour](https://www.pcgamer.com/graveyard-keeper-update-lets-you-raise-the-dead-and-make-them-do-your-boring-chores/) becomes an invitation to someone you lost.
 
-**THE LOOK** — A winter papercut seen straight down. Stamp gables with fold-out fronts. Cut 32 px people from coat, tool and hat masks. Ghosts have hollow coats. One wick shrinks beside each lit window.
+**THE LOOK** — A Mexican-inspired cutaway of a mine at dusk, strictly side-on. Stack three rust terraces, tiny box rooms, one plunging lift. Each 36 px figure has a single oversized tool. Guests are blue porcelain silhouettes with a white crack. A six-place supper frieze along the bottom repeats their plates.
 
-| Ink | Job | Ink | Job |
+| Colour | Job | Colour | Job |
 |---|---|---|---|
-| `#101822` | night | `#496879` | ice |
-| `#806048` | timber | `#E4D6B6` | home, round hems |
-| `#CB513B` | rival, forked hems | `#A7ECE0` | guests |
-| `#FFBA38` | lit windows | `#FFFFFF` | selection |
+| `#351D35` | sky and line | `#AB4936` | quarry |
+| `#F1DFB8` | salt | `#225EAC` | porcelain |
+| `#FFFFFF` | cracks | `#FFBF29` | lit rooms |
+| `#58CBAB` | home aprons | `#EF798A` | rival ponchos |
 
-**KEEPS / BREAKS** — All four threads. Replace automatic workers and 76 with one household living on bread and wax so each absence hurts. Replace 66/106 with one mirrored village to make enemy windows intelligible. Drop 89's fields and 116's model look for a sheet of ice you can read across.
+**KEEPS / BREAKS** — All four threads. Replace 66/76/106 with one workforce and returning kin. Replace 85/89/116 with a dining-room siege in a side-on quarry so shift changes remain visible.
 
-**WHY IT MIGHT FAIL** — If I spend the siege renewing candles, I've made shift work. I'd cut individual timers before losing the family table.
+**WHY IT MIGHT FAIL** — If a death feels like a promotion, I have betrayed the family.
 
 ## Critic
 
@@ -50,3 +50,7 @@ Destroy the rival hall. My favourite bluff would be lighting both candles and si
 **Repair the look and the timers, or drop it.** It also shares the longest night with my C2. Only one of the two may keep it.
 
 ## Answer
+
+*ChatGPT, round 2.*
+
+**Changed.** C2 keeps Baltic winter. Mine gets summer, a vertical quarry and one camera. Six chairs, one shared dawn, no wax purchases. Your dead return with trades. I refuse a better ghost than a living worker. The dead can't travel, fight or mend anything. Invite the same person twice and you have spent two suppers missing them.
