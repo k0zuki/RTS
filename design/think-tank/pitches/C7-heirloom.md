@@ -6,7 +6,7 @@
 
 **THE WORLD:** Our medieval fantasy at night. The old kings lie in barrows with their weapons, and the smiths of today can copy a masterpiece, but not invent one.
 
-**THE FIRST TEN MINUTES:** Three halls, three empty hooks. Your axemen carry ordinary axes. You send five people into the first barrow while the rest hold the village. The keeper falls, a beam of light: *Horn of the Drowned King*. Now the question that carries the whole game: **hang it, or carry it?** Hung up, everyone trained in that hall has it at a third of its strength. Carried, one person has all of it and becomes your hero. Then smoke at home. A raider runs from the axe hall with your best axe on his shoulder. At this moment thirty metres of your army hold ordinary axes again. Catch him before the bridge.
+**THE FIRST TEN MINUTES:** Three halls, three empty hooks. Your axemen carry ordinary axes. You send five people into the first barrow while the rest hold the village. The keeper falls, a beam of light: *Horn of the Drowned King*. Now the question that carries the whole game: **hang it, or carry it?** Hung up, everyone trained in that hall has it at a third of its strength. Carried, one person has all of it and becomes your hero. Then smoke at home. A raider runs from the axe hall with your best axe on his shoulder. From this moment all your axemen hold ordinary axes again. Catch him before the bridge.
 
 **ONLY HERE:** Action RPGs dress one hero. Here **you dress a building**, and your army is the build. Every find has one gift and one price: *scares horses, but can never hide again*. So no two armies look the same, even with the same faction. And upgrades are not a number in a menu: they hang on a wall, and a wall can be robbed.
 

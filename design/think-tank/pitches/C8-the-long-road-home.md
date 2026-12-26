@@ -16,7 +16,7 @@ Closest: [Cataclismo](https://store.steampowered.com/app/1422440) builds by day 
 
 **THE LOOK:** A Persian miniature in a gold frame: lapis sky, pink hills, flowers in the sand, everyone from the side. `#1F3F8F` `#D9A441` `#F2E3BF` `#E9A79A` `#BE2F2B` `#3FA7A3` `#2F5D4A` ink `#1C1A2B`. **Made by:** wagons from parts: one chassis, twelve loads.
 
-**KEEPS / BREAKS:** All four threads; leaving home becomes taking it along. Breaks one main hall (62), building freely, and the match against an equal opponent: this is a journey for one player.
+**KEEPS / BREAKS:** All four threads; leaving home becomes taking it along. Breaks one main hall (85), building freely, and the match against an equal opponent: this is a journey for one player.
 
 **WHY IT MIGHT FAIL:** Only the nights count and the days become a loading screen. And it is the least traditional of my four.
 
