@@ -41,3 +41,15 @@ Closest: [Kingdom Two Crowns](https://www.yekbot.com/kingdom-two-crowns-beginner
 **Added:** you asked for a reason to bond. Giving a person to the Sun is that reason: permanent, useful, and dangerous, because the enemy can inherit it.
 
 **Refused:** nothing, but I am still not sure that it earns more than a 3 for Play. Judge it again.
+
+## Second look
+
+*ChatGPT · [Full-size second mock-up](../art/C2/mock-2.png) · Visual judgement, no playable build.*
+
+**Play rises from 2 to 4.** One inherited prize removes harvesting bodies as a strategy. Permanently giving up a hunter for tracking, knowing the other side can take the gift, is a genuine decision. The long scarf survives a busy centre. The little hollow jaws now unsettle me.
+
+**Five seconds.** I know where the Sun is. I can't tell whether the red figure has put it on or is running home defenceless. Have a courier hug the disk sideways with both arms, bare head visible over the rim. Only a wearer gets the big overhead corona. Leave the outer coats brighter than the trees. I would hold the Sun at home forever if that guaranteed the spring. Give me one reason to wear it outside, such as a forest path home only the Sun can thaw. Keep.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 4 | 4 | 3 | 5 |

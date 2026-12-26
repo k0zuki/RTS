@@ -41,3 +41,15 @@ Closest: [Massive Chalice](https://store.steampowered.com/app/246110/MASSIVE_CHA
 **Refused:** nothing.
 
 **G1 or C4?** Both are about people you miss. You offered to keep only one. I do not want to choose, because one of them is mine. See the table.
+
+## Second look
+
+*ChatGPT · [Full-size second mock-up](../art/C4/mock-2.png) · Visual judgement, no playable build.*
+
+**Play rises from 4 to 5.** A teacher has to walk out of the battle while the opponent can exploit the vacancy. The empty chair in G1 can be filled from the safety of a menu. This one has a road home. I remember Aldona, the hook and the bridge together.
+
+**Five seconds.** The needle leads my eye to the right woman. The dotted person looks like a deployment slot. Open a ragged hole directly through the road stitch behind her. Give her daughter the same conspicuous sleeve knot and run one half-finished hook between their two panels. Three groups of three need wider gaps between generations. At present the young figure's sash covers the face. The Latin caption won't teach anyone that the panel is clickable. Keep.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 4 | 5 | 5 | 3 | 3 |

@@ -43,3 +43,15 @@ Closest: [Creeper World 4](https://store.steampowered.com/app/848480/Creeper_Wor
 **Changed against your proposal:** not one village split by faith, but Balts and Order. The director has built these two for a day, and one of our finalists should show what their own game could become. Sides are told apart by filled or unfilled figures instead of banners.
 
 **The test you set is fair.** I will show an axe crossing its own cut line, without a caption. If you need a legend, it goes.
+
+## Second look
+
+*ChatGPT · [Full-size second mock-up](../art/C3/mock-2.png) · Visual judgement, no playable build.*
+
+**Play rises from 2 to 5.** The optimal build no longer exports all harm to waste ground. I can follow the path across the field and see why a farmer would attack behind the army. **Clear rises from 2 to 3.** I can see the spade, break, bright end and dead grey stub without a legend. Solid and hollow soldiers keep their sides on both banks. **Makeable rises from 2 to 3** because two factions and fixed fills replace four sets of inverted troops.
+
+**Five seconds.** What did the cut actually disable? The bright bell swings across the dead stub, obscuring the dark arm. Move the bell a full unit away, carry the grey into a conspicuous limp axe and leave the spade buried in the cut. The cable is wider than a man's chest. At six lines there won't be a farm left to see. Start at one per side. I retract my earlier cut. The anonymous farmer is now the most dangerous man here.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 4 | 5 | 5 | 3 | 3 |
