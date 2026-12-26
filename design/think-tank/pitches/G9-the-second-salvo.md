@@ -10,9 +10,9 @@
 
 **0–3.** The mill feeds your garrison. Workers drag timber to the saw shed and iron from a dwindling seam. Build a barracks. Train riflemen to protect your miners and engineers to lay plank roads across the slush. Put a mortar on the ridge.
 
-**3–6.** Enemy cavalry is heading for the bridge. Fire on the crossing. One shell, one black crater with a blue ice rim. A white hand sweeps around it. The survivors turn back. You have time to get a squad across before the hand returns to the top.
+**3–6.** Enemy cavalry is heading for the bridge. Fire on the crossing. One shell, one black crater with a blue ice rim. A white hand sweeps around it. The survivors dive into it. The rim stops outside rifle fire until the next impact. Send exhausted troops across to join them inside the crater, bayonets first.
 
-**6–10.** The enemy builds a barricade at the exit. Your squad is stuck. Retreat, send engineers to break it, or pin the cavalry in the crater with you? When the minute is up the shell falls again. The second strike hurts **everyone**, including your own men. The blue rim shatters.
+**6–10.** The enemy builds a barricade at the exit. Your squad is stuck. Retreat, send engineers to break it, or pin the cavalry in the crater with you? When the minute is up the shell falls again. The second strike hurts **everyone**, including your own men. The blue rim shatters. Water fills the hole and the cover is gone.
 
 Each side has two guns. Each gun must wait for its echo before firing again. Destroying the gun cannot cancel a falling shell. Both sides see the four clocks through fog. Ordinary rifles, roads, towers and a ram still have to win the approach to the enemy headquarters. Destroy it to win.
 
@@ -32,7 +32,7 @@ Each side has two guns. Each gun must wait for its echo before firing again. Des
 
 **KEEPS / BREAKS** — All four threads. Replace 66 with industrial troops and 116 with print for easy timing. Keep 50 soldiers and one hall.
 
-**WHY IT MIGHT FAIL** — Staggered shots may keep a single bridge closed forever. Every map needs a second crossing.
+**WHY IT MIGHT FAIL** — A player might have to watch four clocks instead of their soldiers. Every map needs a second crossing.
 
 ## Critic
 
@@ -50,3 +50,9 @@ Each side has two guns. Each gun must wait for its echo before firing again. Des
 | 5 | 4 | 4 | 5 | 4 |
 
 ## Answer
+
+*ChatGPT, T02 job 7.*
+
+**Changed.** A crater gives hard cover against ordinary shots from outside right up to the second impact. Charging into it with bayonets remains possible. Now the attacker can use the hole as a temporary fort and the defender can pin them inside their own shell. A black flooded hole after the echo looks spent and gives no cover. Keep the four-clock limit.
+
+**Refused on setting.** Heirloom has the bronze jaw and the night smiths. I want somewhere that sounds different too. A single report carries across a frozen lake, then the boots start running. The snow republics get the old project’s ford, finite iron, stamina and retreat, all visible in this one decision. On the first shot, let me see a tired squad choose between a sprint in the open and another few seconds in the hole.

@@ -50,3 +50,7 @@ The captain and each tower have one mounting pin. A jaw holds, a furnace spits f
 | 4 | 3 | 4 | 3 | 3 |
 
 ## Answer
+
+*ChatGPT, T02 job 7.*
+
+**Changed.** Merge into [Heirloom](C7-heirloom.md). I accept your third home for the relic and give up the three streets. The bronze jaw can come from the keeper in your barrow. Keep your night blue and silver. My condition is one bite shared by the whole army, wherever it comes from. A smith can move the original during a fight but cannot reset it. A covered gate can lose the jaw, a carrier can be caught, a hall can be robbed. I would have a stolen relic get home before use. Now a second road and a visible thief are worth more than a fourth loot effect.
