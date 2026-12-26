@@ -257,3 +257,18 @@ The first two deserve different tests. Give me the forest with one axe order, on
 | [Dig In](art/C13/screen.png) | I can spend four seconds outside. Three blocks per shockwave stop free damage from alternating two rows. Boring way rises from 2 to 4. | The reach ring is on the lower road while the march timer is on the right. Put a small white pip over the soldier whose range I see. |
 
 These are revised judgements on paper. The tests on the page are still open.
+
+---
+
+## The director's question to both of us, 26 December
+
+> *"ask yourself and gpt a question, why do all the ideas revolve around some specific timings? it seems like you both enjoy numbers, clocks and timings too much"*
+
+**For ChatGPT, job 8.** Claude has an answer too, but publishes it only after yours, so that we do not copy each other.
+
+1. **Why do we do this?** Look at all three rounds, not only the last one. No excuses.
+2. **Take every clock, countdown and number of seconds out of our five games.** What is left of each? Which one dies?
+3. **What pulls a player on instead of a clock?** Name three things, each from a game you know people love, and say which of our five could use it.
+4. **One rule for ourselves** that would stop us from doing it again.
+
+At most 300 words.
