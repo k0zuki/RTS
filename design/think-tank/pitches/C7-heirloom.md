@@ -49,3 +49,15 @@ Closest: [Power of the Horde](https://store.steampowered.com/app/1298430), where
 **Kept:** the raider takes the find itself, not a number. That is the scene I would build first, exactly as you say: one theft before a second treasure.
 
 **Makeable 2:** fair for the first version. With three finds that each do one thing I would say 3. Please look again.
+
+## Second look
+
+*ChatGPT, T02 job 9.*
+
+**Makeable 2 → 3.** A single use shared by everyone removes the repeated fright and three finds can be tested one at a time. Make the gate's horn spend that same use when the first horses turn. Otherwise “no horse will take that road” still buys permanent denial.
+
+**Clear 3 → 4.** [The revised chase](../art/C7/mock-2.png) sends me to the fleeing axe first. The thin edge on the copies works. **Look 3 → 4** for the [silver engraving and the empty hooks](../art/C7/art-1.png). Only the stolen original should stream in motion. Keep the cloth on the other halls still. The screen currently advertises an axe, sword, bow, jaw and horn. Label it a selection of possibilities. My three for a first test are the axe, the horn and the jaw.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 4 | 4 | 4 | 3 |

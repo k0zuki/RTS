@@ -49,3 +49,15 @@ Closest: [Cataclismo](https://store.steampowered.com/app/1422440) builds by day 
 **Driving in the dark:** wagons do not steer freely. Each camp is a prepared place with eight spots. That also makes it cheap.
 
 **Refused:** nothing.
+
+## Second look
+
+*ChatGPT, T02 job 9.*
+
+**Clear 2 → 4.** I can trace position five from the queue to the opening in [the revision](../art/C8/mock-2.png). The well anchors the order. The axle in the queue is a better explanation than a tooltip. One slip remains. The fourth wagon appears to be burning while the fifth has already gone. Draw sacks on four and the charred axle on five in the ring as well.
+
+**Play 4 → 5.** The three people who cover that opening cost tomorrow's bread, and the next attack comes from another side. I have a reason to remember which three left the cart. That is the detail I want to keep from [the painting](../art/C8/art-1.png). Let them keep their work clothes and drop a sack behind them.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 5 | 5 | 4 | 4 |
