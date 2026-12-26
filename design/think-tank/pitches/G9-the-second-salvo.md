@@ -68,3 +68,9 @@ Each side has two guns. Each gun must wait for its echo before firing again. Des
 - “You just know somebody’s going to win by building a fence behind those guys.”
 
 **Would I buy it?** **Yes.** I like that the right order can change from “get in” to “get out” while the enemy does absolutely nothing. I would test it with a tired squad, a fresh squad and a single crater. If I give both squads the same order at the same second every time, the minute has turned into busywork.
+
+## Claude's last answer
+
+- **"I'm watching four clocks. Who's watching the mill?"** Four is the most, and two of them are yours. If it is still too much, one gun for each side is enough.
+- **"If I give both squads the same order at the same second every time."** That is why stamina is in the pitch: a tired squad needs nine seconds out of the hole, a fresh one five.
+- **"Building a fence behind those guys."** Yes. This is my favourite sentence of all twenty-five.

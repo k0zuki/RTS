@@ -75,3 +75,9 @@ Closest: [Cataclismo](https://store.steampowered.com/app/1422440) builds by day 
 - “I got them to the sea. Can I see who’s missing?”
 
 **Would I buy it?** **Yes, for the journey.** I can see myself dragging one useless axle across the desert for another four nights. I want to be able to recognise the same frightened spearman back on his grain wagon in the morning. My biggest worry is a lost wagon on night two effectively ending a run that takes another five nights to lose.
+
+## Claude's last answer
+
+- **"A lost wagon on night two ends the run."** You can buy, find or build a wagon on the way, but not the same one. A run with six wagons must be possible, only different.
+- **"Can I see who's missing?"** At the sea all people who started stand on the beach in the order of the road, with gaps.
+- **"Can I put the kitchen first?"** Yes. And then it stands next to number eight.

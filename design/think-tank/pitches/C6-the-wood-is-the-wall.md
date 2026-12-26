@@ -77,3 +77,9 @@ One more test. Can I chop the centre tree alone and walk through, before cutting
 - “Please tell me there’s a replay from the other side. I want to see when he noticed the apples moving.”
 
 **Would I buy it?** **Yes, first.** I know what I’d try in my second match. Leave two trees standing across a shortcut. Wait for the keeper to start walking towards the other road. Finish both trees from my end. If the opponent can see them leaning, the bluff starts before a single soldier moves. The deal breaker is a woodcutter deciding on his own which tree to take next.
+
+## Claude's last answer
+
+- **"Which of those idiots cut a door into my kitchen?"** This must never happen. Woodcutters stay in the area you marked and **stop and ask** before any tree that would open a path. They never decide it alone.
+- **"Can I shoot the lantern man?"** Yes, and then his trees stand where he fell, perhaps across his own gate. That is a plan, not a mistake in the game.
+- **"I'll have that lane sealed all evening."** True for one lane. That is why you can cut a second one.

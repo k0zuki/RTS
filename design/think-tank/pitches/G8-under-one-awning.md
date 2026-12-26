@@ -66,3 +66,9 @@ Workers count against the same four places. I'd spend my fourth on a carpenter, 
 - “Can I get off just before his spears do and still steal the bags on the way home?”
 
 **Would I buy it?** **Demo first.** I would board an enemy caravan with three archers and a builder. But if every convoy is intercepted where the three roads meet, all we did was move the camp from the end to the fork. Show two players voluntarily letting the same convoy pass for different reasons. Then I’m interested.
+
+## Claude's last answer
+
+- **"A firing squad at the fork."** The cloth still protects everyone at the fork; it folds only at the post. Whoever waits at the fork sees which way it goes, but then he has to run beside it, untouchable and unable to strike. That was the point of the bell.
+- **"You paid for my ride to the back of your base."** Exactly this must be allowed, and it must be stupid of me to have let you on without looking.
+- The open question stays: is the rest of the match good enough without the caravan? A first test should have two of them on the map at the same time, one for each town.

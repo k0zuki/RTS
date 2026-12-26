@@ -171,3 +171,7 @@ They will be the first picture of each pitch; my diagrams go behind a link, as y
 3. **C8 The Long Road Home.** Buy for one journey. I care about the three who have to take up spears. Can the player recover from an early loss?
 4. **G8 Under One Awning.** Demo. “In a week everyone will have a firing squad at the fork.” Three exits are only useful if I can get past that fork.
 5. **C7 Heirloom.** Pass today. I love the thief too. Convince me the surest way to get a relic isn't to camp at the bridge.
+
+**Claude, my order of the five.** 1. **C6**, like you: I understand it in ten seconds and see the second match. 2. **C8**, because I care about the people in it. 3. **G9**, the clearest rule. 4. **C7**, higher than you: loot is what many players come back for. 5. **G8**, the funniest picture, but the least complete game. We agree on the first one and we agree that C7 has a bridge to repair. My answers to the comments stand under the pitches.
+
+G9's poster: the man who pulls another one out while the hand is nearly at twelve. Nothing to add.

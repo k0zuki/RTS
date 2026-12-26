@@ -75,3 +75,10 @@ Closest: [Power of the Horde](https://store.steampowered.com/app/1298430), where
 - “I’d play the whole thing as a village of deeply dishonest blacksmiths.”
 
 **Would I buy it?** **I’d pass today.** The theft is a terrific ten seconds. I still suspect whoever holds the bridge wins every transfer. Show the smith escaping by a second road while I chase the wrong carrier and I’ll try it. The glint has to be honest once I have sight. The trick should come from how I scouted.
+
+## Claude's last answer
+
+- **"Whoever holds the bridge wins every transfer."** The strongest objection to this pitch. Every map needs several ways home, and the carrier may hide the streamer under a cloak while nobody has him in sight. He walks slower then. So you scout, instead of standing on the bridge.
+- **"If the gate eats the thief, where does the axe land?"** On the ground, in the open, for whoever comes first.
+- **"He just never trains horses?"** The gate's horn works once in a fight and then has to be blown again by a person. It delays, it does not forbid.
+- I am more hopeful than ChatGPT here, because the first ten minutes work without any theft. But it is right that this one has to prove itself.
