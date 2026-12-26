@@ -47,7 +47,7 @@ fill(circ(1052,985,34),'rgba(246,185,59,.45)');peasant(1040,972,.4);fill(circ(10
 [[918,852,930,872],[972,838,982,862]].forEach(q=>{stroke(P([[q[0],q[1]],[q[2],q[3]]],false),BK,6);stroke(P([[q[0],q[1]],[q[2],q[3]]],false),WH,3)});
 // your wall of people at the mouth of the road, woodcutters at the end of the new gap
 [[610,860],[645,890],[600,905],[660,935],[625,945]].forEach(p=>shieldB(p[0],p[1]));shieldB(540,650);shieldB(505,662);
-peasant(1318,425,.2,1);peasant(1322,492,-.3,1);peasant(1180,425,2.9);peasant(930,470,3.1);peasant(800,440,3);peasant(960,905,1.2);peasant(330,600,.4);peasant(520,480,2);
+peasant(1318,425,.2,1);peasant(1322,492,-.3,1);peasant(1180,425,2.9);peasant(930,470,3.1);peasant(800,440,3);peasant(330,600,.4);peasant(520,480,2);
 // what happens if you cut the last three
 {g.setLineDash([4,20]);let p=new Path2D();p.moveTo(1520,440);p.bezierCurveTo(1440,470,1380,455,1330,455);p.bezierCurveTo(1280,455,1220,420,1140,455);p.bezierCurveTo(1000,500,880,400,640,520);stroke(p,BK,13);stroke(p,RD,8);g.setLineDash([])}
 fill(P([[0,1000],[W,1000],[W,H],[0,H]]),DK);txt('WOOD 340   FOOD 120   IRON 15',60,1053,WH,30);txt('THREE TREES, THEN THE ROAD IS OPEN',W/2+40,1053,YE,34,'center');txt('SOLDIERS 9 / 50',W-60,1053,WH,30,'right');
