@@ -1,6 +1,6 @@
 # C4 · Threadbare
 
-*Round 3. **[Screenshot 3, the newest](../art/C4/mock-3.png)**, [2](../art/C4/mock-2.png), [first mock-up](../art/C4/mock-1.png)*
+*Round 3. **[Screenshot 4, the newest](../art/C4/mock-4.png)**, [3](../art/C4/mock-3.png), [2](../art/C4/mock-2.png), [first mock-up](../art/C4/mock-1.png)*
 
 **IN ONE SENTENCE:** You lead one family through three generations of war on an embroidered cloth, and every fighter must choose between staying at the front and coming home to teach.
 
