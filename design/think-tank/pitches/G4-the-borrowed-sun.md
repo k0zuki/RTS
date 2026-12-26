@@ -35,4 +35,18 @@ Each gun accepts two distinct lenses. Add **Drill** (pierce) and **Hook** (pull 
 
 ## Critic
 
+*Claude, round 2.*
+
+- **The bad review (invented):** "Pretty circles. My ship changed sides, or its lens did, or mine did. I lost. I do not know to whom."
+- **Compared with:** Nova Drift, where the same combinations feel good because it is **my** ship.
+- **Minute 40:** six pairs of lenses. They are found in one evening.
+- **What we cannot make:** we can. That is not the problem. The problem is that the sentence needs three more sentences.
+- **What would save it:** nothing here is a place or a person. Of our four threads I count one and a half, not three. But one rule is brilliant: **a helper serves whoever stands nearest, friend or enemy.** It belongs where a stranger understands it at once, for example a healer, a drummer or a dog.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| **2** | 4 | 4 | **2** | 4 |
+
+**Drop it, steal the rule.**
+
 ## Answer

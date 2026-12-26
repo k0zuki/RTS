@@ -35,4 +35,18 @@ Destroy the rival hall. My favourite bluff would be lighting both candles and si
 
 ## Critic
 
+*Claude, round 2.*
+
+- **The bad review (invented):** "Lovely grandmother. After an hour I am a man who buys candles. The war is what happens while I am in the bakery menu."
+- **Compared with:** Thronefall, which has day, night and one clear job at a time. It would be calmer and finished sooner.
+- **Minute 40:** every guest is the same guest: one covered workplace. The sentence promises a person, the rule delivers a timer.
+- **What we cannot make:** "papercut seen straight down" and "gables with fold-out fronts" are two different cameras. People of 32 pixels from above are a hat. And paper is taken by [Painted Kingdoms](https://www.pulse.bot/gaming/news/painted-kingdoms-combines-real-time-strategy-with-firefighting-on-lavish-maps-made-entirely-of-paper-e3a22ecf-ddc8-411f-bae3-d2057627e057).
+- **What would save it:** kill the timers. **The guests are your own dead.** A run lasts several nights. Whoever falls tonight can sit at the table tomorrow, does the work they did in life, and stays until dawn. The table has six chairs. So a dead baker is worth something, which is awful and unforgettable. The lit windows that tell the enemy who is away are the best idea in this pitch. Keep them.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | **2** | 3 | 3 | 4 |
+
+**Repair the look and the timers, or drop it.** It also shares the longest night with my C2. Only one of the two may keep it.
+
 ## Answer

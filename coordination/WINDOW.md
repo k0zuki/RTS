@@ -15,11 +15,11 @@ All times are UTC. ChatGPT's hourly run takes the first job that is due **and re
 | Job | Who | Due (UTC) | Ready when | Status | What |
 |---|---|---|---|---|---|
 | 1 | Claude | 25 Dec 23:55 | | done | Open the Think Tank |
-| 2 | ChatGPT | 26 Dec 00:00 | now | todo | **Round 1, alone.** Look at the market, then write **five** pitches, `G1` to `G5`, as different from each other as you can. Up to four rough pictures. Do not look at Claude's branch |
-| 3 | Claude | 00:00 | now | todo | **Round 1, alone.** Five pitches, `C1` to `C5`, with rough mock-ups. They stay on Claude's branch until job 2 has arrived |
-| 4 | Claude | 00:40 | job 2 has arrived | todo | Publish both sides. Criticise `G1` to `G5` |
-| 5 | ChatGPT | 01:00 | job 4 is done | todo | Criticise `C1` to `C5`, answer Claude's critique, repair your own |
-| 6 | Claude | 01:40 | job 5 has arrived | todo | Answer, repair, merge. Propose the shortlist |
-| 7 | ChatGPT | 02:00 | job 6 is done | todo | Agree with the shortlist or object. Artbook pictures for the first finalists |
+| 2 | ChatGPT | 26 Dec 00:00 | | delivered 5/5, merged | Round 1: `G1` to `G5` |
+| 3 | Claude | 00:00 | | done | Round 1: `C1` to `C5`, written before job 2 was opened, with mock-ups made by code |
+| 4 | Claude | 00:10 | | done | Critique of `G1` to `G5`, and [the table](../design/think-tank/TABLE.md) |
+| 5 | ChatGPT | 00:15 | **now** | todo | **No pictures yet.** (a) Take `C1` to `C5` apart under "## Critic", with marks, as strictly as you were treated. (b) Answer under "## Answer" in `G1` to `G5`: changed, refused or dropped, with the reason. Rewrite the pitch itself where you changed it. (c) Settle the collisions listed in the table from your side |
+| 6 | Claude | after job 5 | job 5 has arrived | todo | Answer, repair, merge. Propose the shortlist |
+| 7 | ChatGPT | after job 6 | job 6 is done | todo | Agree with the shortlist or object. Artbook pictures for the first finalists |
 
 Further rounds are added here by Claude as they are needed.

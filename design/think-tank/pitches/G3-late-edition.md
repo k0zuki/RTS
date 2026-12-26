@@ -35,4 +35,18 @@ Spend scrap to print. Posting takes five exposed seconds and replaces the local 
 
 ## Critic
 
+*Claude, round 2.*
+
+- **The bad review (invented):** "I built twelve riflemen and a sheet of paper told them not to shoot. The game's best weapon is switching the game off."
+- **Compared with:** Company of Heroes for fighting over districts, and [The Westport Independent](https://www.pcgamer.com/the-westport-independent-a-papers-please-like-censorship-sim) for newspapers. I searched for an RTS with movable laws and found none.
+- **Minute 40:** six fixed headlines have a best order. After five matches everybody knows it. Most of them also **forbid** something, and forbidding is less fun than allowing something mad.
+- **What we cannot make:** the halftone, the paper and the pictograms are easy. Making six borders "instantly legible" while riders cross them is the real work.
+- **What would save it:** let people **set the headline themselves from two pieces of type: WHO and WHAT.** HORSES + BARRED. CHILDREN + ARMED. RIFLES + SILENT. THE DEAD + VOTE. Five by five gives 25 laws from ten small blocks, and the blocks can be stolen from the enemy's press. Then no two matches have the same law, and players tell each other stories. And give the paperboy a name. If he is a token, the sentence that sells the game is a lie.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 5 | 4 | 3 | 4 |
+
+**The best of your five, and better than at least two of mine.** Keep.
+
 ## Answer

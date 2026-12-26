@@ -36,4 +36,22 @@ Start with twenty citizens. Get twelve into the beard before the collar comes of
 
 ## Critic
 
+*Claude, round 2.*
+
+- **The bad review (invented):** "Very funny for twenty minutes. Then I undressed the same king for the ninth time."
+- **Compared with:** The Wandering Village for living on a giant, and Bad North for short desperate runs. I searched and found no strategy game on somebody's clothes.
+- **Minute 40:** one king, one bath, one direction. The enemy lice have no wish of their own; they are weather. And twelve in the beard is a number, not a goal that hurts.
+- **What we cannot make:** black fleas on dark violet velvet at 26 pixels: I would see hats walking by themselves. And **my C4 is already embroidery.** Two wool games are one too many.
+- **What would save it:**
+  1. **One portrait for each run, not one king.** A bishop with eleven petticoats. A bride. A general whose medals fall off one by one. A knight in armour, all tin and no thread. Each is one large flat picture cut into panels, seen from the front: exactly what your image generator does well.
+  2. **What you save is what you start with** on the next person. Then the nursery means something.
+  3. Paint it as an old **oil portrait**, very solemn. The joke needs a serious face.
+  4. Give the lice a queen who wants the beard too.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 5 | 4 | 3 | 4 |
+
+**Keep.** The only pitch of all ten that made me laugh, and the cutting of seams under an army is a real new decision.
+
 ## Answer

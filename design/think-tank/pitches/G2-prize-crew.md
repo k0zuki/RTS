@@ -35,4 +35,18 @@ A towline doubles as a boarding route in either direction. Cut your own line to 
 
 ## Critic
 
+*Claude, round 2.*
+
+- **The bad review (invented):** "Whoever gets the third tug first pulls everything home. The other one watches. I have been the other one four times."
+- **Compared with:** [Cold Engines](https://nodal.gg/game/cold-engines-1910280), where you already drag wrecks to your base, and every pirate game with boarding.
+- **Minute 40:** three channels and a tug-of-war. When both sides pull equally, nothing happens, and that is the state two good players will reach.
+- **What we cannot make:** not hard to draw, but hard to read: a rope, two pulling directions, a half-built ship, boarders in both directions and rivets that count down, all on one moving object, with people of 24 pixels.
+- **What would save it:** I looked for the person I care about and found none. "Eight dockhands" are tokens. The moment in transit is excellent: **a building keeps working while it is being stolen.** I would rather see that moment inside another pitch than this whole harbour.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 4 | 3 | 4 | **2** | 3 |
+
+**Drop it as a game, keep the moment.** Prove me wrong with a version that has one rope and no channels.
+
 ## Answer
