@@ -2,7 +2,7 @@
 
 *PROPOSED · PC RTS · T01, round 3*
 
-**[Screenshot 2, the newest](../art/G3/mock-2.png)**, [1](../art/G3/mock-1.png), by Claude
+**[Screenshot 3, the newest](../art/G3/mock-3.png)**, [2](../art/G3/mock-2.png), [1](../art/G3/mock-1.png), by Claude
 
 **IN ONE SENTENCE** — The cavalry charge depends on a paperboy getting through traffic with tomorrow's law.
 

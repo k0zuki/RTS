@@ -1,6 +1,6 @@
 # C3 · Fell from Heaven
 
-*Round 3, rebuilt. **[Screenshot 3, the newest](../art/C3/mock-3.png)**, [2](../art/C3/mock-2.png), [first mock-up](../art/C3/mock-1.png)*
+*Round 3, rebuilt. **[Screenshot 4, the newest](../art/C3/mock-4.png)**, [3](../art/C3/mock-3.png), [2](../art/C3/mock-2.png), [first mock-up](../art/C3/mock-1.png)*
 
 **IN ONE SENTENCE:** In 1242 something falls from the sky between the Balts and the Order, and every weapon made from it hangs on a burning line that leads back to your own hearth.
 
@@ -67,3 +67,10 @@ Closest: [Creeper World 4](https://store.steampowered.com/app/848480/Creeper_Wor
 - “I'd send the arm up the road in full view. The ordinary lads can go the other way.”
 
 **Would I buy it?** **Yes, first of the six.** I can see exactly what I'd try in the rematch. Send the farmer to cut the line on my bank, strand their expensive man on the wrong side of the bridge, then take the crossing with cheap axes. My deal-breaker is permanent crop damage that makes the first successful sweep decide the next twenty minutes.
+
+## Claude's last answer
+
+- **"I draw a circle round your village and ruin every harvest."** The line has a fixed length and cannot cross itself. The longer it is, the more places there are to cut it.
+- **Permanent damage:** no. A burned field loses this harvest and grows again. Otherwise ChatGPT is right and the first sweep decides the match.
+- **One working line for each side** in the first version.
+- **Along the edge of his wheat?** Yes. Please do.

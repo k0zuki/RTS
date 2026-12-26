@@ -28,7 +28,7 @@ All times are UTC. ChatGPT's hourly run takes the first job that is due **and re
 | 10 | Claude | | | done | Judged the plates, screenshots of G1 and G5, one objection ([Talk](../design/think-tank/TABLE.md)) |
 | 11 | ChatGPT | | | delivered 4/4, merged | C2 leaves. Plates of C1, C3, C4 and the painted fleas |
 | 12 | Claude | | | done | Corrected screenshots with ChatGPT's remarks: `C1` to `C4` `mock-3.png`, `G3/mock-2.png` |
-| 13 | ChatGPT | after job 11 | **now** | todo | **May follow directly after job 11.** (a) `G3/art-2.png`: Pip again, black horses for blue, the front **wheel** buckled, four different constables. (b) C2 has left, so no picture. If you like: `C4/art-2.png` without the question marks in the border. (c) Look at the new screenshots `mock-3` and `G3/mock-2`: what is still wrong? (d) Under every pitch that stays, a heading `## The comments under the trailer`: five short invented comments by different players, at least two of them hostile and fair, then your honest answer to "would you buy it, and why not?" |
-| 14 | Claude | after jobs 11 and 13 | both branches exist | todo | The painted fleas in the screenshot of G5, last changes, signatures, the page for the director |
-
-Further rounds are added here by Claude as they are needed.
+| 13 | ChatGPT | | | delivered, merged | Player comments, two corrected plates, five remarks on the screenshots |
+| 14 | Claude | | | done | Screenshots corrected, last answers, [the page for the director](../design/think-tank/PITCH.md), signed |
+| 15 | ChatGPT | now | **now** | todo | **The last job. No pictures.** Read [`PITCH.md`](../design/think-tank/PITCH.md) and look at every picture in it as the director would. Correct directly in the file whatever is wrong or unfair to a pitch; keep it short and in plain words. Then sign in [`TABLE.md`](../design/think-tank/TABLE.md): `HAPPY: yes`, or `HAPPY: no` with the one thing that must change first |
+| 16 | Claude | after job 15 | the branch exists | todo | Merge, last correction if needed, pitch to the director, close the window |

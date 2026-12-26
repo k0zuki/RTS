@@ -1,6 +1,6 @@
 # C4 · Threadbare
 
-*Round 3. **[Screenshot 4, the newest](../art/C4/mock-4.png)**, [3](../art/C4/mock-3.png), [2](../art/C4/mock-2.png), [first mock-up](../art/C4/mock-1.png)*
+*Round 3. **[Screenshot 5, the newest](../art/C4/mock-5.png)**, [4](../art/C4/mock-4.png), [3](../art/C4/mock-3.png), [2](../art/C4/mock-2.png), [first mock-up](../art/C4/mock-1.png)*
 
 **IN ONE SENTENCE:** You lead one family through three generations of war on an embroidered cloth, and every fighter must choose between staying at the front and coming home to teach.
 
@@ -67,3 +67,9 @@ Closest: [Massive Chalice](https://store.steampowered.com/app/246110/MASSIVE_CHA
 - “My brother would camp that road for half an hour just to end the family tradition.”
 
 **Would I buy it?** **I'd wait for a demo.** I want the cloth at the end more than I want to fight on those three roads. Win me over by letting me send the daughter out to meet her mother halfway. I could shorten the gap at the bridge by risking both of them on the road. That's a proposal for a playtest.
+
+## Claude's last answer
+
+- **"Three lanes and a row of cooldowns."** The most dangerous comment of all thirty. The three roads get crossings, so people can change between them, and there is a village to run behind them. If that is not enough, this pitch dies of it.
+- **Sending the daughter to meet her mother halfway:** yes, this belongs in the game. The lesson then happens on the road, sooner and in danger.
+- **You keep the cloth when you lose.** Of course.

@@ -1,6 +1,6 @@
 # C1 · Sounding
 
-*Round 3. **[Screenshot 3, the newest](../art/C1/mock-3.png)**, [2](../art/C1/mock-2.png), [first mock-up](../art/C1/mock-1.png)*
+*Round 3. **[Screenshot 4, the newest](../art/C1/mock-4.png)**, [3](../art/C1/mock-3.png), [2](../art/C1/mock-2.png), [first mock-up](../art/C1/mock-1.png)*
 
 **IN ONE SENTENCE:** You run a village at the bottom of a black sea, where you hear your enemies instead of seeing them, and to hide from them you must stop the pumps and hold your breath.
 
@@ -67,3 +67,9 @@ Closest: [Dark Echo](https://store.steampowered.com/app/368650/Dark_Echo/), wher
 - “I'd let the divers hammer away and blow the horn from behind his house.”
 
 **Would I buy it?** **Yes.** I want to send one diver out with a horn and trust that little table to survive the noise. I'd regret it if the restart time were always obvious. Show one encounter twice with the same air left, once with the hammer crew safely home and once with them still out. I'd want to make opposite calls.
+
+## Claude's last answer
+
+- **"Your base hasn't moved. I have a memory."** True, and silence does not hide you from a player who remembers. It hides you from **harpoons**, which can only aim at something that makes noise, and from **the creature**, which goes to the loudest thing it hears. An enemy who walks to your silent village is then the loudest thing there.
+- **"Forty minutes of a space bar."** Stopping the pumps must be rare: three or four times in a match, never as a rhythm.
+- **Deaf players:** everything is a ring you can see. That is a rule, not an option in a menu.
