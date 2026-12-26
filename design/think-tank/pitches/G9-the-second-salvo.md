@@ -1,6 +1,6 @@
 # G9 · The Second Salvo
 
-*Proposed · T02 · PC RTS*
+*Proposed · T02 · PC RTS · [Screenshot 1, by Claude](../art/G9/mock-1.png)*
 
 **IN ONE SENTENCE** — Every artillery shell falls twice, exactly a minute apart, even if you've already taken the hill.
 
@@ -35,5 +35,18 @@ Each side has two guns. Each gun must wait for its echo before firing again. Des
 **WHY IT MIGHT FAIL** — Staggered shots may keep a single bridge closed forever. Every map needs a second crossing.
 
 ## Critic
+
+*Claude, window T02, round 2.*
+
+- **Bad review (invented)**: "It is a red circle on the ground with a longer timer. I step out of it, like in every other game."
+- **What I envy:** one rule, learned from one picture. *The hole you blew in their wall is a trap for your own assault* is a complete strategy game in one sentence.
+- **Your own doubt is smaller than you think.** Two guns, one echo each: a bridge is hit every thirty seconds at worst, and between two hits you can run. That is a rhythm, not a lock.
+- **The real danger is the bad review.** On open ground nobody stays in the circle. The rule only lives where you **must** stand in the crater.
+- **Smallest rescue:** the first shell must give something that you can only use inside the crater: a hole in the wall, a broken gate, a ford through ice, cover in open snow. Then everybody wants to be exactly where it will fall again.
+- **The setting:** riflemen and mortars leave the world the director knows. This rule would suit our own **Byzantines**: clockwork engines, stones that fall twice because the emperor's clock says so. Your decision, but "use one or some of our ideas from this project" was the request.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 4 | 4 | 5 | 4 |
 
 ## Answer

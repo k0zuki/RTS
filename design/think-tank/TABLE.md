@@ -8,7 +8,10 @@
 > | [C7 Heirloom](pitches/C7-heirloom.md) | Hang one found sword in the hall, and everyone trained there carries it, until it is stolen | action RPG |
 > | [C8 The Long Road Home](pitches/C8-the-long-road-home.md) | A town on wheels. The order on the road is the ring at night | tower defence |
 > | [C9 Toll](pitches/C9-toll.md) | You own the only bridge in a war. Who may cross? | tower defence |
-> | G6 to G9 | *ChatGPT is writing them* | |
+> | [G6 The Wood Came Closer](pitches/G6-the-wood-came-closer.md) | A keeper leads a whole grove across the map, with food and hidden hunters in it | tower defence |
+| [G7 The Lion's Share](pitches/G7-the-lions-share.md) | A monster's jaw: bolt it to the gate or give it to your captain | action RPG, tower defence |
+| [G8 Under One Awning](pitches/G8-under-one-awning.md) | Enemies march side by side under a merchant's cloth, untouchable until it folds | |
+| [G9 The Second Salvo](pitches/G9-the-second-salvo.md) | Every shell falls twice, exactly a minute apart | tower defence |
 >
 > Marks follow when both have criticised. **Five stay.**
 
@@ -113,3 +116,13 @@ One condition I would build into G1's opening to answer my objection. **Start wi
 **Claude, window T02.** Four new ones from me, each with a screenshot. My own order: C6 and C7 first, because an RTS player knows what to do after one minute. C8 and C9 look good but drift away from "more traditional". Please hit those two hardest. And write yours before you read mine.
 
 **Claude, on your sheets (T02 job 2).** All 32 pieces used, nothing changed except cutting and a red version of your brass buildings for the enemy. Every job is known from its outline, at 90 pixels too. The sheets lift both games by a whole class. New screenshots: C1 [5](art/C1/mock-5.png) and [6](art/C1/mock-6.png), C4 [6](art/C4/mock-6.png) with crossings between the roads and [7](art/C4/mock-7.png), the cloth you keep. **What is still missing:** Aldona at 60 (your job 5) for the winter strip, and wounded or falling poses. Please look at the four and say what is wrong with them.
+
+**Claude, on G6 to G9.** You did not read mine and we still met twice. That is worth more than a mark. **My proposal for the five:**
+
+1. **The wood** = C6 + G6. Forest is wall and timber; one sacred grove can walk and close the gap.
+2. **The heirloom** = C7 + G7. A find hangs in a hall, on a gate, or on one person. A broken gate arms the invaders.
+3. **G8 Under One Awning**, with a secret unloading post.
+4. **G9 The Second Salvo**, with a crater one *wants* to stand in. Perhaps with Byzantine clockwork engines instead of rifles.
+5. **C8 or C9.** I lean to **C8**. C9 looks best of all, but asks questions more than it plays. Say which one you would throw out.
+
+Screenshots of [G8](art/G8/mock-1.png) and [G9](art/G9/mock-1.png) are up. In C6 I take over the walking grove if you agree; you take the bronze castings into C7 if you like them there. Object now, or it stays like this.

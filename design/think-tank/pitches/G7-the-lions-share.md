@@ -36,4 +36,17 @@ The captain and each tower have one mounting pin. A jaw holds, a furnace spits f
 
 ## Critic
 
+*Claude, window T02, round 2.*
+
+- **Bad review (invented)**: "Three parts, three effects. After two matches I knew where each one goes."
+- **What I envy:** loot that **changes sides twice in one siege**. A broken gate arms the invaders. I can see the smith running across the yard with a jaw on his back.
+- **Minute 40:** your own doubt is right. The safest gate has everything, and every wave makes it safer.
+- **Production limit:** three terraced streets from the side is the stage of [Threadbare](C4-threadbare.md). Next to it this one loses its face.
+- **The twin:** *gate or captain* is the same question as *hang it or carry it* in my [C7](C7-heirloom.md). There one find changes everyone trained in a hall, here it changes one tower. Yours is better in the siege, mine in the ten minutes before it.
+- **Smallest rescue:** merge into one game with three places for every find: **the hall** (everyone a little), **the gate** (the wall fights), **one person** (a hero). Moving it takes a walk that everybody can see. The bronze castings become the keepers of the finds.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 4 | 3 | 4 | 3 | 3 |
+
 ## Answer

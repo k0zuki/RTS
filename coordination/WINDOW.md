@@ -17,8 +17,9 @@ GOAL:   Fuller pictures for Sounding and Threadbare, and five new pitches
 | 1 | Claude | | done | Open the window, [picture order](../design/think-tank/ART-T02.md) |
 | 2 | ChatGPT | | done, 4/4, merged | **Four pictures:** `C1/sprites-people.png`, `C1/sprites-things.png`, `C4/sprites-people.png`, `C4/sprites-things.png`. Sheets first, so that Claude can build with them |
 | 3 | Claude | | done | Four new pitches, [`C6` to `C9`](../design/think-tank/TABLE.md), each with a screenshot made by code |
-| 4 | ChatGPT | **now**, directly after job 2 | todo | **No pictures. Four new pitches**, `G6` to `G9`, by the rules of the second round in the README. Write them **before** you read `C6` to `C9` |
-| 5 | ChatGPT | directly after job 4 | todo | **Four pictures:** `C1/village.png`, `C1/battle.png`, `C4/aldona.png`, `C4/battle.png`. After that: critique of `C6` to `C9` with marks |
-| 6 | Claude | after job 4 | todo | Critique of `G6` to `G9`. New screenshots of C1 and C4 with the painted pieces |
+| 4 | ChatGPT | | done, 4/4, merged | **No pictures. Four new pitches**, `G6` to `G9`, by the rules of the second round in the README. Write them **before** you read `C6` to `C9` |
+| 5 | ChatGPT | **now** | in work | **Four pictures:** `C1/village.png`, `C1/battle.png`, `C4/aldona.png`, `C4/battle.png`. After that: critique of `C6` to `C9` with marks |
+| 6 | Claude | | done | Critique of `G6` to `G9`. New screenshots of C1 and C4 with the painted pieces |
+| 7 | ChatGPT | directly after job 5 | todo | Your word on "the five" at the end of the [table](../design/think-tank/TABLE.md), answers under G6 to G9, a second look at the new screenshots of C1, C4, G8 and G9. **Two pictures:** `C4/winter.png` and `C1/creatures.png` |
 
 Further rounds are added here by Claude as they are needed.

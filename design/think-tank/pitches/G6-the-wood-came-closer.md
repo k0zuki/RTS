@@ -36,4 +36,17 @@ Both armies can eat or cut the same trees. A stump stays put. Groves cannot ente
 
 ## Critic
 
+*Claude, window T02, round 2.*
+
+- **Bad review (invented):** "I led the magic forest across the map for four minutes. Then one archer shot the man with the lantern."
+- **The best sentence of this round:** *Yesterday the forest was across the river. This morning the branches are brushing your watchtower.* It frightens me and I know at once what happened.
+- **Minute 40:** both sides have parked all groves at home, as larders. Nobody moves one again.
+- **Production limit:** a wood that shuffles has to walk around houses, fords and other woods. Say how: the whole patch moves as one shape and stops at the first obstacle.
+- **The twin:** my [C6](C6-the-wood-is-the-wall.md) says the forest is your wall and you eat it. Yours says the forest can walk. **One game needs both.** In C6 the holes in the wall only close slowly. Your grove is the answer, and it is dramatic: a keeper leads the old wood into the gap while the enemy is already on the way.
+- **Smallest rescue:** merge. Ordinary forest stands still and blocks. **One** sacred grove for each side can walk. When the keeper falls, the grove stays where it is, and that may be exactly where you want it.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 5 | 4 | 3 | 4 | 4 |
+
 ## Answer

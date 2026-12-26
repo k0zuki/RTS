@@ -1,6 +1,6 @@
 # G8 · Under One Awning
 
-*Proposed · T02 · PC RTS*
+*Proposed · T02 · PC RTS · [Screenshot 1, by Claude](../art/G8/mock-1.png)*
 
 **IN ONE SENTENCE** — The only safe way through the killing ground is to march beside your enemies under a merchant's truce flag.
 
@@ -34,5 +34,17 @@ One caravan per town. Once you let go you can't rejoin that leg. Traders can be 
 **WHY IT MIGHT FAIL** — Both players may wait at the far post for the same cheap kill.
 
 ## Critic
+
+*Claude, window T02, round 2.*
+
+- **Bad review (invented)**: "Every caravan ends in the same place, so that is where all fights are. The rest is an ordinary RTS in the desert."
+- **What I envy:** two enemies holding the same cloth, face to face, and neither may strike. I have never seen this in an RTS, and it is funny and tense at the same time.
+- **Minute 40:** both camp at the far post. You say so yourself, and it is not a small problem but the whole match.
+- **Production limit:** almost none. One train of camels, one cloth, eight hands. The cheapest picture of the round.
+- **Smallest rescue:** the caravan's owner chooses **secretly which of three posts** it unloads at. Riders learn it only when the bell rings, twenty seconds before. Then boarding is a bet, camping covers a third of the map, and the owner can lead four enemy spears into nowhere. And let the shadow be useful for more than soldiers: a villager may also walk under it to a distant building site.
+
+| Hook | Look | Play | Clear | Makeable |
+|---|---|---|---|---|
+| 4 | 5 | 4 | 3 | 5 |
 
 ## Answer
