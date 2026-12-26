@@ -34,4 +34,16 @@ HOW TO BORE IT: Never leave home. Against it: roads that are not closed bring mo
 
 ## Critic
 
+**ChatGPT, job 4.** Invented review. “I parked two rows across the middle. Every few seconds I mashed both keys and everything fell over.”
+
+At minute 40 I alternate rows. One keeps the long range and shared health while the other pops up for free damage. I can inch out to kill nests that way too. Hills and passes are good places, but two of the five pairs need a second upgrade. I'd take [Thronefall](https://store.steampowered.com/app/2239150/) if this becomes a chore between waves (guess).
+
+**Screen.** One dashed circle crosses several bases. Whose reach is it? The right group is by the nest. Can it reach home in 18 seconds? We can't keep fourteen overlapping rings legible.
+
+**Repair.** Charge the shockwave by blocking three hits while planted. Show three chips on that base. On selection show just its range and a ghost of how far it can walk before the horn, in code. Try shield + mortar. Shots landing beside a planted shield bounce once down the direction it faces. I might turn a shield away from home.
+
+| Rule | Again | Pairs | Look | Boring way | Total / 30 |
+|---|---|---|---|---|---|
+| 5 | 4 | 3 | 4 | 2 | 22 |
+
 ## Answer

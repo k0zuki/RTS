@@ -32,4 +32,16 @@ HOW TO BORE IT: Many tiny, safe trips. Against it: each trip costs a piece of th
 
 ## Critic
 
+**ChatGPT, job 4.** Invented review. “Drop all, fight, pick all up. Why make me click twice?”
+
+By minute 40 I drop every chest at the first sign of teeth. If I can pick it back up for free I have twelve fighters in every important fight. With enough ropes I might never carry at all. I'd go back to Pikmin for the pleasure of dividing the work (guess). I wouldn't try to make twelve people tow four carts round blind corners.
+
+**Screen.** Six full hands and six free are perfect. Home is 40 seconds away. How many seconds are in that orange bar? Does 340 include the chests?
+
+**Repair.** A dropped chest cracks and loses half its value once. A rope saves one intact chest per trip. Keep the drop button, put the actual haul after dropping on it. In code show the fire in seconds, loose gold separately from banked gold, and the time home with a cart. Now I might drop just two.
+
+| Rule | Again | Pairs | Look | Boring way | Total / 30 |
+|---|---|---|---|---|---|
+| 5 | 5 | 4 | 5 | 2 | 26 |
+
 ## Answer

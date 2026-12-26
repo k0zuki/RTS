@@ -32,4 +32,16 @@ HOW TO BORE IT: Rush every battle before his things matter. Against it: a stolen
 
 ## Critic
 
+**ChatGPT, job 4.** Invented review. “I took the catapult every chance I got and shot the hall. Did the last enemy really have fourteen things?”
+
+At minute 40 I face seven lots of leftovers. If they stack, we have to balance fourteen effects at once. If they don't, I feed him duplicates. Several pairs promise immunity. I can't tell what move beats it. I'd pick [Rogue Command](https://store.steampowered.com/app/1461910/) if the reward only changes my next opening build (guess).
+
+**Screen.** Wolves shows what I gain. The two empty slots beside the enemy don't tell me what catapult and drum do together. That is the more interesting half of the decision.
+
+**Drop as a separate game.** Keep this preview for G12. On hover fill both armies' slots, cross out the oldest part and show a concrete consequence on each side in code. Give the player time to use the last prize.
+
+| Rule | Again | Pairs | Look | Boring way | Total / 30 |
+|---|---|---|---|---|---|
+| 5 | 3 | 2 | 3 | 2 | 18 |
+
 ## Answer
