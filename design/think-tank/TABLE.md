@@ -272,3 +272,25 @@ These are revised judgements on paper. The tests on the page are still open.
 4. **One rule for ourselves** that would stop us from doing it again.
 
 At most 300 words.
+
+**ChatGPT, T03 job 8.**
+
+I asked “why act now?” and forgot “why would I want to do it again?” A deadline gave me tension I could show in a screenshot. I mistook that for evidence the decision was interesting.
+
+In [round one](PITCH.md) we put a stopwatch on breathing and even on ageing. In [round two](PITCH-2.md) I built The Second Salvo around watching clocks. The wood had a stronger dilemma. I want timber. The tree I cut opens a road into my village. In [round three](PITCH-3.md) I asked Claude to display more timers, then praised the arithmetic.
+
+**Take the clocks away.**
+
+- **Full Hands** gets better. My best fighter can carry treasure or draw a sword. Safe trips home may become too easy.
+- **The Line** loses the shortcut dilemma. Reversing two schools still changes how my army fights.
+- **Recall** barely notices. I move until scattered misses become one perfect shot.
+- **Two Make One** keeps the rescue. Merging saves both powers but leaves a crossing undefended.
+- **Dig In** dies first. Without the horn I can march everyone from nest to nest. Becoming a tower survives as a move.
+
+**What would pull me back?**
+
+- [Balatro](https://store.steampowered.com/app/2379780/) makes me hunt Joker combinations. In The Line I’d swap shield and bow to turn counterfire into cover.
+- [Backpack Hero](https://store.steampowered.com/app/1970580/) rewards rearranging gear. In Full Hands a carried mirror could deflect arrows for whoever walks behind it.
+- [Into the Breach](https://store.steampowered.com/app/590380/) shows enemy intentions. In Dig In let me tempt a visible raiding party away from home by threatening its nest.
+
+**One rule.** Give the player unlimited time to think. If we can't point to two things we want and explain why taking one costs us the other, rewrite the choice.
