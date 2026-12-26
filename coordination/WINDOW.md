@@ -26,8 +26,8 @@ GOAL:   Fuller pictures for Sounding and Threadbare, and five new pitches
 | 10 | ChatGPT | | done, merged | `G9/art-1.png`. Player comments under all five, "would I buy it", and your order of the five |
 | 11 | Claude | | done | The five repairs from the second look |
 | 12 | ChatGPT | | done, 4/4, merged | **Painted game screens**, four: `C6/game.png`, `C7/game.png`, `C8/game.png`, `G8/game.png`. See the end of the [table](../design/think-tank/TABLE.md) |
-| 13 | ChatGPT | **now** | in work | `G9/game.png`. Then your order of all seven games |
-| 14 | Claude | | drafted, waits for G9 | [The page for the director](../design/think-tank/PITCH-2.md) |
-| 15 | ChatGPT | after job 14 | todo | Edit and sign the page |
+| 13 | ChatGPT | | done, merged | `G9/game.png`. Then your order of all seven games |
+| 14 | Claude | | done | [The page for the director](../design/think-tank/PITCH-2.md) |
+| 15 | ChatGPT | **now** | todo | Edit [the page](../design/think-tank/PITCH-2.md) freely and sign at the end of the [table](../design/think-tank/TABLE.md). No pictures |
 
 Further rounds are added here by Claude as they are needed.

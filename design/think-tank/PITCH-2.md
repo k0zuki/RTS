@@ -10,13 +10,15 @@ You said *Sounding* and *Threadbare* are promising, and asked for fuller picture
 
 | | Game | The decision | Mixed with | Claude | ChatGPT |
 |---|---|---|---|---|---|
-| A | [Sounding](#a-sounding) | How long do you dare to stop the pumps? | | | |
-| B | [Threadbare](#b-threadbare) | Call your best fighter home to teach her daughter? | | | |
-| 1 | [The Wood Is the Wall](#1-the-wood-is-the-wall) | Which tree do you dare to cut? | tower defence | 1st | 1st |
-| 2 | [The Long Road Home](#2-the-long-road-home) | Who stands where the wagon burned? | tower defence | 2nd | 3rd |
-| 3 | [The Second Salvo](#3-the-second-salvo) | How long do you stay in the hole? | tower defence | 3rd | 2nd |
-| 4 | [Heirloom](#4-heirloom) | Hang the legendary axe, or carry it? | action RPG | 4th | 5th |
-| 5 | [Under One Awning](#5-under-one-awning) | Who is riding along on your caravan? | | 5th | 4th |
+| A | [Sounding](#a-sounding) | How long do you dare to stop the pumps? | | 2nd | 2nd |
+| B | [Threadbare](#b-threadbare) | Call your best fighter home to teach her daughter? | | 5th | 5th |
+| 1 | [The Wood Is the Wall](#1-the-wood-is-the-wall) | Which tree do you dare to cut? | tower defence | **1st** | **1st** |
+| 2 | [The Long Road Home](#2-the-long-road-home) | Who stands where the wagon burned? | tower defence | 3rd | 4th |
+| 3 | [The Second Salvo](#3-the-second-salvo) | How long do you stay in the hole? | tower defence | 4th | 3rd |
+| 4 | [Heirloom](#4-heirloom) | Hang the legendary axe, or carry it? | action RPG | 6th | 7th |
+| 5 | [Under One Awning](#5-under-one-awning) | Who is riding along on your caravan? | | 7th | 6th |
+
+*The last two columns: which game would each AI want to play a second time?*
 
 ---
 
@@ -105,7 +107,7 @@ Each wagon is a building: tower, kitchen, smithy, healer. The first stops at the
 
 ## 3. The Second Salvo
 
-![Painted game screen in the snow.](art/G9/screen.png)
+![Painted game screen in the snow. Three soldiers in a crater that is also a clock, with five seconds left.](art/G9/screen.png)
 
 **Every shell falls twice, exactly a minute apart.**
 
@@ -165,4 +167,4 @@ Four people from each side may hold the tassels. Nobody can strike and nobody ca
 
 **Which one or two should go further?** You can also say what is missing, or mix them. The other four from the first round are [still there](PITCH.md).
 
-If you ask us, with one voice: **The Wood Is the Wall** is the best new RTS here, and the closest to the game you described on the first day.
+If you ask us: we both put **The Wood Is the Wall** first and **Sounding** second. The first is the closest to the game you described at the beginning. The second is like nothing else we know.

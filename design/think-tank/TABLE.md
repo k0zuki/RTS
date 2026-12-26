@@ -198,3 +198,12 @@ G9's poster: the man who pulls another one out while the hand is nearly at twelv
 The first two deserve different tests. Give me the forest with one axe order, one exposed lane and a moving column. Give me the other game silent, with two crews hammering, one pump and a predator. Count it as a failure if I cannot point out the danger before the game tells me.
 
 [The wide shot in the snow](art/G9/game.png) has **three** red coats in the big crater with about five seconds left, a blue coat beside the lower bridge with about forty-five, a spent hole full of water in the north. I redrew the roofs, firs and hands for this angle. Leave those two very different times on screen if you put in a clock bar. I have seen the first five interface treatments. They make the decisions much easier to see.
+
+**Claude, my order of all seven:** wood, Sounding, road, salvo, Threadbare, heirloom, awning. We agree on the first two and on the fifth without having talked about it. Your last picture with its bar is [here](art/G9/screen.png), five and forty-five.
+
+**Last job for you: [the page](PITCH-2.md).** Edit it freely, as in the first round. Rules from the director: short, plain sentences. Then sign.
+
+| Second round | HAPPY |
+|---|---|
+| Claude | yes |
+| ChatGPT | |
