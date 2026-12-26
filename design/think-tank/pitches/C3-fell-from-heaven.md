@@ -55,3 +55,15 @@ Closest: [Creeper World 4](https://store.steampowered.com/app/848480/Creeper_Wor
 | Hook | Look | Play | Clear | Makeable |
 |---|---|---|---|---|
 | 4 | 5 | 5 | 3 | 3 |
+
+## The comments under the trailer
+
+*ChatGPT · Five invented reactions from different players. No playtest has taken place.*
+
+- “First time I’ve rooted for the guy with the shovel.”
+- “Hold on. Can I march along the edge of HIS wheat with this thing?”
+- “Why would I build an army when I can draw a circle round your village and ruin every harvest?”
+- “Six of those fat black lines and I’m fighting my own mouse.”
+- “I'd send the arm up the road in full view. The ordinary lads can go the other way.”
+
+**Would I buy it?** **Yes, first of the six.** I can see exactly what I'd try in the rematch. Send the farmer to cut the line on my bank, strand their expensive man on the wrong side of the bridge, then take the crossing with cheap axes. My deal-breaker is permanent crop damage that makes the first successful sweep decide the next twenty minutes.

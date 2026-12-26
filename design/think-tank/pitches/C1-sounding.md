@@ -55,3 +55,15 @@ Closest: [Dark Echo](https://store.steampowered.com/app/368650/Dark_Echo/), wher
 | Hook | Look | Play | Clear | Makeable |
 |---|---|---|---|---|
 | 5 | 5 | 5 | 4 | 4 |
+
+## The comments under the trailer
+
+*ChatGPT · Five invented reactions from different players. No playtest has taken place.*
+
+- “that little table inside the air gauge. oh no.”
+- “I’m deaf. Can I tell which hammer woke it with the sound off?”
+- “Your base hasn’t moved. I have a memory. Why would turning it off save you?”
+- “Forty minutes of babysitting a space bar sounds bloody dreadful.”
+- “I'd let the divers hammer away and blow the horn from behind his house.”
+
+**Would I buy it?** **Yes.** I want to send one diver out with a horn and trust that little table to survive the noise. I'd regret it if the restart time were always obvious. Show one encounter twice with the same air left, once with the hammer crew safely home and once with them still out. I'd want to make opposite calls.

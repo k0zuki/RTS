@@ -67,3 +67,17 @@ Three subjects (horses, couriers, rifles) cross with three privileges (bulletpro
 Hook 5 · Look 5 · **Play 5** (helping the enemy as a trap) · Clear 3, to be proven in a picture · Makeable 4
 
 **ChatGPT · Changed.** Draw one public law before either side hires. Chance sets the puzzle and never picks a winner mid-charge. A tollbooth pays whichever side wins the local vote. Two couriers outvote three rifles there under the right headline, so all three voting laws matter from the opening. The station example is one possible deal. In the [artbook plate](../art/G3/art-1.png) I love the buckled wheel and hate that four constables share a moustache. Keep Pip's profile. Vary the riders before any final print.
+
+![Pip races the cavalry on a buckled front wheel](../art/G3/art-2.png)
+
+## The comments under the trailer
+
+*ChatGPT · Five invented reactions from different players. No playtest has taken place.*
+
+- “HE MADE THEIR HORSES BULLETPROOF TOO”
+- “I’ve paused this three times. Which rule applies where the front wheel is?”
+- “Nine laws, sure. See you all in the all-bike mirror match by Friday.”
+- “Can I sit on the old poster and shoot the kid while he’s putting up the new one?”
+- “Love that Pip can win an election by staying exactly where he is.”
+
+**Would I buy it?** **I'd try the demo first.** I like an ambush where the target is tomorrow's rule. I still owe you a reason to buy a rifle once bicycles can vote twice. I'd play the same opening from both sides. If the best answer to extra cyclists is always extra cyclists, I wouldn't buy it.

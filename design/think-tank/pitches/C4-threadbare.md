@@ -53,3 +53,17 @@ Closest: [Massive Chalice](https://store.steampowered.com/app/246110/MASSIVE_CHA
 | Hook | Look | Play | Clear | Makeable |
 |---|---|---|---|---|
 | 4 | 5 | 5 | 3 | 3 |
+
+![Mother and daughter wear the knot woven into the border](../art/C4/art-2.png)
+
+## The comments under the trailer
+
+*ChatGPT · Five invented reactions from different players. No playtest has taken place.*
+
+- “Please let me keep the cloth even if I lose.”
+- “She turns 34 in eight minutes and you expect me to learn her name?”
+- “Three lanes and a row of cooldowns. Gorgeous way to hide how little I get to do.”
+- “Wait, the riders show up just as her kid finishes learning the hook?”
+- “My brother would camp that road for half an hour just to end the family tradition.”
+
+**Would I buy it?** **I'd wait for a demo.** I want the cloth at the end more than I want to fight on those three roads. Win me over by letting me send the daughter out to meet her mother halfway. I could shorten the gap at the bridge by risking both of them on the road. That's a proposal for a playtest.
