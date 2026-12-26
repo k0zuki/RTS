@@ -52,7 +52,7 @@ function O(x,y,k,d=-1,s=1.5){T(x,y,0,s,()=>{g.scale(d,1);let sol=k=='order';
   stroke(P([[-14,-34],[-26,-66]],false),D,6);
   let q=P([[4,-46],[30,-46],[28,-22],[17,-9],[6,-22]]);stroke(q,L,3.5);fill(q,D);stroke(P([[17,-43],[17,-14]],false),L,4.5);stroke(P([[7,-34],[27,-34]],false),L,4.5)}
  else{let h=P([[-13,-44],[-13,-66],[0,-76],[13,-66],[13,-44]]);fill(h,D);fill(circ(3,-58,7),L);stroke(P([[-12,-26],[14,-26]],false),L,3)}})}
-[[760,640],[840,560],[655,905],[720,620]].forEach(p=>Balt(p[0],p[1],'balt'));Balt(1110,540,'balt');Balt(1110,830,'balt');
+[[610,610],[840,560],[655,905],[720,620]].forEach(p=>Balt(p[0],p[1],'balt'));Balt(1110,540,'balt');Balt(1110,830,'balt');
 [[1530,560],[1560,690],[1440,510]].forEach(p=>O(p[0],p[1],'order'));O(1590,860,'order');
 // the axeman with the arm from heaven. His line has just been cut: the arm is dark
 {let x=1400,y=690;T(x,y,0,1.9,()=>{stroke(P([[-5,-20],[-11,0]],false),D,7);stroke(P([[5,-20],[13,0]],false),D,7);let b=P([[-14,-18],[-11,-46],[10,-46],[15,-18]]);fill(b,L);stroke(b,D,5);CX=0;CY=-30;hatch(b,D,Math.PI/2,6,1.8,.6);fill(circ(0,-56,11),L);stroke(circ(0,-56,11),D,4);fill(P([[-13,-58],[0,-76],[13,-60]]),D);fill(P([[2,-52],[12,-50],[8,-38],[1,-44]]),D);
