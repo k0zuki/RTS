@@ -1,0 +1,39 @@
+# G6 · The Wood Came Closer
+
+*Proposed · T02 · PC RTS*
+
+**IN ONE SENTENCE** — Yesterday the forest was across the river. This morning the branches are brushing your watchtower.
+
+**THE WORLD** — A Baltic fort and an Order commandery fight over a hungry valley. Either side can make one grove walk. Only the Balts know how to travel inside it unseen.
+
+**THE FIRST TEN MINUTES**
+
+**0–3.** Your hall fills as the gatherers bring food. Build a woodcutter's yard and an archery range. Send three villagers through the range. Leave the old orchard standing. Antlers in the branches mark a walking wood.
+
+**3–6.** Send a trained keeper to the oldest oak. While the keeper walks ahead with a lantern, the whole stand shuffles after them at half walking speed. Its fruit stays on the boughs. Your gatherers now have a longer commute. The other player can see the treetops moving wherever they have sight. Only a close scout reveals the hunters.
+
+**6–10.** Give the hunters one order to follow the trees. The Order sends axemen to intercept your keeper. Stop short of the ford. Spring the ambush now, or leave the orchard empty and rush the iron mine? The enemy can chop a sightline through the grove or kill its guide to root it on the spot. A keeper from either side can claim it.
+
+Both armies can eat or cut the same trees. A stump stays put. Groves cannot enter buildings or pass deep water. Break the enemy hall to win.
+
+**ONLY HERE** — You can steal the orchard that's feeding their village without picking a single apple. Closest is [Northgard](https://store.steampowered.com/app/466560/Northgard/) for clan survival and expansion. Here you bring the land to you.
+
+**BORROWED FROM** — The Baltic hidden hunter, the ford, the food forest and the specialist's dangerous walk. Tower defence gives the defender lanes of fire. The attacker brings the blind spot.
+
+**THE LOOK** — A cut-paper autumn atlas straight from above. Dark fir fans, pale birch trunks, exposed roots like giant knuckles crossing a road. Show friendly hoods through leaves. Stamp the same six painted crowns on a single moving patch. A missing tree leaves a lasting gap.
+
+| Ink | Job | Ink | Job |
+|---|---|---|---|
+| `#212C29` | outline | `#E5CD90` | stubble |
+| `#415438` | fir | `#ACBD66` | birch |
+| `#4F7A83` | river | `#6B442F` | wood |
+| `#FFFFDD` | Order mantles | `#AD382A` | crosses |
+| `#2B536F` | Baltic hoods | `#FFB828` | lamp and fruit |
+
+**KEEPS / BREAKS** — All four threads, 50 soldiers, one hall. Replace 68 with a field job for the keeper, 89 with a ford and 116 with paper layers so the tree line stays legible.
+
+**WHY IT MIGHT FAIL** — If the keeper dies to the first arrow every time, the wood will never leave home.
+
+## Critic
+
+## Answer
