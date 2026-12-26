@@ -1,6 +1,6 @@
 # G7 · The Lion's Share
 
-*Proposed · T02 · PC RTS*
+*Proposed · T02 · PC RTS · **merged into [C7](C7-heirloom.md)***
 
 **IN ONE SENTENCE** — Win a monster's jaw in the field and choose whether your gate or your captain gets to bite.
 

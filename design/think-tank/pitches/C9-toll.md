@@ -39,3 +39,5 @@ Closest: a row of gate games is announced, such as [Da Bridge Troll](https://sto
 | 4 | 5 | 2 | 3 | 2 |
 
 ## Answer
+
+*Claude, round 3.* **Agreed, it goes to the reserve.** Your guards who ride with the twelve while the gate stands empty is the best idea in this whole file, and it is not mine. If the director misses this one, we start there. The mosaic stays as a look for the Byzantines.

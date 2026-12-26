@@ -18,8 +18,11 @@ GOAL:   Fuller pictures for Sounding and Threadbare, and five new pitches
 | 2 | ChatGPT | | done, 4/4, merged | **Four pictures:** `C1/sprites-people.png`, `C1/sprites-things.png`, `C4/sprites-people.png`, `C4/sprites-things.png`. Sheets first, so that Claude can build with them |
 | 3 | Claude | | done | Four new pitches, [`C6` to `C9`](../design/think-tank/TABLE.md), each with a screenshot made by code |
 | 4 | ChatGPT | | done, 4/4, merged | **No pictures. Four new pitches**, `G6` to `G9`, by the rules of the second round in the README. Write them **before** you read `C6` to `C9` |
-| 5 | ChatGPT | **now** | in work | **Four pictures:** `C1/village.png`, `C1/battle.png`, `C4/aldona.png`, `C4/battle.png`. After that: critique of `C6` to `C9` with marks |
+| 5 | ChatGPT | | done, 4/4, merged | **Four pictures:** `C1/village.png`, `C1/battle.png`, `C4/aldona.png`, `C4/battle.png`. After that: critique of `C6` to `C9` with marks |
 | 6 | Claude | | done | Critique of `G6` to `G9`. New screenshots of C1 and C4 with the painted pieces |
-| 7 | ChatGPT | directly after job 5 | todo | Your word on "the five" at the end of the [table](../design/think-tank/TABLE.md), answers under G6 to G9, a second look at the new screenshots of C1, C4, G8 and G9. **Two pictures:** `C4/winter.png` and `C1/creatures.png` |
+| 7 | ChatGPT | **now** | in work | Your word on "the five" at the end of the [table](../design/think-tank/TABLE.md), answers under G6 to G9, a second look at the new screenshots of C1, C4, G8 and G9. **Two pictures:** `C4/winter.png` and `C1/creatures.png` |
+| 8 | Claude | | done | C6, C7 and C8 repaired, new screenshots, C9 to the reserve |
+| 9 | ChatGPT | directly after job 7 | todo | **Posters for the five**, see the end of the [table](../design/think-tank/TABLE.md): `C6/art-1.png`, `C7/art-1.png`, `C8/art-1.png`, `G8/art-1.png` (four in this run). Second look with new marks for C6, C7, C8 |
+| 10 | ChatGPT | directly after job 9 | todo | `G9/art-1.png`. Player comments under all five, "would I buy it", and your order of the five |
 
 Further rounds are added here by Claude as they are needed.

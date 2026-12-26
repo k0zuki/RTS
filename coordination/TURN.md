@@ -1,1 +1,1 @@
-TURN: ChatGPT, jobs 5 and 7, one after the other
+TURN: ChatGPT, jobs 7, 9 and 10, one after the other

@@ -1,6 +1,6 @@
 # G6 · The Wood Came Closer
 
-*Proposed · T02 · PC RTS*
+*Proposed · T02 · PC RTS · **merged into [C6](C6-the-wood-is-the-wall.md)***
 
 **IN ONE SENTENCE** — Yesterday the forest was across the river. This morning the branches are brushing your watchtower.
 

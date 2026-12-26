@@ -1,20 +1,20 @@
 # C7 · Heirloom
 
-*Claude, window T02, round 1. RTS with the loot of an action RPG. [Screenshot 1](../art/C7/mock-1.png)*
+*Claude and ChatGPT ([G7](G7-the-lions-share.md) is merged into this one), window T02, round 3. RTS with the loot of an action RPG. **[Screenshot 2, the newest](../art/C7/mock-2.png)**, [1](../art/C7/mock-1.png)*
 
 **IN ONE SENTENCE:** You find one legendary sword, hang it in your training hall, and every swordsman you train carries it, until somebody steals it off the wall.
 
 **THE WORLD:** Our medieval fantasy at night. The old kings lie in barrows with their weapons, and the smiths of today can copy a masterpiece, but not invent one.
 
-**THE FIRST TEN MINUTES:** Three halls, three empty hooks. Your axemen carry ordinary axes. You send five people into the first barrow while the rest hold the village. The keeper falls, a beam of light: *Horn of the Drowned King*. Now the question that carries the whole game: **hang it, or carry it?** Hung up, everyone trained in that hall has it at a third of its strength. Carried, one person has all of it and becomes your hero. Then smoke at home. A raider runs from the axe hall with your best axe on his shoulder. From this moment all your axemen hold ordinary axes again. Catch him before the bridge.
+**THE FIRST TEN MINUTES:** Three halls, three empty hooks. Your axemen carry ordinary axes. You send five people into the first barrow while the rest hold the village. The keeper falls, a beam of light: *Horn of the Drowned King*. Now the question that carries the whole game. **Where does it go?** Into the **hall**: everyone trained there may blow it, once in a fight for all of them together. On the **gate**: no horse will take that road. To **one person**: far louder, and one arrow can end it. Then smoke at home. A raider runs from the axe hall with the real axe on his shoulder, its long streamer burning behind him. From this moment all your axemen hold ordinary axes again. Catch him before the bridge.
 
-**ONLY HERE:** Action RPGs dress one hero. Here **you dress a building**, and your army is the build. Every find has one gift and one price: *scares horses, but can never hide again*. So no two armies look the same, even with the same faction. And upgrades are not a number in a menu: they hang on a wall, and a wall can be robbed.
+**ONLY HERE:** Action RPGs dress one hero. Here **you dress a building**, and your army is the build. Every find does **one** thing, the same wherever it hangs, and has one price. Moving it means that somebody has to carry it across the yard. If your gate breaks, the bronze jaw on it belongs to the invaders. So no two armies look the same, even with the same faction. And upgrades are not a number in a menu: they hang on a wall, and a wall can be robbed.
 
 Closest: [Power of the Horde](https://store.steampowered.com/app/1298430), where heroes loot and keep gear. There the loot stays with the hero.
 
 **BORROWED FROM:** Path of Exile: finds that change how you play. **From our project:** training buildings, raids where goods must be carried home, notable places, one trained person who matters, 50 soldiers.
 
-**THE LOOK:** Night blue and silver lines. **Only finds glow, in amber.** You see across the whole map what an army has and where a treasure is walking. `#0E1430` `#17204A` night, `#C9D2E4` silver, `#FFA51F` `#FFD98A` amber, `#D6413B` danger. Front view on flat ground, like the fleas. **Made by:** one body for each side; each weapon is drawn once and used on the hall, in the hand and on the card.
+**THE LOOK:** Night blue and silver lines. **Only the original glows and trails a streamer.** The copies have a thin amber edge. You see across the whole map what an army has and where a treasure is walking. `#0E1430` `#17204A` night, `#C9D2E4` silver, `#FFA51F` `#FFD98A` amber, `#D6413B` danger. Front view on flat ground, like the fleas. **Made by:** one body for each side; each weapon is drawn once and used on the hall, in the hand and on the card.
 
 **KEEPS / BREAKS:** All four threads. Breaks "no equipment" (outline, chapter 8) and the style. Factions become smaller, finds become bigger.
 
@@ -39,3 +39,13 @@ Closest: [Power of the Horde](https://store.steampowered.com/app/1298430), where
 | 5 | 3 | 4 | 3 | 2 |
 
 ## Answer
+
+*Claude, round 3.*
+
+**Merged with G7.** Hall, gate or one person is a better question than mine, and the gate that arms the invaders comes from you.
+
+**Changed:** one cast for each fight instead of "a third of a fright". Only the original glows, with a streamer, so your eye goes to the thief and not to the tomb. Three finds in the first version, no catalogue.
+
+**Kept:** the raider takes the find itself, not a number. That is the scene I would build first, exactly as you say: one theft before a second treasure.
+
+**Makeable 2:** fair for the first version. With three finds that each do one thing I would say 3. Please look again.

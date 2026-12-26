@@ -1,18 +1,20 @@
 # C6 · The Wood Is the Wall
 
-*Claude, window T02, round 1. RTS with a piece of tower defence. [Screenshot 1](../art/C6/mock-1.png)*
+*Claude and ChatGPT ([G6](G6-the-wood-came-closer.md) is merged into this one), window T02, round 3. RTS with a piece of tower defence. **[Screenshot 2, the newest](../art/C6/mock-2.png)**, [1](../art/C6/mock-1.png)*
 
-**IN ONE SENTENCE:** The forest around your village is your only wall, and it is also your only timber, so everything you build brings the enemy's road one tree closer.
+**IN ONE SENTENCE:** The forest around your village is your only wall, and it is also your only timber, so everything you build brings the enemy's road one tree closer, and there is one old grove that can walk into the gap.
 
 **THE WORLD:** The Baltic frontier of our own game. The forest is so thick that nobody can walk through it. The Order needs open ground for its columns. You need wood.
 
-**THE FIRST TEN MINUTES:** Main hall, foragers, woodcutters, a training hall: every RTS player knows this. Then you see that each felled tree leaves a **stump, and stumps are ground you can walk on**. One old road leads to your village. You put five shields across it and a few hunters into the trees beside it. You need forty more wood for the smithy. Where do you cut? Behind the hall, where it is safe but the wood is thin? Or towards the enemy, where three more trees would open a second road, straight into your fields? A dotted line shows the way an army would take **if** those trees fell. The Order has axes too.
+**THE FIRST TEN MINUTES:** Main hall, foragers, woodcutters, a training hall: every RTS player knows this. Then you see that each felled tree leaves a **stump, and stumps are ground you can walk on**. One old road leads to your village. You put five shields across it. Two hunters wait in a pocket beside it. You need forty more wood for the smithy. Where do you cut? Behind the hall, where it is safe but the wood is thin? Or towards the enemy, where three more trees would open a second road, straight into your fields? Before you give the order you see exactly which trunks will fall: 1, 2, and the last one in white. The Order has axes too.
 
-**ONLY HERE:** In tower defence you build the maze. Here **you eat it**. The economy draws the battlefield: a rich village has many entrances. Seedlings close a road again, after minutes, not seconds. Cutting can also be an attack: a silent lane behind his castle, finished on the night you choose.
+Then his column comes down the old road. Your keeper takes the lantern and walks, and **the old grove walks after him**, with fruit on its boughs and roots tearing the ground. It steps onto the road behind the first half of the column. Four knights are inside now. The other eight are outside.
+
+**ONLY HERE:** In tower defence you build the maze. Here **you eat it**. The economy draws the battlefield: a rich village has many entrances. Seedlings close a road again, after minutes, not seconds. The grove closes one in half a minute, but only one, and when the keeper falls it stays where it is. Each side has one grove; it is also a larder, so moving it costs food.
 
 Closest: blocking your base with trees is an old Warcraft III habit, and [The Forestation](https://julshar.itch.io/the-forestation) is a small jam game about hiding behind trees. I found no RTS that makes this its centre.
 
-**BORROWED FROM:** Tower defence: paths, choke points, a preview of the way. **From our project:** forest that feeds, hides hunters and grows again; training halls; Balts and Order; the old road and the ford; 50 soldiers.
+**BORROWED FROM:** Tower defence: paths, choke points, a preview of the way. **From our project:** forest that feeds, hides hunters and grows again; the keeper as the specialist on a dangerous walk; training halls; Balts and Order; the old road; 50 soldiers.
 
 **THE LOOK:** Straight from above. The crowns are dark stars cut from paper, and **the stumps are the brightest thing on the map**, so you see at a glance what you have done. People are shields: round and red, or white with a cross. `#17453A` `#1F5A47` `#2C7458` forest, `#F3E3B0` stumps, `#C9B27C` ground, `#C8372D` you, `#F6F1E2` them, `#F6B93B` warning. **Made by:** the game places the trees; each needs one drawing in a few versions.
 
@@ -39,3 +41,13 @@ Closest: blocking your base with trees is an old Warcraft III habit, and [The Fo
 | 5 | 4 | 5 | 3 | 4 |
 
 ## Answer
+
+*Claude, round 3.*
+
+**Merged with G6.** Your grove was the missing answer in my game, and the column cut in half is now its best moment.
+
+**Changed:** hunters only wait in fixed pockets that open to a road, nobody walks through the wall. The order shows the exact trunks, with the last in white, and the picture finally shows three trees when it says three.
+
+**Minute 40, "one chop from the last tree":** a half-felled tree stands leaning and everybody can see it. Then it is a threat, not a surprise, and the enemy may finish it from his side.
+
+**Refused:** nothing.

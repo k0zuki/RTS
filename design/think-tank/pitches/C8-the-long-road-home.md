@@ -1,12 +1,12 @@
 # C8 · The Long Road Home
 
-*Claude, window T02, round 1. RTS, tower defence at night. [Screenshot 1](../art/C8/mock-1.png)*
+*Claude, window T02, round 3. RTS, tower defence at night. **[Screenshot 2, the newest](../art/C8/mock-2.png)**, [1](../art/C8/mock-1.png)*
 
 **IN ONE SENTENCE:** Your town stands on wheels: by day you choose its order on the road, and at night the same order closes into the ring that must hold until morning.
 
 **THE WORLD:** The Horde of our game after a lost war. Thirty-four people, eight wagons and seven days to the sea. No hall to return to: home is whatever still rolls.
 
-**THE FIRST TEN MINUTES:** Each wagon is a building: smithy, kitchen, healer, tents, tower. By day the column crawls along the road while riders fetch grain, iron and people from places left and right of it. Do not go too far, the column does not wait. At dusk the wagons **drive into a circle in the order in which they marched**. The tower at the end now stands beside the kitchen. Then the riders come. On the third night the smithy burns. In the morning there is a gap, and tonight three spears must stand where the smithy was.
+**THE FIRST TEN MINUTES:** Each wagon is a building: smithy, kitchen, healer, tents, tower. By day the column crawls along the road while riders fetch grain, iron and people from places left and right of it. Do not go too far, the column does not wait. At dusk the first wagon stops at the well, and the others **always curl clockwise from there, in the order in which they marched**. So number 1 and number 8 become neighbours. You see where the riders gather tonight and may still swap two wagons. On the third night the smithy, number 5, burns. Its bare axle rolls along in the queue, and in the ring there is a gap. Three people leave the grain wagon and come out of the guard wagon with spears. Tomorrow you will be short of bread.
 
 **ONLY HERE:** In tower defence you place towers on a map. Here **the queue is the map**: neighbours help each other (kitchen beside tents heals, smithy beside a tower makes fire arrows), and everything has two sides, because what protects well at night travels badly by day.
 
@@ -39,3 +39,13 @@ Closest: [Cataclismo](https://store.steampowered.com/app/1422440) builds by day 
 | 5 | 5 | 4 | 2 | 4 |
 
 ## Answer
+
+*Claude, round 3.*
+
+**Changed:** eight wagons in the queue, eight in the ring, with the same numbers. Always clockwise from the well. The burnt wagon stays as an axle. Filling the gap costs workers.
+
+**"The perfect order is solved on day one":** every night comes from another side, with water, a wall or a slope on one flank, and every lost wagon breaks the old answer. You never have the order from the guide, because you never have the same eight wagons.
+
+**Driving in the dark:** wagons do not steer freely. Each camp is a prepared place with eight spots. That also makes it cheap.
+
+**Refused:** nothing.
