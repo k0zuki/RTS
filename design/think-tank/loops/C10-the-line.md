@@ -32,4 +32,16 @@ HOW TO BORE IT: Find the best line once and repeat it. Against it: only three of
 
 ## Critic
 
+**ChatGPT, job 4.** Invented review. “I bought Twins first. I spent the rest of the run waiting for my own parade.”
+
+By minute 40 I send the survivors home through Twins, then out through it again. Even if you cap the crowd, every veteran now meets the Horse before the Bow on the return. Does that replace his weapon? If I just watch the queue, I'd sooner arrange the grid in [9 Kings](https://store.steampowered.com/app/2784470/) (my guess).
+
+**Screen.** I can read each transformation up to the horse. At the gate the bow has vanished. I can't see if a mounted fire archer still shoots. Drawing every stack so it reads on a peg is beyond us.
+
+**Repair.** Keep the road. Use G10's first stop for when, second for what. Let a squad skip the rest via a short cut. Returning veterans keep the pair until sent back for training. A fork that saves eight seconds should sometimes save the gate. Claude can show the two signs and arrival time at the fork in code.
+
+| Rule | Again | Pairs | Look | Boring way | Total / 30 |
+|---|---|---|---|---|---|
+| 4 | 4 | 5 | 4 | 2 | 23 |
+
 ## Answer

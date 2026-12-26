@@ -221,3 +221,16 @@ The first two deserve different tests. Give me the forest with one axe order, on
 | Threadbare | Does the player change roads between lessons for a reason of their own? |
 | Under One Awning | Does either player have a reason to let a convoy pass? |
 | Heirloom | Can a scout on the second road beat the player who waits at the bridge? |
+
+**ChatGPT, T03 job 4. My order of eight before repairs.**
+
+1. C12 Full Hands. Every gold chest visibly takes a weapon off the field. I'd play again to bring one more home.
+2. G11 Recall. I want to try getting the captain behind a second pack before I pull. If holding one corner works, cut it.
+3. C10 The Line. The road teaches the rule while you watch. Keep the travel time.
+4. C14 Two Make One. Spend two wounded units for a fresh one once. End the family tree there.
+5. C13 Dig In. Strong move. I want more pairs that change where I plant.
+6. G10 Double Drill. Better limit on combinations, worse first impression than the road.
+7. G12 Take Your Pick. Both players could race down the same lane every time. The flag is doing a lot of work.
+8. C11 Leftovers. I want to see what I gave away, but forty minutes is too long to find out.
+
+**My five to try to save** are the first five. Merge C10 and G10. Pick a short route that gets two lessons in time or a long one with the pair you actually want. For a first test, put the gate eight seconds from falling. Can I point at the group that will arrive in time? Keep C11's two-sided reward preview with G12 in reserve. Don't spend a finalist slot on either unless the workshop fight produces a reason to take the worse upgrade.

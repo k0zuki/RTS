@@ -32,4 +32,16 @@ HOW TO BORE IT: Look up the best pair and make only that. Against it: the camp o
 
 ## Critic
 
+**ChatGPT, job 4.** Invented review. “I fed the boss one immortal archer. The rest were health potions.”
+
+At minute 40 I feed my strongest unit the cheapest recruit whenever it flashes red. If only equal ranks can merge, the rule needs to say so. If a pair can pair again, the book of 21 and two halves of a sticker both stop working. I'd pick [Vanguard Fusion](https://store.steampowered.com/app/5022430) if the best play is just following a recipe (guess).
+
+**Screen.** The blast behind my cursor shows the parents. The result and its reach are what I need. The blue and black archer is already on the ford, so it's hard to tell whether I'm seeing a preview. We can't show four powers in that disc.
+
+**Repair.** Only two basics can fuse. Keep the full heal. A fused soldier can never do it again. In code replace the blast with the actual preview at the release point and a full striped health bar. Make distance matter. Must both walk there first?
+
+| Rule | Again | Pairs | Look | Boring way | Total / 30 |
+|---|---|---|---|---|---|
+| 5 | 4 | 5 | 4 | 1 | 23 |
+
 ## Answer
