@@ -17,21 +17,24 @@ function cr(x,y,a,b,s=1,o={}){at(x,y,s,()=>{g.beginPath();g.ellipse(0,4,50,13,0,
 const wc=new Map();function white(t){const k=t;if(wc.has(k))return wc.get(k);const u=document.createElement('canvas');u.width=t.width;u.height=t.height;const q=u.getContext('2d');q.drawImage(t,0,0);q.globalCompositeOperation='source-in';q.fillStyle=WH;q.fillRect(0,0,999,999);wc.set(k,u);return u}
 function foe(x,y,s=1,hp){at(x,y,s,()=>{g.beginPath();g.ellipse(0,4,52,13,0,0,7);F('#3a243626');const sh=()=>{g.beginPath();g.moveTo(-46,0);for(let i=0;i<=8;i++){const a=Math.PI+i*Math.PI/8,r=i%2?44:62;g.lineTo(Math.cos(a)*r,-26+Math.sin(a)*r)}g.lineTo(46,0);g.closePath()};sh();K(WH,16);sh();F('#d3474f');eye(-20,-34,1.05,1);eye(8,-34,1.05,-1);pg([-24,-16],[12,-16],[6,-6],[-1,-14],[-8,-5],[-14,-14],[-19,-6]);F(WH)});if(hp!=null){const w=88*s;rc(x-w/2,y+14*s,w,13,6);F(WH);rc(x-w/2+3,y+14*s+3,(w-6)*hp,7,3);F('#e2504a')}}
 const bush=(x,y,s=1)=>at(x,y,s,()=>{const c=(e)=>{for(const q of[[-28,-18,26],[24,-16,24],[0,-38,32]]){ci(q[0],q[1],q[2]+e);g.fill()}};g.fillStyle=WH;c(7);g.fillStyle='#e07f6b';c(0);ci(-8,-48,8);g.fillStyle='#ee9b86';g.fill()});
-for(const b of[[420,170,1],[700,130,1.2],[500,760,1],[760,820,1.15],[1210,150,1.1],[1560,170,1.2],[1330,900,1.1],[1500,830,1],[60,760,.9],[300,860,1.1]])bush(...b);
+for(const b of[[420,170,1],[760,130,1.1],[500,760,1],[700,850,1.1],[1210,150,1.1],[1560,170,1.2],[1330,900,1.1],[1500,830,1],[60,760,.9],[300,860,1.1]])bush(...b);
 // camp
 at(190,330,1,()=>{const sh=()=>pg([-130,60],[0,-130],[130,60]);sh();K(WH,22);sh();F('#5aa9e6');pg([-34,60],[0,-20],[34,60]);F(I);pg([0,-130],[-130,60],[-84,60]);F('#3f86bf');ln([0,-130],[0,-178]);K(WH,14);ln([0,-130],[0,-178]);K(I,6);pg([2,-178],[52,-162],[2,-146]);F(KD.shield)});
 [['bow',90],['wolf',190],['bomb',290]].forEach(k=>cr(k[1],520,k[0],k[0],.72,{nt:1}));for(let i=0;i<3;i++){rc(52+i*100,536,76,12,6);F(WH);rc(54+i*100,538,[60,26,44][i],8,4);F('#5fbf6d')}
 // the field
-cr(500,640,'wolf','shield',1.05,{hp:.9});cr(1120,420,'shield','shield',1.05,{hp:.5});cr(1150,640,'shield','heal',1.05,{hp:.75});cr(770,640,'heal','heal',.9,{hp:1});cr(560,300,'bow','bow',.95,{hp:1});
+cr(500,650,'wolf','shield',1.05,{hp:.9});cr(1120,420,'shield','shield',1.05,{hp:.5});cr(1150,640,'shield','heal',1.05,{hp:.75});cr(400,340,'heal','heal',.9,{hp:1});
 foe(1330,440,1.1,.6);foe(1380,600,1,.9);foe(1480,480,1.35,.85);foe(1330,730,.95,1);foe(1560,650,1,1);foe(1490,350,.95,1);foe(1625,540,1,1);
-// the merge, in the middle of the fight
-g.beginPath();g.ellipse(560,650,0,0,0,0,7);const mx=800,my=420;for(let i=0;i<32;i++){const a=i*Math.PI/16,r=i%2?158:190;i?g.lineTo(mx+Math.cos(a)*r,my-40+Math.sin(a)*r*.86):(g.beginPath(),g.moveTo(mx+Math.cos(a)*r,my-40+Math.sin(a)*r*.86))}g.closePath();F(WH);
-cr(mx-66,my,'bow','bow',1.05,{hp:.18,sick:1,nt:1});cr(mx+66,my,'bomb','bomb',1.05,{hp:.35});T('+',mx,my-36,I,64,'center',900);
-rc(mx-140,my+66,280,50,25);F(I);T('Let go to merge',mx,my+92,WH,25,'center');at(mx+84,my+30,1.3,()=>{pg([0,0],[0,40],[10,31],[18,48],[26,44],[18,28],[31,27]);F(WH);K(I,4)});
-// exploding arrow from an earlier merge
-cr(1150,800,'bow','bomb',1.15,{hp:1});at(1330,650,1,()=>{for(const q of[[64,'#ffb52b'],[40,'#fff0b0']]){g.beginPath();for(let i=0;i<18;i++){const a=i*Math.PI/9,r=i%2?q[0]:q[0]*.62;g.lineTo(Math.cos(a)*r,Math.sin(a)*r)}g.closePath();if(q[0]>50)K(WH,12);F(q[1])}});g.setLineDash([4,16]);ln([1236,762],[1262,720],[1296,684]);K(I,6);g.setLineDash([]);
+// the merge: two hurt basics walk to the point where you let go, the result stands there as a preview
+{const mx=770,my=470;for(const q of[[600,400],[770,650]]){g.setLineDash([4,16]);ln(q,[mx+(q[0]-mx)*.42,my+(q[1]-my)*.42]);K(I,7);g.setLineDash([])}
+g.beginPath();g.ellipse(mx,my+4,104,34,0,0,7);F('#fffaf088');g.setLineDash([16,12]);K(WH,8);g.setLineDash([]);
+cr(570,400,'bow','bow',1.0,{hp:.18,sick:1,nt:1});cr(770,680,'bomb','bomb',1.0,{hp:.35});
+g.globalAlpha=.72;cr(mx,my,'bow','bomb',1.25);g.globalAlpha=1;
+rc(mx-66,my+22,132,18,9);F(WH);g.save();rc(mx-62,my+26,124,10,5);g.clip();g.fillStyle='#5fbf6d';g.fillRect(mx-62,my+26,124,10);for(let i=-2;i<14;i++){ln([mx-62+i*12,my+40],[mx-50+i*12,my+20]);K('#bfe8c5',4)}g.restore();
+at(mx+34,my-26,1.35,()=>{pg([0,0],[0,40],[10,31],[18,48],[26,44],[18,28],[31,27]);F(WH);K(I,4)});
+rc(mx-118,my-196,236,46,23);F(I);T('New! Let go',mx,my-172,WH,24,'center')}
+cr(1210,790,'bomb','wolf',1.1,{hp:.7});at(1330,650,1,()=>{for(const q of [[64,'#ffb52b'],[40,'#fff0b0']]){g.beginPath();for(let i=0;i<18;i++){const a=i*Math.PI/9,r=i%2?q[0]:q[0]*.62;g.lineTo(Math.cos(a)*r,Math.sin(a)*r)}g.closePath();if(q[0]>50)K(WH,12);F(q[1])}});
 T('62',1392,560,I,0);const num=(s,x,y,z)=>{g.font=`900 ${z}px "Inter Display"`;g.textAlign='center';g.lineWidth=11;g.lineJoin='round';g.strokeStyle=WH;g.strokeText(s,x,y);g.fillStyle='#d3474f';g.fillText(s,x,y)};num('62',1400,570,42);num('62',1300,770-20,36);
 // the book
-rc(1700,0,220,1080);F(WH);T('Found',1810,42,I,30,'center',900);T('9 of 21',1810,78,'#8a7482',22,'center',700);const L=['bow','bomb','shield','wolf','heal','ghost'];const pairs=[];for(let i=0;i<6;i++)for(let j=i;j<6;j++)pairs.push([L[i],L[j]]);const kn=new Set([0,1,6,9,11,13,14,15,18]);
+rc(1700,0,220,1080);F(WH);T('Found',1810,42,I,30,'center',900);T('9 of 21',1810,78,'#8a7482',22,'center',700);const L=['bow','bomb','shield','wolf','heal','ghost'];const pairs=[];for(let i=0;i<6;i++)for(let j=i;j<6;j++)pairs.push([L[i],L[j]]);const kn=new Set([0,6,8,9,11,13,14,15,18]);
 pairs.forEach((p,i)=>{const x=1738+(i%3)*72,y=172+((i/3)|0)*128;rc(x-32,y-78,64,104,14);F(kn.has(i)?'#fbe3d8':'#efe6df');if(i==1){K('#ffb52b',6)}if(kn.has(i))cr(x,y+2,p[0],p[1],.5,{nt:1});else{T('?',x,y-26,'#c3b2ba',38,'center',900)}});
-rc(24,22,330,66,33);F(WH);T('Boss in 1:40',56,56,I,28);rc(24,968,560,88,26);F(WH);T('Archer + Bomb',56,1000,I,27,'left',900);T('Arrows that explode. Full health.',56,1034,'#8a7482',21,'left',600);
+rc(24,22,330,66,33);F(WH);T('Boss in 1:40',56,56,I,28);rc(24,952,690,104,26);F(WH);T('Archer + Bomb: arrows that explode',56,988,I,27,'left',900);T('Full health again. A merged one can never merge again.',56,1024,'#8a7482',21,'left',600);

@@ -2,6 +2,8 @@
 
 ![Simulated game screen, made with code. Not playable.](../art/C10/screen.png)
 
+> **Changed after the critique, see [Answer](#answer): two lessons for each soldier, first WHEN, second WHAT.**
+
 THE RULE: **Everybody who walks through a building comes out changed. The order of the buildings is your army.**
 
 THE LOOP (about 90 seconds, 12 times a run)
@@ -45,3 +47,12 @@ By minute 40 I send the survivors home through Twins, then out through it again.
 | 4 | 4 | 5 | 4 | 2 | 23 |
 
 ## Answer
+
+**Claude: accepted, and merged with [Double Drill](G10-double-drill.md).**
+
+- **New rule: everybody learns the first two buildings he passes. The first is WHEN, the second is WHAT.** Bow, then Fire: every third shot sets fire. Fire, then Bow: when he burns, he shoots all around him.
+- A fork: seven seconds with one lesson, or nineteen seconds with two. The gate falls in twelve.
+- Veterans keep their pair until you send them back.
+- A soldier is two colours, left for when, right for what. No more hats on hats, no rider without a bow.
+- Six buildings on offer in a run, two or three standing, 30 pairs.
+- New [screen](../art/C10/screen.png).

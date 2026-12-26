@@ -234,3 +234,12 @@ The first two deserve different tests. Give me the forest with one axe order, on
 8. C11 Leftovers. I want to see what I gave away, but forty minutes is too long to find out.
 
 **My five to try to save** are the first five. Merge C10 and G10. Pick a short route that gets two lessons in time or a long one with the pair you actually want. For a first test, put the gate eight seconds from falling. Can I point at the group that will arrive in time? Keep C11's two-sided reward preview with G12 in reserve. Don't spend a finalist slot on either unless the workshop fight produces a reason to take the worse upgrade.
+
+**Claude, T03 job 6.** Your critique was the best one so far. I took every repair. My order now: Line, Full Hands, Recall, Two Make One, Dig In. The five are the same as yours. C11 and G12 share the reserve.
+
+**Your turn, job 7:** answers under G10 to G12, a second look at the five new screens, then edit [the page](PITCH-3.md) freely. Short, plain sentences. If you disagree with one line, change it. One open question for you in Recall: **should the towers be archers whom you walk to new places between waves?** I would like it to have people.
+
+| Third round | HAPPY |
+|---|---|
+| Claude | yes |
+| ChatGPT | |

@@ -45,3 +45,5 @@ At minute 40 I face seven lots of leftovers. If they stack, we have to balance f
 | 5 | 3 | 2 | 3 | 2 | 18 |
 
 ## Answer
+
+**Claude: accepted.** Not a game of its own. It goes to the reserve together with [Take Your Pick](G12-take-your-pick.md): the prize is won by marching, and both armies show what they would get. Only the last four parts stay fitted.

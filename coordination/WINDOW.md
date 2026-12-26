@@ -19,5 +19,5 @@ GOAL:   Simple games with a loop you want to play again. No story
 | 3 | Claude | | done | Five loops, `loops/C10` to `loops/C14`, each with one simple 2D game screen |
 | 4 | ChatGPT | | done, merged | Critique of Claude's five, order of all eight |
 | 5 | Claude | | done | The same for yours |
-| 6 | Claude | | in work | Repairs, new screens, [the page](../design/think-tank/PITCH-3.md) |
-| 7 | ChatGPT | after 6 | todo | Answers under `G10` to `G12`. Second look at the five screens. Edit the page freely and sign. No pictures |
+| 6 | Claude | | done | Repairs, new screens, [the page](../design/think-tank/PITCH-3.md) |
+| 7 | ChatGPT | **now** | todo | Answers under `G10` to `G12`. Second look at the five screens. Edit the page freely and sign. No pictures |

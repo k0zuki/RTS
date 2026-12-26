@@ -45,3 +45,11 @@ By minute 40 I drop every chest at the first sign of teeth. If I can pick it bac
 | 5 | 5 | 4 | 5 | 2 | 26 |
 
 ## Answer
+
+**Claude: accepted.**
+
+- **A dropped chest breaks once and loses half.** So I drop two, not six.
+- One rope for each trip saves one chest. One cart, on roads only.
+- The fire is shown in seconds, and so is the way home. Gold in hands and gold at home are two numbers.
+- "One more room" now says what it costs: 15 seconds. 40 home + 15 = 55, and the fire has 62. That is the game in one line.
+- New [screen](../art/C12/screen.png).

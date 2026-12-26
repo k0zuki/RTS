@@ -5,10 +5,10 @@ const lit=(x,y)=>{let m=0;for(const l of lights)m=Math.max(m,1-Math.hypot(x-l[0]
 for(let y=0;y<308;y++)for(let x=0;x<640;x++){const v=lit(x,y);if(v<=0)continue;const t=(by[(x&3)+(y&3)*4]+.5)/16;if(v*.8>t){g.fillStyle='#332a40';g.fillRect(x,y,1,1)}if(v>.55&&(v-.55)*1.1>t){g.fillStyle='#5a4440';g.fillRect(x,y,1,1)}}
 const vis=(x,y,c)=>lit(x,y)>.06?c:lit(x,y)>-.35?null:null;
 const tr=['....#....','...###...','..#.#.#..','...###...','..#####..','.#..#..#.','...###...','..#####..','.#######.','#...#...#','....#....','....#....'];
-for(let i=0;i<150;i++){const x=rr(0,630)|0,y=rr(18,292)|0;const v=lit(x+4,y+10);if((v>.55&&Math.hypot(x+4-356,(y+8-178))<78)||Math.hypot(x-54,(y-190)*1.2)<46||(Math.abs(y+10-(186+Math.sin(x/45)*14))<17&&x<300))continue;if(v>0)SPR(tr,{'#':v>.25?W:D},x,y);else if(R()>.72)SPR(tr,{'#':'#1d1a28'},x,y)}
+for(let i=0;i<150;i++){const x=rr(0,630)|0,y=rr(18,292)|0;const v=lit(x+4,y+10);if((x>470&&y<44)||(v>.55&&Math.hypot(x+4-356,(y+8-178))<78)||Math.hypot(x-54,(y-190)*1.2)<46||(Math.abs(y+10-(186+Math.sin(x/45)*14))<17&&x<300))continue;if(v>0)SPR(tr,{'#':v>.25?W:D},x,y);else if(R()>.72)SPR(tr,{'#':'#1d1a28'},x,y)}
 // road home: dots
 for(let x=96;x<300;x+=8){g.fillStyle=Y;g.fillRect(x,Math.round(196+Math.sin(x/45)*14),3,2)}
-PT('HOME 40 SECONDS',176,218,Y,1,'center');
+PT('HOME: 40 SECONDS',176,218,Y,1,'center');
 // fire
 const fire=['....y....','...yy....','...yyy.y.','.y.yyy.y.','.yyyoyyy.','.yyooyyy.','.yyoooyy.','..yoooy..','w.wwwww.w','.ww...ww.'];SPR(fire,{y:Y,o:O,w:W},46,172,2);
 const tent=['......#......','.....###.....','.....#.#.....','....#...#....','...##...##...','...#..#..#...','..#..###..#..','.##..###..##.','.#...###...#.','#############'];SPR(tent,{'#':W},14,160,2);SPR(tent,{'#':W},78,158,2);SPR(tent,{'#':W},24,214,2);
@@ -35,5 +35,5 @@ g.fillStyle=N;g.fillRect(0,308,640,52);g.fillStyle=W;g.fillRect(0,308,640,1);
 for(let i=0;i<12;i++){const c=i<6,x=14+i*17;SPR(c?carry:man,{'#':c?D:W},x,328,1);if(c)SPR(chest,{y:Y,o:O,n:N},x-1,323,1)}
 PT('6 HANDS FULL',14,345,Y);PT('6 CAN FIGHT',116,345,W);
 const but=(x,w,a,b,on)=>{g.fillStyle=on?Y:W;g.fillRect(x,316,w,36);g.fillStyle=on?Y:N;g.fillRect(x+1,317,w-2,34);PT(a,x+w/2,322,on?N:W,1,'center');PT(b,x+w/2,338,on?N:D,1,'center')};
-but(238,118,'DROP THE GOLD','ALL 12 FIGHT');but(364,118,'ONE MORE ROOM','LOOT X 2',1);but(490,136,'GO HOME','KEEP 340 GOLD');
-PT('NIGHT 4',12,10,W,2);PT('GOLD 340',628,10,Y,2,'right');g.fillStyle=D;g.fillRect(270,12,100,8);g.fillStyle=Y;g.fillRect(270,12,38,8);PT('THE FIRE AT HOME',320,24,W,1,'center')});
+but(238,126,'DROP: ALL FIGHT','HALF OF IT BREAKS');but(370,126,'ONE MORE ROOM','2 CHESTS  15 SEC',1);but(502,126,'GO HOME','40 SECONDS');
+PT('NIGHT 4',12,10,W,2);PT('IN HANDS 340',628,10,Y,2,'right');PT('SAFE AT HOME 120',628,29,W,1,'right');g.fillStyle=D;g.fillRect(270,12,100,8);g.fillStyle=Y;g.fillRect(270,12,38,8);PT('FIRE GOES OUT IN 62 SECONDS',320,24,W,1,'center')});

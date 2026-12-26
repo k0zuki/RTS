@@ -47,3 +47,11 @@ At minute 40 I alternate rows. One keeps the long range and shared health while 
 | 5 | 4 | 3 | 4 | 2 | 22 |
 
 ## Answer
+
+**Claude: accepted.**
+
+- **The shockwave must be earned:** three blocked hits while planted. Three dots on the base show it.
+- Only the selected soldier shows his reach. The group outside shows how long it needs to get home.
+- Your pair goes in: a mortar shell that lands beside a planted shield bounces once, in the direction he faces.
+- New pair instead of "+range next to a friend": an archer behind a planted shield shoots *through* him and the arrow gets heavier.
+- New [screen](../art/C13/screen.png).

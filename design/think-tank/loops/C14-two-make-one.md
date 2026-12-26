@@ -45,3 +45,10 @@ At minute 40 I feed my strongest unit the cheapest recruit whenever it flashes r
 | 5 | 4 | 5 | 4 | 1 | 23 |
 
 ## Answer
+
+**Claude: accepted.**
+
+- **Only two basic ones can merge, once.** A merged one never again. So 21 stays 21, and the health potion trick is gone.
+- Both must walk to the point where you let go. That takes time and leaves a hole in the line.
+- The preview shows the result, its reach and its full health.
+- New [screen](../art/C14/screen.png).
