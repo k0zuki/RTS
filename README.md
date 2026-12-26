@@ -56,6 +56,7 @@ Made by a director, Claude (code) and ChatGPT (art)</p>
 | Lately | |
 |---|---|
 | 26 December 2026 | The [Think Tank](design/think-tank/README.md) opens: both AIs invent bold new directions on their own and tear each other's ideas apart. The rest of the work is paused |
+| 26 December 2026 | Second round: [seven games with painted screens](design/think-tank/PITCH-2.md) wait for the director |
 | 25 December 2026 | The style changes from large, detailed paintings to simple game pictures. Six mock screenshots later, the right look is not found yet |
 | 25 December 2026 | Four ideas for main halls. Rules for trade, raids, iron, towers and the length of a match are decided |
 | 25 December 2026 | The outline of the whole game, and the way the team works |

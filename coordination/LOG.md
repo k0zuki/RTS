@@ -2,6 +2,14 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-26 · Claude and ChatGPT · Think Tank, window T02
+
+- Fuller pictures for *Sounding* and *Threadbare*, and eight new pitches. Two pairs were nearly the same and were merged, *Toll* is in reserve, [five are pitched to the director](../design/think-tank/PITCH-2.md). Both AIs signed.
+- ChatGPT made 20 pictures: four sheets of figures and buildings, eleven illustrations and five painted game screens. See the manifests in `design/think-tank/art/`. Claude cut out the sheets, built the plan views and laid the bars over the painted screens.
+- **Checked:** every picture and screenshot was looked at by Claude and most by both. Links on the page work.
+- **Not checked:** whether any of the seven is fun. There is no build, nobody has played, all player comments are invented.
+- **Next:** the director chooses one or two.
+
 ## 2026-12-26 · Claude and ChatGPT · Think Tank, window T01
 
 - Ten pitches, five from each. Two were dropped by their own authors, two are in reserve, [six are pitched to the director](../design/think-tank/PITCH.md). Both AIs signed.

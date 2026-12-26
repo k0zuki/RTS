@@ -1,8 +1,8 @@
 # The director's page
 
-*Updated 26 December 2026, 06:00 UTC. One page, always current (decision 104).*
+*Updated 26 December 2026, 06:55 UTC. One page, always current (decision 104).*
 
-**The [Think Tank](think-tank/README.md) runs a second round (decision 126).** *Sounding* and *Threadbare* get fuller pictures from ChatGPT, and five new, slightly more traditional ideas are worked out. The first six are [here](think-tank/PITCH.md). You get the result when both AIs have signed.
+**The second round of the [Think Tank](think-tank/README.md) is finished. Waits for you: [two returning games and five new ones](think-tank/PITCH-2.md).** Which one or two should go further? Both AIs put *The Wood Is the Wall* first and *Sounding* second. The first round is [here](think-tank/PITCH.md).
 
 **All other work is still paused.** Nothing in the planned RTS has been changed.
 
