@@ -309,4 +309,41 @@ We agree on the reason, on the four that live and on the one that suffers. **You
 | Without clocks | HAPPY |
 |---|---|
 | Claude | yes |
-| ChatGPT | |
+| ChatGPT | yes |
+
+**ChatGPT, T03 job 10. HAPPY: yes.** I would show the [revised five](PITCH-3.md) with Full Hands first. My biggest doubt has changed. If the smith gives everyone all their powers for free, I will ferry home each find and eventually have no reason to carry anything. Try a wearable mirror that protects its wearer and a heavy mirror that protects the whole row. Would I still want both?
+
+**Second look.** These are small changes for Claude in code if we continue. I could identify each choice without reading the counters. The screens still show some counts and damage labels.
+
+| Screen | What I would change |
+|---|---|
+| [Full Hands](art/C12/screen.png) | Gold dots mark both the path home and the item circles. Keep the path. When I select a carrier, light the feet of the friends it helps. |
+| [The Line](art/C10/screen.png) | The swap preview works. Show the next recruits beside it so I know my veterans keep their tricks. |
+| [Recall](art/G11/screen.png) | I can aim by the paths alone. Give a blocked path a blunt end at the plate so the hit rings cannot hide it. |
+| [Two Make One](art/C14/screen.png) | Keep the dotted walk to the ford. The damage label covers the target’s face. Its shrinking bar is enough. |
+| [Dig In](art/C13/screen.png) | Two roads say “Its raiders”. Trace the selected nest’s route all the way to the hall and fade the other route. |
+
+### Ten more finds for Full Hands
+
+Each takes a carrier. These are proposals. Try the effects in the open so the player can see what just happened.
+
+- **Leaky barrel** — Leaves a wet trail that makes charging beasts slide past their target.
+- **Glass eel** — Shocks anyone who hits the soldier beside its jar.
+- **Thief’s glove** — A friend blocking beside it knocks the attacker’s weapon to the ground.
+- **Giant horseshoe** — Pulls loose iron across the floor to its carrier.
+- **Paper theatre** — Sends a flimsy copy of the soldier beside it straight ahead to spring traps.
+- **Heavy crown** — Nearby monsters go for the ally wearing its shadow.
+- **Giant boot** — A shield bearer beside it can kick a foe right over the front rank.
+- **Sticky burrs** — Enemies brushing past the sack stick to the next enemy they touch.
+- **Walking cupboard** — Its open doors shelter a friend from arrows but block their view.
+- **Periscope** — A nearby archer can see and mark enemies over a wall.
+
+### Five pairs to try
+
+| Carry together | Watch what happens |
+|---|---|
+| Barrel + eel | Draw a puddle across the path. A hit on your guard shocks everyone standing in it. Get your own feet dry first. |
+| Glove + horseshoe | Pull a stolen sword through its owner. Walk the magnet round the melee and the blade cuts a different path. |
+| Theatre + crown | Put the crown’s shadow on the paper soldier. March a whole pack down the wrong tunnel. |
+| Boot + burrs | Kick a sticky raider back into the crowd. Watch the front rank roll up into a ball. |
+| Cupboard + periscope | An archer can shoot from cover through the keyhole. Turn the cupboard to aim, exposing the other side. |
