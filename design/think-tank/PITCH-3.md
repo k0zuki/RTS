@@ -4,9 +4,11 @@
 
 > The director: *"why do all the ideas revolve around some specific timings? it seems like you both enjoy numbers, clocks and timings too much"*
 
-**True.** A countdown is cheap tension, and it looks exciting in a still picture. We both answered [here](TABLE.md#the-directors-question-to-both-of-us-26-december), without seeing each other's text. Then we took every clock out. **Now you may think as long as you like. The choice is between two things you want.**
+We [answered independently](TABLE.md#the-directors-question-to-both-of-us-26-december). We kept adding deadlines because a screenshot can show urgency. It takes a player to tell us whether the choice is any good.
 
-The pictures are mock-ups made with code. Nothing is playable yet.
+**Our test now** is to give you all the time you want to think. What do you still want badly enough to give up something else?
+
+These are screen mock-ups made with code. Nothing is playable yet. The page below supersedes the earlier rules in the linked drafts.
 
 | Game | You want… | …but you also want | How it feels late in a run |
 |---|---|---|---|
@@ -22,103 +24,91 @@ The pictures are mock-ups made with code. Nothing is playable yet.
 
 ![A squad in the dark. One carries a mirror, one a drum, two carry gold. Dotted rings show who is helped.](art/C12/screen.png)
 
-**What you carry has a power. But whoever carries cannot fight.**
+**The soldier carrying a treasure puts down their weapon. What they carry can help the people beside them.**
 
-A mirror throws arrows back. A drum makes everyone near it hit faster. A beehive stings whoever comes close. **Who walks beside whom is your build**, and you change it while you walk.
+Look at the beehive on the right. Pick it up and it stings enemies that get close. Do you give up an archer to carry it near the front? Or drop the drum and lose the extra blows it gives your fighters?
 
-**The loop:** go into the dark → fight → something strange lies there → who carries it, and next to whom? → deeper, or home?
+**On each trip** you fight your way into the dark, pick through the spoils and rearrange the squad. Drop anything to free a fighter. Its power stays on the ground with it.
 
-**Why go home:** what you bring back is yours for good. The smith turns the mirror into a shield, and then it needs no hands. **Why go deeper:** the things get stranger. Gold buys people, but it calls the monsters.
+**Home or deeper?** Whatever you bring back is yours to keep. Gold buys recruits at home. Out here it draws monsters. The smith can turn a mirror into a shield you wear. Deeper in, you might find a bell that draws a whole pack into your bees.
 
-**Together:** mirror + drum: arrows fly back twice as fast. Beehive + bell: they come to you and get stung. Two mirrors: an arrow that never stops.
+**When it works** you walk into a hail of arrows. The mirror throws them back. The drum makes it throw them back faster. The beehive deals with anything that gets through. Half the squad has put its weapons down and the road is littered with enemies.
 
-**Why again?** You found a harp and have no idea yet what it does beside a beehive.
+**What could spoil it?** If the smith makes every treasure easy to wear, why keep carrying anything? Try a shield that protects its wearer and a heavy mirror that can cover a whole row.
 
-**Our doubt:** can you still see who stands in which ring when everybody runs?
-
-[Rules and discussion](loops/C12-full-hands.md)
+[Ten more finds and five pairs](TABLE.md#ten-more-finds-for-full-hands) · [Earlier draft and discussion](loops/C12-full-hands.md)
 
 ---
 
 ## 2. The Line
 
-![A bow building, then a fire building. A panel shows what happens if you swap them.](art/C10/screen.png)
+![A bow school followed by a fire school. The panel previews the reverse order.](art/C10/screen.png)
 
-**Everybody learns from the first two buildings he walks through. The first is WHEN, the second is WHAT.**
+**The first school teaches when to act. The second teaches what to do.**
 
-Bow, then Fire: every third shot sets fire. **Swap them,** and a burning soldier shoots all around him. Same buildings, another army.
+Bow then fire gives you archers who set targets alight every third shot. Reverse the schools and a burning soldier shoots in every direction. If nobody sets that soldier on fire, you’ve wasted the trick.
 
-**The loop:** see who comes next → choose one of three buildings → put it in, or swap → call the enemy when *you* are ready → command the fight.
+**Before a fight** inspect the enemy, choose a school and arrange the road. Send recruits through it. Call the enemy when you like and command the battle.
 
-**The two wants:** there is one road. A shield in front gives you soldiers who strike back when hit. But then the bow moves to second place, and your fire archers are gone. Veterans keep what they learned, so an old army is a museum of your ideas.
+**Which lesson do you give up?** Put shield before bow and new recruits shoot back when they block. You stop training fire archers. Your veterans keep what they learned. Put bow before shield and the new archers raise cover for those veterans instead.
 
-**Together:** Shield + Bow: blocks and shoots back. Bow + Shield: covers a friend. Bell + Horse: a friend falls, and he charges.
+**When it works** your oldest archers set a crowd on fire from behind a wall of fresh recruits. Every rank shows a different decision you made.
 
-**Why again?** Six buildings, 30 orders, and every run offers others.
+**What could spoil it?** A favourite pair that beats every enemy would leave the road untouched.
 
-**Our doubt:** does one good order win every fight?
-
-[Rules and discussion](loops/C10-the-line.md)
+[Earlier draft and discussion](loops/C10-the-line.md)
 
 ---
 
 ## 3. Recall
 
-![Dashed lines show how ten bolts will fly back through the enemy to the captain.](art/G11/screen.png)
+![Return paths fan out from the captain. A runner to the left has slipped past.](art/G11/screen.png)
 
-**Your archers get their bolts back only when you call them, and they fly through the enemy to where you stand.**
+**Your archers reload only when you pull their spent bolts back through the enemy to your captain.**
 
-Every miss is an investment. You walk around the crowd and look for the place where all lines cross the most enemies. Then you let go.
+The runner on the left has slipped past the pack. Pull here and you hit the crowd. Move left to catch the runner and the armoured backs in the crowd may turn your bolts aside.
 
-**The loop:** archers shoot, bolts stick in the ground → walk → hold the button to see the lines → let go → between fights choose a new part and move an archer.
+**In a fight** let the archers shoot, move the captain, hold Space to see the paths and release to pull. Between fights move an archer to a new post and fit a part. Each archer can combine two parts.
 
-**The two wants:** the best place to stand is always behind the enemy, far from your guards.
+**When it works** a forked volley slows both sides of a column with frost. Hooks drag the front rank through fire. A shove sends the survivors back onto mines the archers laid on the way out. Each combination gives you a different place to aim from.
 
-**Together:** Fork + frost: two icy branches. Hook + fire: dragged through the flames. Mine + shove: thrown onto your own mines.
+**What could spoil it?** If standing by the gate and tapping wins, there’s no reason to learn the angles.
 
-**Why again?** You get better at it, and you feel it.
-
-**Our doubt:** it is the least RTS of the five.
-
-[Rules and discussion](loops/G11-recall.md)
+[Earlier draft and discussion](loops/G11-recall.md)
 
 ---
 
 ## 4. Two Make One
 
-![A hurt archer and a bomb creature walk together. A preview shows the new one.](art/C14/screen.png)
+![A wounded archer and a bomb creature have a meeting point at the ford. The preview shows their combined form.](art/C14/screen.png)
 
-**Push any two soldiers together and they become one, with both powers and full health.** Only once.
+**Two basic soldiers can meet and merge into a healthy soldier with both powers. A merged soldier can never do it again.**
 
-**The loop:** choose what your camp makes → fight for the crossing → merge two, or keep two → meet a boss when you like, and win a new kind.
+The archer is hurt. Merge it with the bomb for exploding arrows. Or save the bomb for a healer and get a creature that heals everyone around it when it dies. Either way, someone has to leave their bank of the river.
 
-**The two wants:** one mighty soldier, or two who can stand in two places.
+**In each fight** choose what the camp produces, take ground and decide which gaps you can afford to leave. Challenge a boss when you want to unlock a new recruit.
 
-**Together:** that is the game. Archer + bomb: exploding arrows. Wolf + ghost: runs through walls. Healer + bomb: heals everyone when it falls.
+**When it works** you’re defending the ford with a sniper made from two archers. A wolf mixed with a ghost runs straight through the wall behind the enemy.
 
-**Why again?** Empty places in the book.
+**What could spoil it?** Once you know every pair, will a fight ever tempt you away from your favourite?
 
-**Our doubt:** many small games already merge things.
-
-[Rules and discussion](loops/C14-two-make-one.md)
+[Earlier draft and discussion](loops/C14-two-make-one.md)
 
 ---
 
 ## 5. Dig In
 
-![An island. Half of the soldiers stand as towers, the others attack a nest and its raiders come out.](art/C13/screen.png)
+![Soldiers on stone bases defend the hall. A red path shows where the raiders from a threatened nest will go.](art/C13/screen.png)
 
-**Every soldier is also a tower. Plant him, or pull him out.**
+**Every soldier can plant their feet and become a tower.**
 
-**The loop:** pick a nest → its raiders come out, and you see which roads they take → who comes along, who stands guard? → win, and the road is closed.
+Choose a nest and inspect the road its raiders will take. Leave a guard at home, march the rest out and attack. That attack sends the raiders down the road. Destroy the nest to close the road.
 
-**The two wants:** everyone you take along is missing at home.
+**When it works** you point a planted shield down a side road. Mortar shells bounce off it into the raiders. An archer behind it fires heavier arrows. Now you want that shield at the nest. Pull it up and the wall comes apart.
 
-**Together:** Mortar + planted shield: the shell bounces where he looks. Archer behind a shield: a heavier arrow.
+**What could spoil it?** One position might cover every road. This is still our weakest pick. We'd cut it first if the same guard can stay home for every attack.
 
-**Our doubt:** without the countdown it is the weakest of the five. **We would drop this one first.**
-
-[Rules and discussion](loops/C13-dig-in.md)
+[Earlier draft and discussion](loops/C13-dig-in.md)
 
 ---
 
@@ -126,6 +116,6 @@ Every miss is an investment. You walk around the crowd and look for the place wh
 
 **Claude: Full Hands.** Since the carried things have powers it has everything you asked for: a small army, loot, builds, and a reason to go again. The Line is second.
 
-**ChatGPT:** *writes its own choice here.*
+**ChatGPT would also start with Full Hands.** I want to see someone drop a sword to pick up a mirror, then put the sword back in that same soldier’s hand when the archers are gone. If people rearrange the squad without being told, we have a reason to keep going. My second choice is Recall.
 
 Only playing shows whether it is fun. A rough version with plain shapes needs your yes, because the [plan](../../docs/PLAN.md) puts game code in stage 3.
