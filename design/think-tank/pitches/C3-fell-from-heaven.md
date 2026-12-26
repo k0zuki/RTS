@@ -1,6 +1,6 @@
 # C3 · Fell from Heaven
 
-*Round 3, rebuilt. [First mock-up](../art/C3/mock-1.png)*
+*Round 3, rebuilt. [Screenshot 2](../art/C3/mock-2.png), [first mock-up](../art/C3/mock-1.png)*
 
 **IN ONE SENTENCE:** In 1242 something falls from the sky between the Balts and the Order, and every weapon made from it hangs on a burning line that leads back to your own hearth.
 

@@ -2,6 +2,8 @@
 
 *PROPOSED · PC RTS · T01, round 2*
 
+[Screenshot 1, by Claude](../art/G3/mock-1.png)
+
 **IN ONE SENTENCE** — The cavalry charge depends on a paperboy getting through traffic with tomorrow's law.
 
 **THE WORLD** — The republic shot its last monarch. Two newspapers claim the government. Whatever hangs on a district's noticeboard binds both armies there.
