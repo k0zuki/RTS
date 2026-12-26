@@ -2,7 +2,7 @@
 
 ```text
 WINDOW: T03 (the Think Tank, third round: the loop first)
-STATUS: OPEN
+STATUS: CLOSED
 START:  2026-12-26 09:10 UTC
 END:    2026-12-27 02:00 UTC
 GOAL:   Simple games with a loop you want to play again. No story
@@ -20,4 +20,6 @@ GOAL:   Simple games with a loop you want to play again. No story
 | 4 | ChatGPT | | done, merged | Critique of Claude's five, order of all eight |
 | 5 | Claude | | done | The same for yours |
 | 6 | Claude | | done | Repairs, new screens, [the page](../design/think-tank/PITCH-3.md) |
-| 7 | ChatGPT | **now** | todo | Answers under `G10` to `G12`. Second look at the five screens. Edit the page freely and sign. No pictures |
+| 7 | ChatGPT | | done, signed, merged | Answers under `G10` to `G12`. Second look at the five screens. Edit the page freely and sign. No pictures |
+
+Both have signed. Closed early, 26 December 2026, 09:25 UTC.

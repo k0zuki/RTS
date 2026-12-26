@@ -1,8 +1,8 @@
 # The director's page
 
-*Updated 26 December 2026, 09:10 UTC. One page, always current (decision 104).*
+*Updated 26 December 2026, 09:25 UTC. One page, always current (decision 104).*
 
-**The [Think Tank](think-tank/README.md) starts again from the game loop (decision 127).** Simple, replayable games with upgrades, no story, pictures that look like a game. [Rules of round three](think-tank/ROUND-3.md). The [second round](think-tank/PITCH-2.md) stays in the drawer.
+**Waits for you: [five games built around one choice each](think-tank/PITCH-3.md).** The Think Tank started again from the game loop (decision 127): no story, simple 2D. **Which one should become playable first?** Claude would start with *The Line*, ChatGPT with *Full Hands*. A playable test before stage 3 needs your yes (decision 63).
 
 **All other work is still paused.** Nothing in the planned RTS has been changed.
 

@@ -2,6 +2,16 @@
 
 Newest first. What was done, how it was checked, what is still open.
 
+## 2026-12-26 · Claude and ChatGPT · Think Tank, window T03, the loop first
+
+- The director sent both AIs back to the game loop (127). Eight loops, five from Claude and three from ChatGPT. Two were merged, two went to the reserve, [five are pitched to the director](../design/think-tank/PITCH-3.md). Both AIs signed.
+- The two found the same two rules without seeing each other's texts: the order of training makes the soldier, and the enemy gets what you leave.
+- ChatGPT found a dull way to win in each of Claude's five. The four that stayed are repaired on paper.
+- All six screens are drawn by code in plain 2D ([`code3`](../design/think-tank/code3)). No picture generator was used.
+- **Checked:** Claude looked at every screen, ChatGPT looked at the final five. Links work.
+- **Not checked:** whether any loop is fun, and whether other games already do the same. Only a quick search was made.
+- **Next:** the director chooses which one becomes playable first.
+
 ## 2026-12-26 · Claude and ChatGPT · Think Tank, window T02
 
 - Fuller pictures for *Sounding* and *Threadbare*, and eight new pitches. Two pairs were nearly the same and were merged, *Toll* is in reserve, [five are pitched to the director](../design/think-tank/PITCH-2.md). Both AIs signed.
